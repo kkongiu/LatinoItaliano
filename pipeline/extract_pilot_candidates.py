@@ -12,6 +12,15 @@ from import_tei import key
 
 GRAMMAR={"pos","gen","itype","case","number","mood","usg"}
 LANG="{http://www.w3.org/XML/1998/namespace}lang"
+EXCLUDE_PROSE={"sense","cit","bibl","quote","author","pb","cb"}
+
+def sense_prose(node):
+    chunks=[node.text or ""]
+    for child in node:
+        if tag(child) not in EXCLUDE_PROSE:
+            chunks.append(sense_prose(child))
+        chunks.append(child.tail or "")
+    return "".join(chunks)
 
 def extract(path, pilot_keys, candidate_path):
     counts=Counter()
@@ -38,14 +47,16 @@ def extract(path, pilot_keys, candidate_path):
                     current_sense=locator if t=="sense" else sense_loc
                     current_lang=child.get(LANG) or child.get("lang") or lang
                     role=None
-                    if t=="tr" and "cit" not in ancestors and "quote" not in ancestors:
-                        role="translation_candidate"
+                    if t=="sense":
+                        role="sense_prose_candidate"
+                    elif t=="tr":
+                        role="citation_translation_candidate" if "cit" in ancestors or "quote" in ancestors else "translation_candidate"
                     elif t in GRAMMAR and "cit" not in ancestors:
                         role="grammar_candidate"
                     elif t=="cit":
                         role="citation_candidate"
                     if role:
-                        text=" ".join("".join(child.itertext()).split())
+                        text=" ".join((sense_prose(child) if t=="sense" else "".join(child.itertext())).split())
                         if text:
                             record={"entry_key":raw_key,"normalized_key":k,
                                     "entry_locator":entry_loc,"sense_locator":current_sense,
@@ -61,7 +72,7 @@ def extract(path, pilot_keys, candidate_path):
             e.clear()
     return {**metadata(path),"counts":dict(counts),"pilot_match":len(hit),
             "missing":sorted(pilot_keys-hit),
-            "limitations":["Source translation candidates are not Italian definitions.",
+            "limitations":["Source translation and sense prose candidates are not Italian definitions; prose may include labels, examples and mixed languages.",
                            "Language und means not explicitly declared in the traversed entry.",
                            "Citation text includes bibliographic material, not a clean quotation.",
                            "No automatic assignment to reviewed status. Candidate file is local only."]}
@@ -74,9 +85,12 @@ def self_test():
         r=extract(p,{"res"},out)
         rows=[json.loads(line) for line in out.read_text().splitlines()]
         assert r["counts"]["translation_candidate"]==2
+        assert r["counts"]["citation_translation_candidate"]==1
+        assert r["counts"]["sense_prose_candidate"]==2
+        assert all("not gloss" not in x["source_text"] for x in rows if x["role"]=="sense_prose_candidate")
         assert r["counts"]["grammar_candidate"]==1
         assert r["counts"]["citation_candidate"]==1
-        assert rows[1]["sense_locator"]!=rows[-1]["sense_locator"]
+        assert len({x["sense_locator"] for x in rows if x["role"]=="sense_prose_candidate"})==2
         assert all(x["review_status"]=="pending" for x in rows)
     print("Candidate extraction fixture PASS")
 
