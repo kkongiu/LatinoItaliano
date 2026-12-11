@@ -1,0 +1,26 @@
+name: Calonghi layout audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/audit_ocr_layout.py'
+      - '.github/workflows/ocr-layout.yml'
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_ocr_layout.py --self-test
+      - run: python3 pipeline/audit_ocr_layout.py --output reports/local/layout.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calonghi-layout-metrics
+          path: reports/local/layout.json
+          retention-days: 7
+          if-no-files-found: error
