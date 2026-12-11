@@ -2,6 +2,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'repository.dart';
 import 'search.dart';
+import 'learning_tools.dart';
 
 void main(){WidgetsFlutterBinding.ensureInitialized();runApp(const LatinoApp());}
 
@@ -80,7 +81,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   final controller=TextEditingController();
   List<SearchHit> hits=[];
   SearchHit? selected;
-  List<Map<String,Object?>> senses=[],suggestions=[];
+  List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[];
   bool reverse=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
   bool showDetail=false,settingsOpen=false;
   String? error;
@@ -124,12 +125,13 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
+      final grammar=await widget.repo.formDetails(h.id,controller.text);
       final isSaved=await widget.repo.isSaved(h.id);
       if(!mounted||seq!=detailSerial)return;
-      setState((){senses=data;saved=isSaved;detailBusy=false;});
+      setState((){senses=data;formDetails=grammar;saved=isSaved;detailBusy=false;});
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
@@ -205,6 +207,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       if(h.analyses.isNotEmpty)...[
         Semantics(header:true,child:const Text('Analisi possibili',style:TextStyle(fontWeight:FontWeight.bold))),
         for(final a in h.analyses)Padding(padding:const EdgeInsets.symmetric(vertical:6),child:Text(a,style:reading)),
+        for(final g in formDetails)if(g['explanation_it']!=null)ExpansionTile(title:Text('Come riconoscerla: '+(g['label_it'] as String)),children:[Padding(padding:const EdgeInsets.all(12),child:Text(g['explanation_it'] as String,style:reading))]),
         const Divider(),
       ],
       if(detailBusy)const LinearProgressIndicator(semanticsLabel:'Caricamento voce'),
@@ -238,6 +241,8 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   @override Widget build(BuildContext context){
     return Scaffold(appBar:AppBar(title:const Text('LatinoItaliano'),actions:[
+      IconButton(tooltip:'Schede di grammatica',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>GrammarScreen(repo:widget.repo))),icon:const Icon(Icons.menu_book)),
+      IconButton(tooltip:'Ripasso facoltativo',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>ReviewScreen(repo:widget.repo))),icon:const Icon(Icons.style)),
       IconButton(tooltip:'Impostazioni di lettura e profilo',onPressed:()=>setState(()=>settingsOpen=!settingsOpen),icon:const Icon(Icons.tune)),
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
