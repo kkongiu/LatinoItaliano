@@ -10,6 +10,9 @@ on:
       - 'pipeline/schema.sql'
       - 'data/pilot/draft-v0.jsonl'
       - '.github/workflows/tablet-prototype.yml'
+concurrency:
+  group: tablet-prototype-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -23,6 +26,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: '3.50.3'
           cache: true
       - run: bash app/bootstrap.sh
       - working-directory: build/flutter_app
@@ -49,6 +53,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: '3.50.3'
           cache: true
       - run: bash app/bootstrap.sh
       - working-directory: build/flutter_app
