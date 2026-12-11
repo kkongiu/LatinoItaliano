@@ -14,6 +14,7 @@ void main(){
     prefs=await databaseFactoryFfi.openDatabase(inMemoryDatabasePath);
     await prefs.execute('CREATE TABLE pref(k TEXT PRIMARY KEY, v TEXT NOT NULL)');
     await prefs.execute('CREATE TABLE bookmark(entry_id INTEGER PRIMARY KEY)');
+    await DictionaryRepository.createReviewTable(prefs);
     repo=DictionaryRepository(dictionary,prefs);
   });
   tearDown(() async {await prefs.close();});
@@ -63,5 +64,23 @@ void main(){
     expect((await repo.settings())['profile'],'scientifico-2');
     await repo.toggleSaved(h.id);
     expect(await repo.search('',savedOnly:true),isEmpty);
+  });
+  test('review is local, optional and preserves saved word',() async{
+    final h=(await repo.search('rosa')).first;
+    await repo.toggleSaved(h.id);
+    const now=1000000;
+    expect((await repo.dueBookmarks(now)).single.id,h.id);
+    await repo.grade(h.id,false,now);
+    expect(await repo.dueBookmarks(now),isEmpty);
+    expect((await repo.dueBookmarks(now+600000)).single.id,h.id);
+    await repo.grade(h.id,true,now+600000);
+    expect(await repo.dueBookmarks(now+600000),isEmpty);
+    expect(await repo.isSaved(h.id),isTrue);
+  });
+  test('grammar explanations retain all ambiguous analyses',() async{
+    final h=(await repo.search('rosae')).first;
+    final g=await repo.formDetails(h.id,'rosae');
+    expect(g.length,4);
+    expect(g.every((x)=>x['explanation_it']!=null),isTrue);
   });
 }
