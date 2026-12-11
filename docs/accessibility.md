@@ -8,16 +8,16 @@ LatinoItaliano è progettato per studenti su tablet Android e iPad, con particol
 - Contrasto testo normale almeno 4.5:1, testo grande almeno 3:1; temi chiaro, scuro e tenue verificati. Non usare solo colore per distinguere latino, italiano, grammatica o selezione. Target touch 48x48 unità logiche come obiettivo comune.
 - Voce strutturata: lemma, paradigma, grammatica, reggenze, accezioni gerarchiche, esempi, citazioni e provenienza. Identificatori stabili per ogni accezione; vista sintetica, guidata e completa derivate dalla stessa struttura; nessun significato nascosto definitivamente o riassunto AI in consultazione.
 - Abbreviazioni espandibili in linguaggio esteso; etichette esplicite; esempi latini separati visivamente dalle rese italiane.
-- Ricerca per prefisso e lemma, forme flesse quando autorizzate, normalizzazione Unicode, suggerimenti locali per refusi e varianti i/j, u/v; mostrare sempre la stringa originale e le alternative, non autocorreggere in silenzio. Risultati esatti prima degli approssimati; omonimi e ambiguità visibili.
+- Ricerca per prefisso e lemma, forme flesse, normalizzazione Unicode, suggerimenti locali per refusi e varianti i/j, u/v; mostrare sempre la stringa originale e le alternative, non autocorreggere in silenzio. Risultati esatti prima degli approssimati; omonimi e ambiguità visibili.
 - Modalità concentrazione a pannello singolo, una accezione alla volta se desiderata; indice delle accezioni, posizione persistente, ritorno immediato alla ricerca, righello di lettura opzionale, niente animazioni superflue, notifiche, timer o gamification obbligatori.
 - TalkBack e VoiceOver, ordine semantico, etichette, navigazione con tastiera, focus visibile, compatibilità orientamenti e riduzione movimento.
 - Lettura vocale italiana on demand: verificare disponibilità effettiva di voce locale sui dispositivi; non usare voci di rete. Se necessaria una voce integrata, scegliere motore e risorse redistribuibili. Pronuncia latina distinta, da validare (classica/ecclesiastica); non affidarla automaticamente alla voce italiana. Non promettere disponibilità finché verificata. Evidenziazione sincronizzata come obiettivo, verificare timing reale.
-- Modalità verifica: mantenere font, contrasto, spaziatura, navigazione e strumenti di lettura autorizzati; configurare separatamente suggerimenti, morfologia, audio e strumenti di studio secondo docente e PDP ove applicabile. Nessuna traduzione automatica. Nessuna pretesa di autorizzazione universale o blocco OS garantito.
+- Vista essenziale facoltativa e reversibile: nessun blocco, PIN o disabilitazione forzata; tutti gli strumenti compensativi e linguistici sempre disponibili. Le regole scolastiche restano esterne all'app. Nessuna traduzione automatica.
 
 ## P1 — dopo validazione
-Profili di presentazione (lettura, concentrazione, tradizionale) modificabili senza indicare diagnosi. Eventuale dettatura solo se realmente offline su entrambe le piattaforme, dizionario italiano-latino, esercizi e flashcard esclusi durante verifica. Le funzioni opzionali non devono appesantire il flusso principale.
+Profili di presentazione (lettura, concentrazione, tradizionale) modificabili senza indicare diagnosi. Eventuale dettatura solo se realmente offline su entrambe le piattaforme, dizionario italiano-latino, esercizi e flashcard facoltativi. Le funzioni opzionali non devono appesantire il flusso principale.
 
-## Impatto sul modello dati L02
+## Impatto sul modello dati L04
 Separare struttura semantica da layout: tabelle lemmi, accezioni con parent_id e sort_order, esempi con testo latino e resa italiana, reggenze, abbreviazioni/glossario, riferimenti e fonti. Etichette estese e originali; indici di ricerca normalizzati separati dal testo filologico. Supporto lingua per accessibilità e sintesi. Preferenze locali separate dal database lessicale in sola lettura.
 
 ## Test e accettazione
