@@ -1,0 +1,27 @@
+name: Lexical source audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/**'
+      - '.github/workflows/source-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Synthetic regression fixture
+        run: python3 pipeline/audit_kaikki.py --self-test
+      - name: Acquire and audit Kaikki Latin
+        run: python3 pipeline/audit_kaikki.py --download --input raw/kaikki-la.jsonl --output reports/local/kaikki.json
+      - name: Publish numerical report only
+        uses: actions/upload-artifact@v4
+        with:
+          name: kaikki-audit-report
+          path: reports/local/kaikki.json
+          retention-days: 7
+          if-no-files-found: error
