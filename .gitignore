@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/raw/
+/build/
+/reports/local/
+*.sqlite
+*.sqlite3
+*.db
+*.part
+.dart_tool/
