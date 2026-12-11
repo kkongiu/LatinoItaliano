@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:latino_italiano/repository.dart';
@@ -8,7 +9,7 @@ void main(){
   late DictionaryRepository repo;
   setUpAll(() async {
     sqfliteFfiInit();
-    dictionary=await databaseFactoryFfi.openDatabase('assets/learning-demo.sqlite',options:OpenDatabaseOptions(readOnly:true));
+    dictionary=await databaseFactoryFfi.openDatabase(File('assets/learning-demo.sqlite').absolute.path,options:OpenDatabaseOptions(readOnly:true));
   });
   setUp(() async {
     prefs=await databaseFactoryFfi.openDatabase(inMemoryDatabasePath);
