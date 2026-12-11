@@ -1,0 +1,59 @@
+name: Offline tablet prototype
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'pipeline/build_learning_demo.py'
+      - 'pipeline/build_pilot_draft.py'
+      - 'pipeline/schema.sql'
+      - 'data/pilot/draft-v0.jsonl'
+      - '.github/workflows/tablet-prototype.yml'
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: bash app/bootstrap.sh
+      - working-directory: build/flutter_app
+        run: flutter pub get
+      - working-directory: build/flutter_app
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - working-directory: build/flutter_app
+        run: flutter test
+      - working-directory: build/flutter_app
+        run: flutter build apk --debug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: latinoitaliano-demo-android
+          path: build/flutter_app/build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 7
+          if-no-files-found: error
+  ipad-simulator:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: bash app/bootstrap.sh
+      - working-directory: build/flutter_app
+        run: flutter pub get
+      - working-directory: build/flutter_app
+        run: flutter test
+      - working-directory: build/flutter_app
+        run: flutter build ios --simulator --debug
