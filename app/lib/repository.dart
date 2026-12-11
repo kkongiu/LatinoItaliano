@@ -23,12 +23,16 @@ class DictionaryRepository {
     if(meta.isEmpty || meta.first['value']!='DEMONSTRATION_ONLY') {
       await db.close();throw StateError('Database dimostrativo non riconosciuto');
     }
-    final prefs=await openDatabase(p.join(root,'learning-prefs-v1.sqlite'),version:1,onCreate:(d,v) async {
+    final prefs=await openDatabase(p.join(root,'learning-prefs-v1.sqlite'),version:2,onCreate:(d,v) async {
       await d.execute('CREATE TABLE pref(k TEXT PRIMARY KEY, v TEXT NOT NULL)');
       await d.execute('CREATE TABLE bookmark(entry_id INTEGER PRIMARY KEY)');
+      await createReviewTable(d);
+    },onUpgrade:(d,oldVersion,newVersion) async {
+      if(oldVersion<2)await createReviewTable(d);
     });
     return DictionaryRepository(db,prefs);
   }
+  static Future<void> createReviewTable(Database d) => d.execute('CREATE TABLE IF NOT EXISTS review_state(entry_id INTEGER PRIMARY KEY, due_ms INTEGER NOT NULL, interval_days INTEGER NOT NULL)');
   Future<Map<String,String>> settings() async =>
     {for(final r in await prefs.query('pref')) r['k'] as String:r['v'] as String};
   Future<void> save(String k,String v) async {
@@ -36,7 +40,12 @@ class DictionaryRepository {
   }
   Future<bool> isSaved(int id) async => (await prefs.query('bookmark',where:'entry_id=?',whereArgs:[id])).isNotEmpty;
   Future<void> toggleSaved(int id) async {
-    if(await isSaved(id)) {await prefs.delete('bookmark',where:'entry_id=?',whereArgs:[id]);}
+    if(await isSaved(id)) {
+      await prefs.transaction((txn) async {
+        await txn.delete('bookmark',where:'entry_id=?',whereArgs:[id]);
+        await txn.delete('review_state',where:'entry_id=?',whereArgs:[id]);
+      });
+    }
     else {await prefs.insert('bookmark',{'entry_id':id});}
   }
   SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const []}) =>
@@ -95,4 +104,32 @@ class DictionaryRepository {
       JOIN profile_topic p ON p.topic_id=g.id
       WHERE s.entry_id=? AND p.profile_id=? AND t.lang='it'
       ORDER BY p.priority DESC,s.sort_order''',[id,profile]);
+
+  Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
+  Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
+      SELECT f.surface,f.analysis_it,g.label_it,g.explanation_it FROM form f
+      LEFT JOIN form_topic ft ON ft.form_id=f.id
+      LEFT JOIN grammar_topic g ON g.id=ft.topic_id
+      WHERE f.entry_id=? AND f.search_key=? ORDER BY f.id''',[id,latinKey(surface)]);
+  Future<List<SearchHit>> dueBookmarks(int nowMs) async{
+    final rows=await prefs.rawQuery('''SELECT b.entry_id FROM bookmark b
+      LEFT JOIN review_state r ON r.entry_id=b.entry_id
+      WHERE r.due_ms IS NULL OR r.due_ms<=? ORDER BY coalesce(r.due_ms,0),b.entry_id''',[nowMs]);
+    final result=<SearchHit>[];
+    for(final r in rows){
+      final e=await db.query('entry',where:'id=?',whereArgs:[r['entry_id']]);
+      if(e.isNotEmpty)result.add(hit(e.first,0));
+    }
+    return result;
+  }
+  Future<void> grade(int id,bool known,int nowMs) async{
+    await prefs.transaction((txn) async{
+      if((await txn.query('bookmark',where:'entry_id=?',whereArgs:[id])).isEmpty)return;
+      final rows=await txn.query('review_state',where:'entry_id=?',whereArgs:[id]);
+      final previous=rows.isEmpty?0:rows.first['interval_days'] as int;
+      final days=known?(previous<=0?1:previous==1?3:(previous*2).clamp(3,60).toInt()):0;
+      final due=nowMs+(known?Duration(days:days):const Duration(minutes:10)).inMilliseconds;
+      await txn.insert('review_state',{'entry_id':id,'due_ms':due,'interval_days':days},conflictAlgorithm:ConflictAlgorithm.replace);
+    });
+  }
 }
