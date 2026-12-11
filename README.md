@@ -49,6 +49,12 @@ Per ogni lemma: verificare paradigma e categoria, separazione delle accezioni, r
 
 Obiettivi indicativi a regime: almeno 50.000 lemmi, 150.000 accezioni, 1 milione di forme riconoscibili. Sono target, non dati disponibili o verificati. La qualità ha precedenza sul conteggio.
 
-## Stato
+## Stato — 11 dicembre 2026
 
-Progetto inizializzato. Nessun dataset acquisito o validato, nessuna app implementata. Licenze del codice originale e politica di distribuzione finale da definire; le licenze delle fonti restano separate.
+- L01–L03: audit iniziale e acquisizioni temporanee di Kaikki, Lewis & Short e Calonghi OCR eseguite su CI. Licenze finali, fonti aggiuntive e archivio raw persistente da completare.
+- L04–L05: schema SQLite e primo importatore TEI verificati su dati reali: 51.596 voci, 101.992 sense, 223.223 cit, zero errori di integrità referenziale. Database di staging, non distribuibile.
+- L06: campione editoriale 100 lemmi congelato, copertura normalizzata 100/100 LS e 88/100 Kaikki; estrazione candidati in sviluppo. Nessuna definizione italiana ancora validata.
+- Calonghi: file ABBYY acquisito con 1.470 elementi page e coordinate dei caratteri; segmentazione e verifica OCR da svolgere.
+- L07–L20: app e motore finale non ancora implementati. Licenze del codice originale e politica di distribuzione finale da definire.
+
+Report misurati: [Kaikki](reports/2026-12-11-kaikki.md), [TEI/OCR](reports/2026-12-11-tei-ocr.md), [staging](reports/2026-12-11-staging.md), [pilot](reports/2026-12-11-pilot.md), [layout Calonghi](reports/2026-12-11-calonghi-layout.md). Solo report numerici pubblicati; non i dati grezzi.
