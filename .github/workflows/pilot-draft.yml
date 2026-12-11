@@ -1,0 +1,26 @@
+name: Italian pilot draft
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/build_pilot_draft.py'
+      - 'data/pilot/draft-v0.jsonl'
+      - '.github/workflows/pilot-draft.yml'
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/build_pilot_draft.py --db build/pilot-draft.sqlite --report reports/local/pilot-draft.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: italian-pilot-draft-metrics
+          path: reports/local/pilot-draft.json
+          retention-days: 7
+          if-no-files-found: error
