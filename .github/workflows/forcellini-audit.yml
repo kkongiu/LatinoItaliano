@@ -1,0 +1,25 @@
+name: Forcellini availability audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/audit_forcellini.py'
+      - '.github/workflows/forcellini-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_forcellini.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: forcellini-availability
+          path: reports/local/forcellini.json
+          retention-days: 7
+          if-no-files-found: error
