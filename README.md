@@ -17,6 +17,10 @@ Il Castiglioni–Mariotti (IL) è il riferimento qualitativo, non una fonte da r
 - Consultazione offline senza dipendenza da AI; AI eventualmente utilizzata durante la redazione, con revisione.
 - Tracciabilità di ogni accezione e citazione, distinzione fra dati importati e redatti, stato di revisione.
 
+## Piattaforme e uso scolastico (11 dicembre 2026)
+
+Target primario vincolante: tablet Android e iPad, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Modalità verifica come opzione da validare con docenti, con solo le funzioni autorizzate; nessuna traduzione automatica delle versioni. Il blocco delle altre app è responsabilità del sistema operativo/gestione scolastica. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
+
 ## Fonti candidate (da verificare prima dell'importazione)
 
 | Fonte | Uso previsto |
@@ -38,7 +42,7 @@ Non importare materiali di diritto incerto nel repository pubblico. Conservare a
 - **L03 — Pilota 100 lemmi:** campione fisso, stratificato per frequenza e complessità; includere res, ago, fero, ratio, cum, ut, peto, virtus, mos, ius. Valutazione semantica, grammaticale e citazioni.
 - **L04 — Importazione estesa:** deduplicazione conservativa, mantenimento di omonimi e accezioni, traduzione italiana con controllo umano.
 - **L05 — Morfologia e benchmark:** confronto fra analizzatori, test su passi di Cesare, Cicerone, Virgilio e Livio; misurare copertura per token e lemma.
-- **L06 — App offline:** ricerca rapida, pagina lemma, analisi di testo e dizionario inverso; scelta della tecnologia client dopo validazione dei dati.
+- **L06 — App offline:** ricerca rapida, pagina lemma, analisi di testo e dizionario inverso; Flutter/Dart come scelta preliminare, build Android e iPadOS e test in modalità aereo.
 - **L07 — Revisione e release:** dati versionati, report di qualità, attribuzioni, aggiornamenti incrementali.
 
 ## Criteri del pilota
