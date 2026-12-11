@@ -1,0 +1,26 @@
+name: Pilot candidate extraction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/extract_pilot_candidates.py'
+      - '.github/workflows/pilot-candidates.yml'
+permissions:
+  contents: read
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/extract_pilot_candidates.py --self-test
+      - run: python3 pipeline/extract_pilot_candidates.py --output reports/local/candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilot-candidate-metrics
+          path: reports/local/candidates.json
+          retention-days: 7
+          if-no-files-found: error
