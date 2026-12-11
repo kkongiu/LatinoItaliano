@@ -40,6 +40,18 @@ void main(){
     final hits=await repo.search('puela');
     expect(hits.any((h)=>h.lemma=='puella'&&h.tier==3),isTrue);
   });
+  test('actual database: all one-edit types are suggestions, not exact matches',() async{
+    for(final input in ['puela','puellla','puellx','pulela']){
+      final hits=await repo.search(input);
+      final match=hits.singleWhere((h)=>h.lemma=='puella');
+      expect(match.tier,3,reason:input);
+      expect(match.distance,1,reason:input);
+    }
+    final plan=await dictionary.rawQuery('''
+      EXPLAIN QUERY PLAN SELECT DISTINCT entry_id FROM entry_typo_key WHERE signature IN (?,?)
+      ''',['puela','puelle']);
+    expect(plan.any((r)=>r['detail'].toString().contains('SEARCH entry_typo_key')),isTrue);
+  });
   test('actual database: profiles do not remove canonical senses',() async{
     final hits=await repo.search('cum');
     final h=hits.singleWhere((h)=>h.tier==0&&h.pos=='congiunzione');

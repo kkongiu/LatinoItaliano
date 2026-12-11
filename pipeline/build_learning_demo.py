@@ -6,6 +6,7 @@ import sqlite3
 import tempfile
 from build_pilot_draft import build
 from import_tei import key
+from typo_index import build_typo_index
 
 DDL = """
 CREATE TABLE curriculum_profile(
@@ -123,6 +124,7 @@ def augment(output):
                 sid=db.execute("SELECT id FROM sense WHERE entry_id=? AND sort_order=?",(eid,order)).fetchone()[0]
                 db.execute("INSERT INTO sense_topic VALUES(?,?)",(sid,topic))
                 if la:db.execute("INSERT INTO example_draft VALUES(?,?,?)",(sid,la,it))
+            build_typo_index(db)
             assert not db.execute("PRAGMA foreign_key_check").fetchall()
             assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
             assert db.execute("SELECT COUNT(*) FROM form WHERE search_key=?",(key("rosae"),)).fetchone()[0]==4

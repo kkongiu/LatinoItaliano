@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-v1.sqlite');
+    final path=p.join(root,'learning-demo-v2.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');
@@ -83,7 +83,14 @@ class DictionaryRepository {
       whereArgs:[k,k+'\uFFFF',k],limit:100);
     for(final r in prefix){if(!ids.containsKey(r['id'])){ids[r['id'] as int]=r;result.add(hit(r,2));}}
     if(k.length>=3 && result.length<20) {
-      for(final r in await db.query('entry',columns:['id','lemma','pos','paradigm','search_key'])){
+      final signatures=typoSignatures(k).toList();
+      final placeholders=List.filled(signatures.length,'?').join(',');
+      final candidates=await db.rawQuery('''
+        SELECT e.id,e.lemma,e.pos,e.paradigm,e.search_key FROM entry e
+        JOIN (SELECT DISTINCT entry_id FROM entry_typo_key
+              WHERE signature IN ($placeholders)) t ON t.entry_id=e.id
+        ''',signatures);
+      for(final r in candidates){
         if(ids.containsKey(r['id']))continue;
         final candidate=r['search_key'] as String;
         if((candidate.length-k.length).abs()>1)continue;

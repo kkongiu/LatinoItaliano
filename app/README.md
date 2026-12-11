@@ -19,7 +19,7 @@ flutter build ios --simulator --debug
 Bootstrap crea i progetti nativi sotto build/ e copia codice e database SQLite dimostrativo. Per rigenerare spostare la precedente directory build/flutter_app; nessuna cancellazione automatica. Per dispositivi reali usare firma e toolchain appropriate; nessuna distribuzione store automatizzata. L'asset include solo dati editoriali demo originali (100 lemmi, 111 record, 331 gruppi, 25 analisi, 14 temi, 3 esempi). Nessun dump di terzi.
 
 ## Funzioni
-- Lookup esatto, prefisso, varianti i/j v/u e refusi di distanza 1, con distinzione esplicita. Ricerca inversa semplice; scansione full corpus per refusi solo accettabile sul piccolo demo, sostituire con indice prima del lessico esteso.
+- Lookup esatto, prefisso, varianti i/j v/u e refusi di distanza 1, con distinzione esplicita. Ricerca inversa semplice; indice SQLite per i candidati a un singolo refuso (inserimento, cancellazione, sostituzione o trasposizione); i risultati sono verificati con la distanza di modifica e non sostituiscono la query.
 - Forme ambigue mantenute (es. rosae, vis), omonimi distinti.
 - Layout tablet adattivo, testo scalabile, interlinea, spaziatura, tema scuro, concentrazione reversibile, ripresa query/voce facoltativa, segnalibri locali.
 - 15 profili indirizzo-anno e neutralità; solo scientifico II e classico IV hanno priorità editoriali dimostrative. Non rappresentano programmi nazionali rigidi; argomenti e istituto specifico da aggiungere.

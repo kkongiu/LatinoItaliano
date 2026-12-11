@@ -9,6 +9,15 @@ String latinKey(String input) {
   }
   return s;
 }
+Set<String> typoSignatures(String key) {
+  final characters = key.runes.toList();
+  return {
+    key,
+    for (var i = 0; i < characters.length; i++)
+      String.fromCharCodes([...characters.take(i), ...characters.skip(i + 1)]),
+  };
+}
+
 int editDistance(String a, String b) {
   final m=List.generate(a.length+1,(_)=>List<int>.filled(b.length+1,0));
   for(var i=0;i<=a.length;i++){m[i][0]=i;}
