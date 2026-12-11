@@ -1,0 +1,26 @@
+name: Calonghi boundary ranking
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/rank_calonghi_boundaries.py'
+      - '.github/workflows/calonghi-boundaries.yml'
+permissions:
+  contents: read
+jobs:
+  boundaries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/rank_calonghi_boundaries.py --self-test
+      - run: python3 pipeline/rank_calonghi_boundaries.py --output reports/local/calonghi-boundaries.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calonghi-boundary-metrics
+          path: reports/local/calonghi-boundaries.json
+          retention-days: 7
+          if-no-files-found: error
