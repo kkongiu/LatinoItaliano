@@ -1,0 +1,41 @@
+String latinKey(String input) {
+  const groups = {
+    'a': 'āăáàâäãå', 'e':'ēĕéèêë', 'i':'īĭíìîïj',
+    'o':'ōŏóòôöõ', 'u':'ūŭúùûüv', 'y':'ȳýÿ',
+  };
+  var s = input.trim().toLowerCase().replaceAll(RegExp(r'[\u0300-\u036f]'), '');
+  for (final g in groups.entries) {
+    for (final ch in g.value.split('')) {s=s.replaceAll(ch,g.key);}
+  }
+  return s;
+}
+int editDistance(String a, String b) {
+  final m=List.generate(a.length+1,(_)=>List<int>.filled(b.length+1,0));
+  for(var i=0;i<=a.length;i++){m[i][0]=i;}
+  for(var j=0;j<=b.length;j++){m[0][j]=j;}
+  int min(int x,int y)=>x<y?x:y;
+  for(var i=1;i<=a.length;i++){
+    for(var j=1;j<=b.length;j++){
+      m[i][j]=min(min(m[i-1][j]+1,m[i][j-1]+1),m[i-1][j-1]+(a[i-1]==b[j-1]?0:1));
+      if(i>1 && j>1 && a[i-1]==b[j-2] && a[i-2]==b[j-1]){m[i][j]=min(m[i][j],m[i-2][j-2]+1);}
+    }
+  }
+  return m[a.length][b.length];
+}
+class SearchHit {
+  final int id,tier,distance;
+  final String lemma,pos,paradigm;
+  final List<String> analyses;
+  const SearchHit({required this.id,required this.lemma,required this.pos,required this.paradigm,
+    required this.tier,this.distance=0,this.analyses=const []});
+}
+List<SearchHit> rankHits(Iterable<SearchHit> hits){
+  final out=hits.toList();
+  out.sort((a,b){
+    final t=a.tier.compareTo(b.tier);if(t!=0)return t;
+    final d=a.distance.compareTo(b.distance);if(d!=0)return d;
+    final w=a.lemma.compareTo(b.lemma);if(w!=0)return w;
+    return a.id.compareTo(b.id);
+  });
+  return out;
+}
