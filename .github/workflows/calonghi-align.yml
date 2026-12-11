@@ -1,0 +1,26 @@
+name: Calonghi headword alignment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/extract_calonghi.py'
+      - '.github/workflows/calonghi-align.yml'
+permissions:
+  contents: read
+jobs:
+  alignment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/extract_calonghi.py --self-test
+      - run: python3 pipeline/extract_calonghi.py --output reports/local/calonghi-align.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calonghi-alignment-metrics
+          path: reports/local/calonghi-align.json
+          retention-days: 7
+          if-no-files-found: error
