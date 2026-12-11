@@ -10,13 +10,12 @@ Flutter/Dart con SQLite precompilato e incluso nel pacchetto di installazione. P
 
 UI tablet-first: ricerca e risultati a sinistra, voce a destra in landscape; navigazione a schermate in portrait. Tastiera fisica, dimensione font regolabile, supporto accessibilità, ricerca senza quantità vocaliche, v/u e i/j con disambiguazione; mantenere grafia originale nelle voci.
 
-## Modalità scolastiche proposte (da validare con docenti)
-Studio: vocabolario bidirezionale, paradigmi, riconoscimento forme flesse, eventuali esercizi.
-Verifica: vocabolario tradizionale, con analisi morfologica e paradigmi completi configurabili in base alle regole del docente; niente analisi di testi, esercizi, traduzione automatica, AI o appunti non autorizzati. Non dichiarare la modalità a prova di manomissione: blocco delle altre app e gestione delle impostazioni tramite strumenti OS/MDM e supervisione docente. Su iPad valutare Accesso Guidato; su Android valutare modalità dispositivo gestito. L'uso nelle verifiche richiede autorizzazione scolastica.
+## Consultazione essenziale facoltativa
+Vista essenziale liberamente reversibile, senza PIN, blocchi, disabilitazioni forzate o controllo di altre app. Tutti gli strumenti, inclusi quelli compensativi, rimangono disponibili. Non è una modalità di sicurezza. Le regole di utilizzo nelle verifiche spettano alla scuola. Nessuna traduzione automatica delle versioni.
 
 ## Criteri di accettazione (target da misurare)
-- Installazione e primo avvio in modalità aereo; tutte le funzioni previste operanti senza rete.
-- Ricerca per lemma, prefisso, forma flessa se abilitata e significato italiano; risultati disambiguati e citazioni leggibili.
+- Primo avvio dopo installazione, in modalità aereo; tutte le funzioni previste operanti senza rete.
+- Ricerca per lemma, prefisso, forma flessa e significato italiano; risultati disambiguati e citazioni leggibili.
 - Test su tablet Android e iPad fisici, portrait/landscape, tastiera e touch.
 - Ricerca p95 <= 200 ms su dispositivi scolastici di riferimento da definire, dopo avvio.
 - Budget indicativo per database e indici <= 250 MB, da rivedere dopo audit; nessuna riduzione della qualità lessicografica solo per rispettare il budget.
