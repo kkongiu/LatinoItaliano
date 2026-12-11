@@ -25,6 +25,10 @@ Target primario vincolante: tablet Android e iPad, con vocabolario completo incl
 
 Progettazione inclusiva per dislessia, altri DSA e ADHD: stesso vocabolario integrale, viste progressive, tipografia e spaziatura personalizzabili, ricerca tollerante ai refusi, modalità concentrazione, sintesi vocale realmente offline da validare, accessibilità di sistema. Nessuna raccolta di diagnosi. Requisiti P0 e criteri di test in [docs/accessibility.md](docs/accessibility.md); incidono su L04 (schema), L06 (pilota), L11–L15 (client) e L17–L18 (validazione).
 
+## Supporto attivo all'apprendimento
+
+Priorità P0: ridurre lo sforzo di ricerca, comprensione grammaticale e navigazione, con spiegazioni progressive, mappe grammaticali, lettura assistita offline e ripresa del punto di lettura. Nessuna diagnosi obbligatoria né restrizione delle funzioni. Criteri misurabili e test con studenti: [supporto all'apprendimento](docs/learning-support.md).
+
 ## Personalizzazione didattica
 
 Profilo offline e facoltativo per indirizzo scolastico, anno e argomenti svolti. Suggerimenti, esempi e spiegazioni contestualizzati senza ridurre il vocabolario o nascondere ambiguità; modalità neutra sempre disponibile. Specifiche e test: [profili didattici](docs/educational-profiles.md).
