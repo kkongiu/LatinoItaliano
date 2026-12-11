@@ -1,0 +1,37 @@
+name: Data quality and classical coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/benchmark_lookup.py'
+      - 'pipeline/release_audit.py'
+      - 'pipeline/build_learning_demo.py'
+      - '.github/workflows/data-quality.yml'
+permissions:
+  contents: read
+jobs:
+  demo-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/build_learning_demo.py --db build/learning.sqlite
+      - run: python3 pipeline/release_audit.py --db build/learning.sqlite --expect-blocked
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/benchmark_lookup.py --self-test
+      - run: python3 pipeline/benchmark_lookup.py --output reports/local/coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: classical-coverage-metrics
+          path: reports/local/coverage.json
+          retention-days: 7
+          if-no-files-found: error
