@@ -1,0 +1,27 @@
+name: SQLite TEI staging
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/schema.sql'
+      - 'pipeline/import_tei.py'
+      - '.github/workflows/tei-staging.yml'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/import_tei.py --self-test
+      - run: python3 pipeline/import_tei.py --download --db build/ls-staging.sqlite --report reports/local/ls-import.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ls-import-metrics
+          path: reports/local/ls-import.json
+          retention-days: 7
+          if-no-files-found: error
