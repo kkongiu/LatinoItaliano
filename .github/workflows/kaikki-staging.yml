@@ -1,0 +1,26 @@
+name: Kaikki staging
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/import_kaikki.py'
+      - '.github/workflows/kaikki-staging.yml'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/import_kaikki.py --self-test
+      - run: python3 pipeline/import_kaikki.py --output reports/local/kaikki-staging.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kaikki-staging-metrics
+          path: reports/local/kaikki-staging.json
+          retention-days: 7
+          if-no-files-found: error
