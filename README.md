@@ -21,6 +21,10 @@ Il Castiglioni–Mariotti (IL) è il riferimento qualitativo, non una fonte da r
 
 Target primario vincolante: tablet Android e iPad, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Modalità verifica come opzione da validare con docenti, con solo le funzioni autorizzate; nessuna traduzione automatica delle versioni. Il blocco delle altre app è responsabilità del sistema operativo/gestione scolastica. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
 
+## Accessibilità prioritaria
+
+Progettazione inclusiva per dislessia, altri DSA e ADHD: stesso vocabolario integrale, viste progressive, tipografia e spaziatura personalizzabili, ricerca tollerante ai refusi, modalità concentrazione, sintesi vocale realmente offline da validare, accessibilità di sistema. Nessuna raccolta di diagnosi. Requisiti P0 e criteri di test in [docs/accessibility.md](docs/accessibility.md); incidono su L02 (schema), L03 (pilota), L06 (client) e L07 (validazione).
+
 ## Fonti candidate (da verificare prima dell'importazione)
 
 | Fonte | Uso previsto |
