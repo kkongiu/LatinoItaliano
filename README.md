@@ -19,11 +19,11 @@ Il Castiglioni–Mariotti (IL) è il riferimento qualitativo, non una fonte da r
 
 ## Piattaforme e uso scolastico (11 dicembre 2026)
 
-Target primario vincolante: tablet Android e iPad, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Modalità verifica come opzione da validare con docenti, con solo le funzioni autorizzate; nessuna traduzione automatica delle versioni. Il blocco delle altre app è responsabilità del sistema operativo/gestione scolastica. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
+Target primario vincolante: tablet Android e iPad, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Vista essenziale facoltativa, liberamente reversibile, senza PIN, blocchi o disabilitazioni imposte; nessuna traduzione automatica delle versioni. Le regole di utilizzo durante le verifiche spettano alla scuola. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
 
 ## Accessibilità prioritaria
 
-Progettazione inclusiva per dislessia, altri DSA e ADHD: stesso vocabolario integrale, viste progressive, tipografia e spaziatura personalizzabili, ricerca tollerante ai refusi, modalità concentrazione, sintesi vocale realmente offline da validare, accessibilità di sistema. Nessuna raccolta di diagnosi. Requisiti P0 e criteri di test in [docs/accessibility.md](docs/accessibility.md); incidono su L02 (schema), L03 (pilota), L06 (client) e L07 (validazione).
+Progettazione inclusiva per dislessia, altri DSA e ADHD: stesso vocabolario integrale, viste progressive, tipografia e spaziatura personalizzabili, ricerca tollerante ai refusi, modalità concentrazione, sintesi vocale realmente offline da validare, accessibilità di sistema. Nessuna raccolta di diagnosi. Requisiti P0 e criteri di test in [docs/accessibility.md](docs/accessibility.md); incidono su L04 (schema), L06 (pilota), L11–L15 (client) e L17–L18 (validazione).
 
 ## Fonti candidate (da verificare prima dell'importazione)
 
@@ -41,13 +41,7 @@ Non importare materiali di diritto incerto nel repository pubblico. Conservare a
 
 ## Roadmap
 
-- **L01 — Audit fonti:** individuare download integrali, verificare licenze, misurare lemmi reali, copertura italiana, duplicati e qualità.
-- **L02 — Modello dati:** SQLite, importatori Python riproducibili, provenienza per accezione, normalizzazione Unicode e indici.
-- **L03 — Pilota 100 lemmi:** campione fisso, stratificato per frequenza e complessità; includere res, ago, fero, ratio, cum, ut, peto, virtus, mos, ius. Valutazione semantica, grammaticale e citazioni.
-- **L04 — Importazione estesa:** deduplicazione conservativa, mantenimento di omonimi e accezioni, traduzione italiana con controllo umano.
-- **L05 — Morfologia e benchmark:** confronto fra analizzatori, test su passi di Cesare, Cicerone, Virgilio e Livio; misurare copertura per token e lemma.
-- **L06 — App offline:** ricerca rapida, pagina lemma, analisi di testo e dizionario inverso; Flutter/Dart come scelta preliminare, build Android e iPadOS e test in modalità aereo.
-- **L07 — Revisione e release:** dati versionati, report di qualità, attribuzioni, aggiornamenti incrementali.
+Piano operativo aggiornato: [L01–L20](docs/roadmap.md). Sostituisce la scaletta iniziale L01–L07. La issue #1 resta il punto di partenza.
 
 ## Criteri del pilota
 
