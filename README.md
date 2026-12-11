@@ -60,9 +60,9 @@ Obiettivi indicativi a regime: almeno 50.000 lemmi, 150.000 accezioni, 1 milione
 ## Stato — 11 dicembre 2026
 
 - L01–L03: audit iniziale e acquisizioni temporanee di Kaikki, Lewis & Short e Calonghi OCR eseguite su CI. Licenze finali, fonti aggiuntive e archivio raw persistente da completare.
-- L04–L05: schema SQLite e primo importatore TEI verificati su dati reali: 51.596 voci, 101.992 sense, 223.223 cit, zero errori di integrità referenziale. Database di staging, non distribuibile.
-- L06: campione editoriale 100 lemmi congelato, copertura normalizzata 100/100 LS e 88/100 Kaikki; estrazione candidati in sviluppo. Nessuna definizione italiana ancora validata.
-- Calonghi: file ABBYY acquisito con 1.470 elementi page e coordinate dei caratteri; segmentazione e verifica OCR da svolgere.
+- L04–L05: schema SQLite e importatore TEI verificati su dati reali; staging Kaikki (90.300 record, 162.314 sense) verificato. Lewis & Short: 51.596 voci, 101.992 sense, 223.223 cit, zero errori di integrità referenziale. Database di staging, non distribuibile.
+- L06: campione 100 lemmi, copertura candidata LS 100/100, Calonghi 97/100, Kaikki 88/100. Pilota italiano v0 costruito e testato (111 record, 331 gruppi di significato), esclusivamente DEMONSTRATION_ONLY. Nessuna definizione italiana validata.
+- Calonghi: 1.470 elementi page, 204.509 righe con coordinate e 22.025 candidati inizio voce; confini e accuratezza da verificare. Forcellini v1.3: wrapper HTML, nessun database lessicale separato trovato.
 - L07–L20: app e motore finale non ancora implementati. Licenze del codice originale e politica di distribuzione finale da definire.
 
-Report misurati: [Kaikki](reports/2026-12-11-kaikki.md), [TEI/OCR](reports/2026-12-11-tei-ocr.md), [staging](reports/2026-12-11-staging.md), [pilot](reports/2026-12-11-pilot.md), [layout Calonghi](reports/2026-12-11-calonghi-layout.md). Solo report numerici pubblicati; non i dati grezzi.
+Report misurati: [Kaikki](reports/2026-12-11-kaikki.md), [TEI/OCR](reports/2026-12-11-tei-ocr.md), [staging](reports/2026-12-11-staging.md), [pilot](reports/2026-12-11-pilot.md), [layout Calonghi](reports/2026-12-11-calonghi-layout.md). [Checkpoint fase 1](reports/2026-12-11-phase1-checkpoint.md). Pubblicati report numerici e bozze editoriali originali, non i dati grezzi delle fonti. La fase lessicografica non è conclusa.
