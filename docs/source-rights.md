@@ -11,3 +11,12 @@ Queste verifiche documentali permettono lo sviluppo di importatori; non sono par
 | Castiglioni–Mariotti | riferimento qualitativo | Nessuna estrazione o riproduzione del database proprietario. |
 
 Il rilascio del vocabolario finale resta subordinato a revisione filologica e verifica delle attribuzioni dei singoli contenuti. In particolare, non è ancora stabilito quale parte delle definizioni italiane sarà originale o derivata.
+
+## Estensione del 12 dicembre — fonti italiane storiche
+
+Il [rapporto con scansioni, locator e prove OCR](../reports/2026-12-12-calonghi-vallauri-audit.md) distingue accesso, versione e diritti:
+
+- **Georges–Calonghi 1898 (Toronto):** PDF della scansione contrassegnato pubblico dominio su Commons; OCR DjVu scaricato e campionato, non preso come ripubblicabile per estensione automatica. Fonte di confronto complementare al 1896, non sommare i due corpora.
+- **Calonghi–Rivoire 1895:** direzione italiano→latino verificata sull'immagine di *ragione*. OCR disponibile; la specifica digitalizzazione/derivato non è approvata per redistribuzione da questo audit.
+- **Vallauri 1877 (Mori):** scheda attiva, due link ai PDF in 404. Alternative Google di altra edizione individuate, file e condizioni non verificati; nessuna importazione. **Bazzarini–Vallauri:** catalogato, copia digitale completa non verificata.
+- **Olivetti:** [condizioni](https://www.dizionario-latino.com/dizionario-latino-termini.php) non consentono estrazione o riuso in massa senza permesso. **Castiglioni–Mariotti, Campanini–Carboni moderno e Vallauri/Systems** sono riferimenti, non fonti da estrarre. Nessuna licenza di esportazione presunta per Lemma o per altri portali.
