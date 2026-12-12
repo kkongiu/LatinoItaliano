@@ -34,3 +34,7 @@ Vedi [profili didattici](educational-profiles.md). Integrare in L04 metadati did
 
 ## Gate e parallelismo
 L01–L03 prima della scelta delle fonti. L04–L06 prima dell'estensione L07. L11 e prototipo accessibile L12–L13 possono partire dopo L04 con fixture chiaramente dimostrative, in parallelo al lessico. L08–L10 e L07 possono avanzare per lotti. Nessuna release definitiva prima della validazione linguistica, dei test di accessibilità, offline e di distribuzione. Ogni milestone: commit, test eseguiti e risultati effettivi, limiti, eventuali blocker, issue aggiornata. Non inventare metriche o risultati di test.
+
+## Priorità aggiornata — 12 dicembre 2026
+Decisione di Gianluca: completare il database e il prodotto di base prima della rete neurale. L01–L07, L08–L10 e funzioni essenziali L11–L19 precedono L20, release base 1.0; N01–N11 sono sospesi fino alla 1.0 validata e sono eventuale filone 1.1. Non rendere la rete necessaria all'app o al rilascio. Conservare gli esperimenti esistenti senza promozione.
+L06: consolidare gli ancoraggi, confrontare fonti, mantenere omonimi e provenienza, rivedere indipendentemente tutti i sensi del pilota; estendere a 1000 e poi a lotti più ampi solo dopo il gate. L10: aggiungere corpus bilingue interno di collaudo con traduzioni lecite e annotate, senza traduzione automatica nell'app (protocollo nel ramo experiment/l10-translation-benchmark). Nessuna dichiarazione di completamento sulla base di semplici corrispondenze lessicali.
