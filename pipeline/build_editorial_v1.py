@@ -14,7 +14,7 @@ BASE=ROOT/"data/pilot/draft-v0.jsonl"
 def require(condition,message):
     if not condition:raise ValueError(message)
 def apply(output,delta):
-    require(delta["version"] in (1,2) and delta["base"]=="data/pilot/draft-v0.jsonl","wrong base")
+    require(delta["version"] in (1,2,3) and delta["base"]=="data/pilot/draft-v0.jsonl","wrong base")
     require(delta["status"]=="proposed_pending_independent_review","not a draft")
     base={r["id"]:r for r in map(json.loads,BASE.read_text(encoding="utf-8").splitlines())}
     seen=set()
@@ -40,6 +40,8 @@ def apply(output,delta):
         require(e["source_refs"] and all(s in delta["sources"] for s in e["source_refs"]),"missing source references")
         require(e["senses"] and all(s["order"]==n and s["status"]=="draft" and s["gloss"].strip() for n,s in enumerate(e["senses"],1)),"invalid new senses")
         seen.add(e["id"])
+    if delta["version"]==3:
+        require(seen==set(base)|{e["id"] for e in delta["additions"]},"v3 missing editorial observations")
     build(output)
     counts=Counter()
     try:
