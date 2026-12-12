@@ -5,6 +5,7 @@ import argparse
 import json
 from pathlib import Path
 import sqlite3
+from license_audit import check_bundle, read_json, ROOT
 
 def audit(path):
     if not path.is_file():raise FileNotFoundError(path)
@@ -52,8 +53,21 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--db",type=Path,required=True)
     p.add_argument("--expect-blocked",action="store_true")
+    p.add_argument("--bundle",type=Path,help="Directory containing the lexical bundle manifest and this DB")
+    p.add_argument("--channel",choices=["github","direct","google-play","app-store"])
     args=p.parse_args()
     result=audit(args.db)
+    if not args.expect_blocked:
+        try:
+            if args.bundle is None or args.channel is None:
+                raise ValueError("release requires --bundle and --channel")
+            manifest=read_json(args.bundle/"manifest.json")
+            if args.db.resolve() not in {(args.bundle/c["path"]).resolve() for c in manifest["components"]}:
+                raise ValueError("audited database is not a bundle component")
+            result["license_gate"]=check_bundle(args.bundle,read_json(ROOT/"data/licenses/source-registry.json"),args.channel)
+        except (ValueError,KeyError,TypeError,OSError,sqlite3.Error) as e:
+            result["license_gate"]={"metadata_gate_pass":False,"error":str(e)}
+            result["release_ready"]=False
     print(json.dumps(result,ensure_ascii=False,indent=2))
     if args.expect_blocked:
         if result["release_ready"]:raise SystemExit("ERROR: demo unexpectedly passed release gate")
