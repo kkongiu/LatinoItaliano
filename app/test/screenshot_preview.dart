@@ -17,10 +17,19 @@ void main() {
     late Database dictionary,prefs;
     late DictionaryRepository repo;
     await tester.runAsync(() async {
-      final font=FontLoader('Ahem');
+      final font=FontLoader('PreviewSans');
       font.addFont(Future.value(ByteData.sublistView(
         File('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf').readAsBytesSync())));
       await font.load();
+      final icons=FontLoader('MaterialIcons');
+      final sdk=Platform.environment['FLUTTER_ROOT'];
+      if(sdk!=null){
+        final file=File('$sdk/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
+        if(file.existsSync()){
+          icons.addFont(Future.value(ByteData.sublistView(file.readAsBytesSync())));
+          await icons.load();
+        }
+      }
       sqfliteFfiInit();
       dictionary=await databaseFactoryFfi.openDatabase(File('assets/learning-demo.sqlite').absolute.path,options:OpenDatabaseOptions(readOnly:true));
       prefs=await databaseFactoryFfi.openDatabase(inMemoryDatabasePath);
@@ -33,7 +42,7 @@ void main() {
     final boundary=GlobalKey();
     await tester.pumpWidget(RepaintBoundary(key:boundary,child:MaterialApp(
       debugShowCheckedModeBanner:false,
-      theme:ThemeData(useMaterial3:true,colorScheme:ColorScheme.fromSeed(seedColor:const Color(0xff315c73))),
+      theme:ThemeData(useMaterial3:true,fontFamily:'PreviewSans',colorScheme:ColorScheme.fromSeed(seedColor:const Color(0xff315c73))),
       home:DictionaryScreen(repo:repo,profile:'scientifico-2',focus:false,dark:false,
         remember:true,scale:1,spacing:1.5,letters:0,onSetting:repo.save),
     )));
