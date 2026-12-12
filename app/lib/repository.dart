@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-b062.sqlite');
+    final path=p.join(root,'learning-demo-b067.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');
@@ -123,6 +123,8 @@ class DictionaryRepository {
 
   Future<List<Map<String,Object?>>> annotations(int id) => db.rawQuery('''SELECT s.sort_order,n.note,n.decision
       FROM demo_editorial_note n JOIN sense s ON s.id=n.sense_id WHERE s.entry_id=? ORDER BY s.sort_order''',[id]);
+  Future<List<Map<String,Object?>>> classicalExamples(int id) => db.rawQuery('''SELECT s.sort_order,x.author,x.work,x.locus,x.latin,x.italian,x.status
+      FROM classical_example x JOIN sense s ON s.id=x.sense_id WHERE s.entry_id=? ORDER BY s.sort_order,x.author,x.locus''',[id]);
   Future<List<Map<String,Object?>>> locutions(int id) => db.rawQuery('''SELECT s.sort_order,l.latin,l.italian,l.note
       FROM demo_locution l JOIN sense s ON s.id=l.sense_id WHERE s.entry_id=? ORDER BY s.sort_order,l.latin''',[id]);
   Future<List<Map<String,Object?>>> contextSuggestions(int id,String context) async {

@@ -1,0 +1,21 @@
+name: B067 classical examples and offline database
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/audit_b067.py'
+      - 'pipeline/build_b067.py'
+      - 'data/expansion/b067-classical-examples.json'
+      - '.github/workflows/b067.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_b067.py
+      - run: python3 pipeline/build_b067.py --db build/b067.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b067.sqlite --expect-blocked

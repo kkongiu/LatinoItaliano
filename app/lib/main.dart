@@ -115,7 +115,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   List<Map<String,Object?>> contextHints=[],paradigmForms=[];
   List<SearchHit> hits=[];
   SearchHit? selected;
-  List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[];
+  List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[],classical=[];
   bool reverse=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
   bool showDetail=false,settingsOpen=false;
   String? error;
@@ -160,16 +160,17 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
     ++contextSerial;contextController.clear();
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];contextHints=[];paradigmForms=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];classical=[];contextHints=[];paradigmForms=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
       final notes=await widget.repo.annotations(h.id);
       final forms=await widget.repo.allForms(h.id);
       final phrases=await widget.repo.locutions(h.id);
+      final examples=await widget.repo.classicalExamples(h.id);
       final grammar=await widget.repo.formDetails(h.id,controller.text);
       final isSaved=await widget.repo.isSaved(h.id);
       if(!mounted||seq!=detailSerial)return;
-      setState((){senses=data;paradigmForms=forms;annotations=notes;locutions=phrases;formDetails=grammar;saved=isSaved;detailBusy=false;});
+      setState((){senses=data;paradigmForms=forms;annotations=notes;locutions=phrases;classical=examples;formDetails=grammar;saved=isSaved;detailBusy=false;});
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
@@ -292,6 +293,15 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
         const Text('Note redazionali (bozza)',style:TextStyle(fontWeight:FontWeight.bold)),
         for(final n in annotations)Text('${n['sort_order']}. ${n['note']}',style:reading),
       ],
+      if(classical.isNotEmpty)...[
+        const Text('Esempi d’autore (traduzioni e associazioni in bozza)',style:TextStyle(fontWeight:FontWeight.bold)),
+        for(final e in classical)if(visible.any((s)=>s['sort_order']==e['sort_order']))
+          Card(child:Padding(padding:const EdgeInsets.all(12),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
+            Text(e['latin'] as String,style:reading.copyWith(fontStyle:FontStyle.italic)),
+            Text(e['italian'] as String,style:reading),
+            Text(e['author'].toString()+', '+e['work'].toString()+', '+e['locus'].toString()+' · accezione '+e['sort_order'].toString(),style:Theme.of(context).textTheme.bodySmall),
+          ]))),
+      ],
       if(locutions.isNotEmpty)...[
         const Text('Locuzioni (bozza)',style:TextStyle(fontWeight:FontWeight.bold)),
         for(final l in locutions)ListTile(contentPadding:EdgeInsets.zero,title:Text(l['latin'] as String),subtitle:Text(l['italian'] as String)),
@@ -307,7 +317,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
       return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
-        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1155 lemmi · bozze non validate'))),
+        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1593 lemmi · bozze non validate'))),
         if(settingsOpen)Flexible(flex:2,child:SingleChildScrollView(child:settings())),
         if(!wide&&showDetail)Align(alignment:Alignment.centerLeft,child:TextButton.icon(onPressed:()=>setState(()=>showDetail=false),icon:const Icon(Icons.arrow_back),label:const Text('Torna alla ricerca'))),
         Expanded(flex:3,child:wide?Row(children:[
