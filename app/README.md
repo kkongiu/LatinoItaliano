@@ -1,6 +1,6 @@
 # Prototipo tablet — sviluppo locale
 
-Stato: v0.1.0 compilato con successo per Android debug e iPad simulatore il 2026-12-11. v0.2.0 aggiunge schede grammaticali, spiegazioni collegate alle forme e ripasso locale facoltativo; build/test successivi da verificare. Non è un vocabolario scolastico validato.
+Stato C32: database dimostrativo originale di 1.000 chiavi, morfologia ampliata, elenco delle forme e suggerimenti contestuali facoltativi. CI Android/iPad simulator separata; verificare il report C27–C32 per l'esito. Non è un vocabolario scolastico validato.
 
 ## Compilazione
 Richiede Flutter 3.50.3 (versione verificata nel primo CI), Python 3 e toolchain Android; Xcode su macOS per iPadOS. Da root repository:
@@ -16,7 +16,7 @@ flutter build apk --debug
 flutter build ios --simulator --debug
 ```
 
-Bootstrap crea i progetti nativi sotto build/ e copia codice e database SQLite dimostrativo. Per rigenerare spostare la precedente directory build/flutter_app; nessuna cancellazione automatica. Per dispositivi reali usare firma e toolchain appropriate; nessuna distribuzione store automatizzata. L'asset include solo dati editoriali demo originali (100 lemmi, 111 record, 331 gruppi, 25 analisi, 14 temi, 3 esempi). Nessun dump di terzi.
+Bootstrap crea i progetti nativi sotto build/ e copia codice e database SQLite dimostrativo. Per rigenerare spostare la precedente directory build/flutter_app; nessuna cancellazione automatica. Per dispositivi reali usare firma e toolchain appropriate; nessuna distribuzione store automatizzata. L'asset include solo dati editoriali demo originali (1.000 chiavi, 1.025 identità, 2.038 accezioni in bozza, analisi morfologiche originali e temi grammaticali). Nessun dump di terzi. I 5.000 lemmi sperimentali multifuente non sono inclusi; eventuali componenti esterni devono superare i gate di diritti, integrità e revisione.
 
 ## Funzioni
 - Lookup esatto, prefisso, varianti i/j v/u e refusi di distanza 1, con distinzione esplicita. Ricerca inversa semplice; scansione full corpus per refusi solo accettabile sul piccolo demo, sostituire con indice prima del lessico esteso.

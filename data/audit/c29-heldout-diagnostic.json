@@ -184,12 +184,14 @@
     {
       "surface": "legunt",
       "lemma": "lego",
-      "expected": true
+      "expected": true,
+      "draft_id": "l07-a-016"
     },
     {
       "surface": "legant",
       "lemma": "lego",
-      "expected": false
+      "expected": false,
+      "draft_id": "l07-a-016"
     },
     {
       "surface": "ferunt",
@@ -255,6 +257,12 @@
       "surface": "spibus",
       "lemma": "spes",
       "expected": false
+    },
+    {
+      "surface": "legant",
+      "lemma": "lego",
+      "draft_id": "l07-a-101",
+      "expected": true
     }
   ]
 }

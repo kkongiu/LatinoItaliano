@@ -48,7 +48,8 @@ def build(output):
             morph_results=[]
             for p in spec["morphology"]:
                 exists=bool(db.execute("""SELECT 1 FROM form f JOIN entry e ON e.id=f.entry_id
-                    WHERE f.search_key=? AND e.search_key=? LIMIT 1""",(key(p["surface"]),key(p["lemma"]))).fetchone())
+                    JOIN draft_identity d ON d.entry_id=e.id
+                    WHERE f.search_key=? AND e.search_key=? AND (? IS NULL OR d.draft_id=?) LIMIT 1""",(key(p["surface"]),key(p["lemma"]),p.get("draft_id"),p.get("draft_id"))).fetchone())
                 morph_results.append({**p,"retrieved":exists,"pass":exists==p["expected"]})
             context_results=[]
             for p in spec["context"]:
