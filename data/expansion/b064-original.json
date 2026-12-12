@@ -1,0 +1,6052 @@
+[
+  {
+    "id": "biennio-b064-001",
+    "lemma": "thebanus",
+    "pos": "aggettivo",
+    "paradigm": "thebanus, thebana, thebanum",
+    "glosses": [
+      "tebano, di Tebe"
+    ],
+    "kind": "adj",
+    "stem": "theban",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-002",
+    "lemma": "sin",
+    "pos": "congiunzione",
+    "paradigm": "sin",
+    "glosses": [
+      "ma se, se invece"
+    ],
+    "kind": "inv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-003",
+    "lemma": "salto",
+    "pos": "verbo",
+    "paradigm": "salto, saltas, saltavi, saltatum, saltare",
+    "glosses": [
+      "danzare, ballare",
+      "saltare"
+    ],
+    "kind": "v1",
+    "stem": "salt",
+    "pf": "saltavi",
+    "sup": "saltatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-004",
+    "lemma": "Pelopidas",
+    "pos": "nome proprio",
+    "paradigm": "Pelopidas, Pelopidae",
+    "glosses": [
+      "Pelopida, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Pelopidae Pelopidae Pelopidam Pelopida",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-005",
+    "lemma": "Phocion",
+    "pos": "nome proprio",
+    "paradigm": "Phocion, Phocionis",
+    "glosses": [
+      "Focione, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Phocionis Phocioni Phocionem Phocione",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-006",
+    "lemma": "regius",
+    "pos": "aggettivo",
+    "paradigm": "regius, regia, regium",
+    "glosses": [
+      "regale, del re"
+    ],
+    "kind": "adj",
+    "stem": "regi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-007",
+    "lemma": "regia",
+    "pos": "sostantivo femminile",
+    "paradigm": "regia, regiae",
+    "glosses": [
+      "reggia, palazzo reale"
+    ],
+    "kind": "first_f",
+    "stem": "regi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-008",
+    "lemma": "strenuus",
+    "pos": "aggettivo",
+    "paradigm": "strenuus, strenua, strenuum",
+    "glosses": [
+      "energico, valoroso"
+    ],
+    "kind": "adj",
+    "stem": "strenu",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-009",
+    "lemma": "erudio",
+    "pos": "verbo",
+    "paradigm": "erudio, erudis, erudivi, eruditum, erudire",
+    "glosses": [
+      "istruire, educare"
+    ],
+    "kind": "v4",
+    "stem": "erud",
+    "pf": "erudivi",
+    "sup": "eruditum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-010",
+    "lemma": "canto",
+    "pos": "verbo",
+    "paradigm": "canto, cantas, cantavi, cantatum, cantare",
+    "glosses": [
+      "cantare",
+      "celebrare in versi"
+    ],
+    "kind": "v1",
+    "stem": "cant",
+    "pf": "cantavi",
+    "sup": "cantatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-011",
+    "lemma": "opera",
+    "pos": "sostantivo femminile",
+    "paradigm": "opera, operae",
+    "glosses": [
+      "opera, attività",
+      "impegno, aiuto"
+    ],
+    "kind": "first_f",
+    "stem": "oper",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-012",
+    "lemma": "arx",
+    "pos": "sostantivo femminile",
+    "paradigm": "arx, arcis",
+    "glosses": [
+      "rocca, cittadella"
+    ],
+    "kind": "third_i_f",
+    "stem": "arc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-013",
+    "lemma": "Macedo",
+    "pos": "nome proprio",
+    "paradigm": "Macedo, Macedonis",
+    "glosses": [
+      "Macedone, abitante della Macedonia"
+    ],
+    "kind": "name",
+    "stem": "Macedonis Macedoni Macedonem Macedone",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-014",
+    "lemma": "Alexander",
+    "pos": "nome proprio",
+    "paradigm": "Alexander, Alexandri",
+    "glosses": [
+      "Alessandro, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Alexandri Alexandro Alexandrum Alexandro",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-015",
+    "lemma": "scriba",
+    "pos": "sostantivo maschile",
+    "paradigm": "scriba, scribae",
+    "glosses": [
+      "scriba, segretario"
+    ],
+    "kind": "first_m",
+    "stem": "scrib",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-016",
+    "lemma": "modus",
+    "pos": "sostantivo maschile",
+    "paradigm": "modus, modi",
+    "glosses": [
+      "misura, limite",
+      "modo, maniera"
+    ],
+    "kind": "second_us",
+    "stem": "mod",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-017",
+    "lemma": "celebro",
+    "pos": "verbo",
+    "paradigm": "celebro, celebras, celebravi, celebratum, celebrare",
+    "glosses": [
+      "frequentare, affollare",
+      "celebrare, rendere noto"
+    ],
+    "kind": "v1",
+    "stem": "celebr",
+    "pf": "celebravi",
+    "sup": "celebratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-018",
+    "lemma": "fugo",
+    "pos": "verbo",
+    "paradigm": "fugo, fugas, fugavi, fugatum, fugare",
+    "glosses": [
+      "mettere in fuga, scacciare"
+    ],
+    "kind": "v1",
+    "stem": "fug",
+    "pf": "fugavi",
+    "sup": "fugatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-019",
+    "lemma": "Aegyptius",
+    "pos": "aggettivo",
+    "paradigm": "Aegyptius, Aegyptia, Aegyptium",
+    "glosses": [
+      "egiziano, dell'Egitto"
+    ],
+    "kind": "adj",
+    "stem": "Aegypti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-020",
+    "lemma": "talentum",
+    "pos": "sostantivo neutro",
+    "paradigm": "talentum, talenti",
+    "glosses": [
+      "talento, unità di peso e monetaria"
+    ],
+    "kind": "second_n",
+    "stem": "talent",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-021",
+    "lemma": "Thrasybulus",
+    "pos": "nome proprio",
+    "paradigm": "Thrasybulus, Thrasybuli",
+    "glosses": [
+      "Trasibulo, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Thrasybuli Thrasybulo Thrasybulum Thrasybulo",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-022",
+    "lemma": "Lycius",
+    "pos": "aggettivo",
+    "paradigm": "Lycius, Lycia, Lycium",
+    "glosses": [
+      "licio, della Licia"
+    ],
+    "kind": "adj",
+    "stem": "Lyci",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-023",
+    "lemma": "pondero",
+    "pos": "verbo",
+    "paradigm": "pondero, ponderas, ponderavi, ponderatum, ponderare",
+    "glosses": [
+      "pesare",
+      "valutare, considerare"
+    ],
+    "kind": "v1",
+    "stem": "ponder",
+    "pf": "ponderavi",
+    "sup": "ponderatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-024",
+    "lemma": "praefero",
+    "pos": "verbo",
+    "paradigm": "praefero, praefers, praetuli, praelatum, praeferre",
+    "glosses": [
+      "portare davanti",
+      "preferire"
+    ],
+    "kind": "special",
+    "stem": "praefero",
+    "pf": " praefers",
+    "sup": " praetuli",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-025",
+    "lemma": "libero",
+    "pos": "verbo",
+    "paradigm": "libero, liberas, liberavi, liberatum, liberare",
+    "glosses": [
+      "liberare, affrancare"
+    ],
+    "kind": "v1",
+    "stem": "liber",
+    "pf": "liberavi",
+    "sup": "liberatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-026",
+    "lemma": "vindico",
+    "pos": "verbo",
+    "paradigm": "vindico, vindicas, vindicavi, vindicatum, vindicare",
+    "glosses": [
+      "rivendicare",
+      "vendicare, punire"
+    ],
+    "kind": "v1",
+    "stem": "vindic",
+    "pf": "vindicavi",
+    "sup": "vindicatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-027",
+    "lemma": "nescio",
+    "pos": "verbo",
+    "paradigm": "nescio, nescis, nescivi, nescitum, nescire",
+    "glosses": [
+      "non sapere, ignorare"
+    ],
+    "kind": "v4",
+    "stem": "nesc",
+    "pf": "nescivi",
+    "sup": "nescitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-028",
+    "lemma": "anteeo",
+    "pos": "verbo",
+    "paradigm": "anteeo, anteis, anteii, anteitum, anteire",
+    "glosses": [
+      "andare avanti",
+      "precedere"
+    ],
+    "kind": "special",
+    "stem": "anteeo",
+    "pf": " anteis",
+    "sup": " anteii",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-029",
+    "lemma": "praecurro",
+    "pos": "verbo",
+    "paradigm": "praecurro, praecurris, praecucurri, praecursum, praecurrere",
+    "glosses": [
+      "correre avanti, precedere"
+    ],
+    "kind": "v3",
+    "stem": "praecurr",
+    "pf": "praecucurri",
+    "sup": "praecursum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-030",
+    "lemma": "Alcibiades",
+    "pos": "nome proprio",
+    "paradigm": "Alcibiades, Alcibiadis",
+    "glosses": [
+      "Alcibiade, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Alcibiadis Alcibiadi Alcibiadem Alcibiade",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-031",
+    "lemma": "universus",
+    "pos": "aggettivo",
+    "paradigm": "universus, universa, universum",
+    "glosses": [
+      "tutto intero, complessivo"
+    ],
+    "kind": "adj",
+    "stem": "univers",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-032",
+    "lemma": "naturalis",
+    "pos": "aggettivo",
+    "paradigm": "naturalis, naturale",
+    "glosses": [
+      "naturale, conforme alla natura"
+    ],
+    "kind": "adj3",
+    "stem": "natural",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-033",
+    "lemma": "Peloponnesius",
+    "pos": "aggettivo",
+    "paradigm": "Peloponnesius, Peloponnesia, Peloponnesium",
+    "glosses": [
+      "peloponnesiaco, del Peloponneso"
+    ],
+    "kind": "adj",
+    "stem": "Peloponnesi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-034",
+    "lemma": "aegre",
+    "pos": "avverbio",
+    "paradigm": "aegre",
+    "glosses": [
+      "a fatica, a malincuore"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-035",
+    "lemma": "aeque",
+    "pos": "avverbio",
+    "paradigm": "aeque",
+    "glosses": [
+      "ugualmente, in modo pari"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-036",
+    "lemma": "aequor",
+    "pos": "sostantivo neutro",
+    "paradigm": "aequor, aequoris",
+    "glosses": [
+      "superficie piana",
+      "distesa del mare"
+    ],
+    "kind": "third_n",
+    "stem": "aequor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-037",
+    "lemma": "aerarium",
+    "pos": "sostantivo neutro",
+    "paradigm": "aerarium, aerarii",
+    "glosses": [
+      "erario, tesoro pubblico"
+    ],
+    "kind": "second_n",
+    "stem": "aerari",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-038",
+    "lemma": "aerumna",
+    "pos": "sostantivo femminile",
+    "paradigm": "aerumna, aerumnae",
+    "glosses": [
+      "affanno, sventura"
+    ],
+    "kind": "first_f",
+    "stem": "aerumn",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-039",
+    "lemma": "aestimatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "aestimatio, aestimationis",
+    "glosses": [
+      "stima, valutazione"
+    ],
+    "kind": "third_f",
+    "stem": "aestimation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-040",
+    "lemma": "aestimo",
+    "pos": "verbo",
+    "paradigm": "aestimo, aestimas, aestimavi, aestimatum, aestimare",
+    "glosses": [
+      "valutare, stimare"
+    ],
+    "kind": "v1",
+    "stem": "aestim",
+    "pf": "aestimavi",
+    "sup": "aestimatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-041",
+    "lemma": "aestas",
+    "pos": "sostantivo femminile",
+    "paradigm": "aestas, aestatis",
+    "glosses": [
+      "estate"
+    ],
+    "kind": "third_f",
+    "stem": "aestat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-042",
+    "lemma": "aestus",
+    "pos": "sostantivo maschile",
+    "paradigm": "aestus, aestus",
+    "glosses": [
+      "calore",
+      "marea, agitazione"
+    ],
+    "kind": "fourth_m",
+    "stem": "aest",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-043",
+    "lemma": "affectus",
+    "pos": "sostantivo maschile",
+    "paradigm": "affectus, affectus",
+    "glosses": [
+      "stato d'animo, sentimento"
+    ],
+    "kind": "fourth_m",
+    "stem": "affect",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-044",
+    "lemma": "afficio",
+    "pos": "verbo",
+    "paradigm": "afficio, afficis, affeci, affectum, afficere",
+    "glosses": [
+      "colpire, influire su",
+      "arrecare"
+    ],
+    "kind": "mix",
+    "stem": "affic",
+    "pf": "affeci",
+    "sup": "affectum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-045",
+    "lemma": "affinitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "affinitas, affinitatis",
+    "glosses": [
+      "parentela acquisita, affinità"
+    ],
+    "kind": "third_f",
+    "stem": "affinitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-046",
+    "lemma": "affirmo",
+    "pos": "verbo",
+    "paradigm": "affirmo, affirmas, affirmavi, affirmatum, affirmare",
+    "glosses": [
+      "affermare, confermare"
+    ],
+    "kind": "v1",
+    "stem": "affirm",
+    "pf": "affirmavi",
+    "sup": "affirmatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-047",
+    "lemma": "agricola",
+    "pos": "sostantivo maschile",
+    "paradigm": "agricola, agricolae",
+    "glosses": [
+      "agricoltore, contadino"
+    ],
+    "kind": "first_m",
+    "stem": "agricol",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-048",
+    "lemma": "agricultura",
+    "pos": "sostantivo femminile",
+    "paradigm": "agricultura, agriculturae",
+    "glosses": [
+      "agricoltura, coltivazione"
+    ],
+    "kind": "first_f",
+    "stem": "agricultur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-049",
+    "lemma": "agitatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "agitatio, agitationis",
+    "glosses": [
+      "agitazione, movimento"
+    ],
+    "kind": "third_f",
+    "stem": "agitation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-050",
+    "lemma": "agito",
+    "pos": "verbo",
+    "paradigm": "agito, agitas, agitavi, agitatum, agitare",
+    "glosses": [
+      "agitare",
+      "esercitare, trattare"
+    ],
+    "kind": "v1",
+    "stem": "agit",
+    "pf": "agitavi",
+    "sup": "agitatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-051",
+    "lemma": "alacritas",
+    "pos": "sostantivo femminile",
+    "paradigm": "alacritas, alacritatis",
+    "glosses": [
+      "vivacità, ardore"
+    ],
+    "kind": "third_f",
+    "stem": "alacritat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-052",
+    "lemma": "albus",
+    "pos": "aggettivo",
+    "paradigm": "albus, alba, album",
+    "glosses": [
+      "bianco"
+    ],
+    "kind": "adj",
+    "stem": "alb",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-053",
+    "lemma": "alo",
+    "pos": "verbo",
+    "paradigm": "alo, alis, alui, altum, alere",
+    "glosses": [
+      "nutrire, allevare"
+    ],
+    "kind": "v3",
+    "stem": "al",
+    "pf": "alui",
+    "sup": "altum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-054",
+    "lemma": "alumnus",
+    "pos": "sostantivo maschile",
+    "paradigm": "alumnus, alumni",
+    "glosses": [
+      "allievo, persona allevata"
+    ],
+    "kind": "second_us",
+    "stem": "alumn",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-055",
+    "lemma": "ambitio",
+    "pos": "sostantivo femminile",
+    "paradigm": "ambitio, ambitionis",
+    "glosses": [
+      "ambizione",
+      "ricerca di cariche"
+    ],
+    "kind": "third_f",
+    "stem": "ambition",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-056",
+    "lemma": "ambulo",
+    "pos": "verbo",
+    "paradigm": "ambulo, ambulas, ambulavi, ambulatum, ambulare",
+    "glosses": [
+      "camminare, passeggiare"
+    ],
+    "kind": "v1",
+    "stem": "ambul",
+    "pf": "ambulavi",
+    "sup": "ambulatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-057",
+    "lemma": "amicabilis",
+    "pos": "aggettivo",
+    "paradigm": "amicabilis, amicabile",
+    "glosses": [
+      "amichevole"
+    ],
+    "kind": "adj3",
+    "stem": "amicabil",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-058",
+    "lemma": "amplitudo",
+    "pos": "sostantivo femminile",
+    "paradigm": "amplitudo, amplitudinis",
+    "glosses": [
+      "ampiezza",
+      "dignità, grandezza"
+    ],
+    "kind": "third_f",
+    "stem": "amplitudin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-059",
+    "lemma": "amplus",
+    "pos": "aggettivo",
+    "paradigm": "amplus, ampla, amplum",
+    "glosses": [
+      "ampio, grande",
+      "illustre"
+    ],
+    "kind": "adj",
+    "stem": "ampl",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-060",
+    "lemma": "anima",
+    "pos": "sostantivo femminile",
+    "paradigm": "anima, animae",
+    "glosses": [
+      "respiro",
+      "anima, vita"
+    ],
+    "kind": "first_f",
+    "stem": "anim",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-061",
+    "lemma": "annuus",
+    "pos": "aggettivo",
+    "paradigm": "annuus, annua, annuum",
+    "glosses": [
+      "annuale, della durata di un anno"
+    ],
+    "kind": "adj",
+    "stem": "annu",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-062",
+    "lemma": "anxius",
+    "pos": "aggettivo",
+    "paradigm": "anxius, anxia, anxium",
+    "glosses": [
+      "ansioso, inquieto"
+    ],
+    "kind": "adj",
+    "stem": "anxi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-063",
+    "lemma": "apex",
+    "pos": "sostantivo maschile",
+    "paradigm": "apex, apicis",
+    "glosses": [
+      "punta, sommità"
+    ],
+    "kind": "third_m",
+    "stem": "apic",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-064",
+    "lemma": "apparatus",
+    "pos": "sostantivo maschile",
+    "paradigm": "apparatus, apparatus",
+    "glosses": [
+      "preparazione, apparato"
+    ],
+    "kind": "fourth_m",
+    "stem": "apparat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-065",
+    "lemma": "appetitus",
+    "pos": "sostantivo maschile",
+    "paradigm": "appetitus, appetitus",
+    "glosses": [
+      "desiderio, impulso"
+    ],
+    "kind": "fourth_m",
+    "stem": "appetit",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-066",
+    "lemma": "approbo",
+    "pos": "verbo",
+    "paradigm": "approbo, approbas, approbavi, approbatum, approbare",
+    "glosses": [
+      "approvare, riconoscere"
+    ],
+    "kind": "v1",
+    "stem": "approb",
+    "pf": "approbavi",
+    "sup": "approbatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-067",
+    "lemma": "aprilis",
+    "pos": "aggettivo",
+    "paradigm": "aprilis, aprile",
+    "glosses": [
+      "di aprile"
+    ],
+    "kind": "adj3",
+    "stem": "april",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-068",
+    "lemma": "aptitudo",
+    "pos": "sostantivo femminile",
+    "paradigm": "aptitudo, aptitudinis",
+    "glosses": [
+      "attitudine, disposizione"
+    ],
+    "kind": "third_f",
+    "stem": "aptitudin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-069",
+    "lemma": "aquila",
+    "pos": "sostantivo femminile",
+    "paradigm": "aquila, aquilae",
+    "glosses": [
+      "aquila",
+      "insegna militare"
+    ],
+    "kind": "first_f",
+    "stem": "aquil",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-070",
+    "lemma": "aratrum",
+    "pos": "sostantivo neutro",
+    "paradigm": "aratrum, aratri",
+    "glosses": [
+      "aratro"
+    ],
+    "kind": "second_n",
+    "stem": "aratr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-071",
+    "lemma": "ardeo",
+    "pos": "verbo",
+    "paradigm": "ardeo, ardes, arsi, arsum, ardere",
+    "glosses": [
+      "ardere, bruciare",
+      "essere infiammato"
+    ],
+    "kind": "v2",
+    "stem": "ard",
+    "pf": "arsi",
+    "sup": "arsum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-072",
+    "lemma": "ardor",
+    "pos": "sostantivo maschile",
+    "paradigm": "ardor, ardoris",
+    "glosses": [
+      "calore, ardore"
+    ],
+    "kind": "third_m",
+    "stem": "ardor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-073",
+    "lemma": "arduus",
+    "pos": "aggettivo",
+    "paradigm": "arduus, ardua, arduum",
+    "glosses": [
+      "ripido, difficile"
+    ],
+    "kind": "adj",
+    "stem": "ardu",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-074",
+    "lemma": "arguo",
+    "pos": "verbo",
+    "paradigm": "arguo, argis, argui, argutum, argere",
+    "glosses": [
+      "dimostrare, accusare"
+    ],
+    "kind": "v3",
+    "stem": "arg",
+    "pf": "argui",
+    "sup": "argutum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-075",
+    "lemma": "aridus",
+    "pos": "aggettivo",
+    "paradigm": "aridus, arida, aridum",
+    "glosses": [
+      "secco, arido"
+    ],
+    "kind": "adj",
+    "stem": "arid",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-076",
+    "lemma": "armo",
+    "pos": "verbo",
+    "paradigm": "armo, armas, armavi, armatum, armare",
+    "glosses": [
+      "armare, equipaggiare"
+    ],
+    "kind": "v1",
+    "stem": "arm",
+    "pf": "armavi",
+    "sup": "armatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-077",
+    "lemma": "artifex",
+    "pos": "sostantivo maschile",
+    "paradigm": "artifex, artificis",
+    "glosses": [
+      "artefice, artigiano"
+    ],
+    "kind": "third_m",
+    "stem": "artific",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-078",
+    "lemma": "artificium",
+    "pos": "sostantivo neutro",
+    "paradigm": "artificium, artificii",
+    "glosses": [
+      "arte, abilità tecnica"
+    ],
+    "kind": "second_n",
+    "stem": "artifici",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-079",
+    "lemma": "as",
+    "pos": "sostantivo maschile",
+    "paradigm": "as, assis",
+    "glosses": [
+      "asse, moneta romana"
+    ],
+    "kind": "third_m",
+    "stem": "ass",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-080",
+    "lemma": "ascendo",
+    "pos": "verbo",
+    "paradigm": "ascendo, ascendis, ascendi, ascensum, ascendere",
+    "glosses": [
+      "salire, ascendere"
+    ],
+    "kind": "v3",
+    "stem": "ascend",
+    "pf": "ascendi",
+    "sup": "ascensum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-081",
+    "lemma": "asinus",
+    "pos": "sostantivo maschile",
+    "paradigm": "asinus, asini",
+    "glosses": [
+      "asino"
+    ],
+    "kind": "second_us",
+    "stem": "asin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-082",
+    "lemma": "aspectus",
+    "pos": "sostantivo maschile",
+    "paradigm": "aspectus, aspectus",
+    "glosses": [
+      "vista, aspetto"
+    ],
+    "kind": "fourth_m",
+    "stem": "aspect",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-083",
+    "lemma": "assensus",
+    "pos": "sostantivo maschile",
+    "paradigm": "assensus, assensus",
+    "glosses": [
+      "assenso, consenso"
+    ],
+    "kind": "fourth_m",
+    "stem": "assens",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-084",
+    "lemma": "assiduus",
+    "pos": "aggettivo",
+    "paradigm": "assiduus, assidua, assiduum",
+    "glosses": [
+      "assiduo, continuo"
+    ],
+    "kind": "adj",
+    "stem": "assidu",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-085",
+    "lemma": "astrum",
+    "pos": "sostantivo neutro",
+    "paradigm": "astrum, astri",
+    "glosses": [
+      "astro, stella"
+    ],
+    "kind": "second_n",
+    "stem": "astr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-086",
+    "lemma": "atrium",
+    "pos": "sostantivo neutro",
+    "paradigm": "atrium, atrii",
+    "glosses": [
+      "atrio"
+    ],
+    "kind": "second_n",
+    "stem": "atri",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-087",
+    "lemma": "atrox",
+    "pos": "aggettivo",
+    "paradigm": "atrox, atrocis",
+    "glosses": [
+      "atroce, feroce"
+    ],
+    "kind": "adj3one",
+    "stem": "atroc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-088",
+    "lemma": "attendo",
+    "pos": "verbo",
+    "paradigm": "attendo, attendis, attendi, attentum, attendere",
+    "glosses": [
+      "tendere verso",
+      "prestare attenzione"
+    ],
+    "kind": "v3",
+    "stem": "attend",
+    "pf": "attendi",
+    "sup": "attentum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-089",
+    "lemma": "attollo",
+    "pos": "verbo",
+    "paradigm": "attollo, attollis, attollere",
+    "glosses": [
+      "sollevare, innalzare"
+    ],
+    "kind": "special",
+    "stem": "attollo",
+    "pf": " attollis",
+    "sup": " attollere",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-090",
+    "lemma": "attraho",
+    "pos": "verbo",
+    "paradigm": "attraho, attrahis, attraxi, attractum, attrahere",
+    "glosses": [
+      "attirare, trascinare"
+    ],
+    "kind": "v3",
+    "stem": "attrah",
+    "pf": "attraxi",
+    "sup": "attractum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-091",
+    "lemma": "aula",
+    "pos": "sostantivo femminile",
+    "paradigm": "aula, aulae",
+    "glosses": [
+      "cortile, sala",
+      "reggia"
+    ],
+    "kind": "first_f",
+    "stem": "aul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-092",
+    "lemma": "aureus",
+    "pos": "aggettivo",
+    "paradigm": "aureus, aurea, aureum",
+    "glosses": [
+      "d'oro, aureo"
+    ],
+    "kind": "adj",
+    "stem": "aure",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-093",
+    "lemma": "auris",
+    "pos": "sostantivo femminile",
+    "paradigm": "auris, auris",
+    "glosses": [
+      "orecchio"
+    ],
+    "kind": "third_i_f",
+    "stem": "aur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-094",
+    "lemma": "aurora",
+    "pos": "sostantivo femminile",
+    "paradigm": "aurora, aurorae",
+    "glosses": [
+      "aurora, alba"
+    ],
+    "kind": "first_f",
+    "stem": "auror",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-095",
+    "lemma": "auster",
+    "pos": "sostantivo maschile",
+    "paradigm": "auster, austri",
+    "glosses": [
+      "vento del sud, austro"
+    ],
+    "kind": "second_er",
+    "stem": "austr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-096",
+    "lemma": "autumnus",
+    "pos": "sostantivo maschile",
+    "paradigm": "autumnus, autumni",
+    "glosses": [
+      "autunno"
+    ],
+    "kind": "second_us",
+    "stem": "autumn",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-097",
+    "lemma": "avaritia",
+    "pos": "sostantivo femminile",
+    "paradigm": "avaritia, avaritiae",
+    "glosses": [
+      "avidità, avarizia"
+    ],
+    "kind": "first_f",
+    "stem": "avariti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-098",
+    "lemma": "avarus",
+    "pos": "aggettivo",
+    "paradigm": "avarus, avara, avarum",
+    "glosses": [
+      "avido, avaro"
+    ],
+    "kind": "adj",
+    "stem": "avar",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-099",
+    "lemma": "balneum",
+    "pos": "sostantivo neutro",
+    "paradigm": "balneum, balnei",
+    "glosses": [
+      "bagno, stabilimento termale"
+    ],
+    "kind": "second_n",
+    "stem": "balne",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-100",
+    "lemma": "barba",
+    "pos": "sostantivo femminile",
+    "paradigm": "barba, barbae",
+    "glosses": [
+      "barba"
+    ],
+    "kind": "first_f",
+    "stem": "barb",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-101",
+    "lemma": "barbaria",
+    "pos": "sostantivo femminile",
+    "paradigm": "barbaria, barbariae",
+    "glosses": [
+      "paese straniero",
+      "rozzezza"
+    ],
+    "kind": "first_f",
+    "stem": "barbari",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-102",
+    "lemma": "beo",
+    "pos": "verbo",
+    "paradigm": "beo, beas, beavi, beatum, beare",
+    "glosses": [
+      "rendere felice, beatificare"
+    ],
+    "kind": "v1",
+    "stem": "be",
+    "pf": "beavi",
+    "sup": "beatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-103",
+    "lemma": "benignitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "benignitas, benignitatis",
+    "glosses": [
+      "benevolenza, generosità"
+    ],
+    "kind": "third_f",
+    "stem": "benignitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-104",
+    "lemma": "benignus",
+    "pos": "aggettivo",
+    "paradigm": "benignus, benigna, benignum",
+    "glosses": [
+      "benevolo, benigno"
+    ],
+    "kind": "adj",
+    "stem": "benign",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-105",
+    "lemma": "bibo",
+    "pos": "verbo",
+    "paradigm": "bibo, bibis, bibi, bibitum, bibere",
+    "glosses": [
+      "bere"
+    ],
+    "kind": "v3",
+    "stem": "bib",
+    "pf": "bibi",
+    "sup": "bibitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-106",
+    "lemma": "bibliotheca",
+    "pos": "sostantivo femminile",
+    "paradigm": "bibliotheca, bibliothecae",
+    "glosses": [
+      "biblioteca"
+    ],
+    "kind": "first_f",
+    "stem": "bibliothec",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-107",
+    "lemma": "biduum",
+    "pos": "sostantivo neutro",
+    "paradigm": "biduum, bidui",
+    "glosses": [
+      "periodo di due giorni"
+    ],
+    "kind": "second_n",
+    "stem": "bidu",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-108",
+    "lemma": "blandus",
+    "pos": "aggettivo",
+    "paradigm": "blandus, blanda, blandum",
+    "glosses": [
+      "dolce, lusinghiero"
+    ],
+    "kind": "adj",
+    "stem": "bland",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-109",
+    "lemma": "bonitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "bonitas, bonitatis",
+    "glosses": [
+      "bontà, qualità"
+    ],
+    "kind": "third_f",
+    "stem": "bonitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-110",
+    "lemma": "breuitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "breuitas, breuitatis",
+    "glosses": [
+      "brevità"
+    ],
+    "kind": "third_f",
+    "stem": "breuitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-111",
+    "lemma": "bruma",
+    "pos": "sostantivo femminile",
+    "paradigm": "bruma, brumae",
+    "glosses": [
+      "solstizio invernale",
+      "inverno"
+    ],
+    "kind": "first_f",
+    "stem": "brum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-112",
+    "lemma": "bubulcus",
+    "pos": "sostantivo maschile",
+    "paradigm": "bubulcus, bubulci",
+    "glosses": [
+      "bovaro"
+    ],
+    "kind": "second_us",
+    "stem": "bubulc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-113",
+    "lemma": "bulla",
+    "pos": "sostantivo femminile",
+    "paradigm": "bulla, bullae",
+    "glosses": [
+      "bolla",
+      "amuleto"
+    ],
+    "kind": "first_f",
+    "stem": "bull",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-114",
+    "lemma": "cadaver",
+    "pos": "sostantivo neutro",
+    "paradigm": "cadaver, cadaveris",
+    "glosses": [
+      "cadavere"
+    ],
+    "kind": "third_n",
+    "stem": "cadaver",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-115",
+    "lemma": "caducus",
+    "pos": "aggettivo",
+    "paradigm": "caducus, caduca, caducum",
+    "glosses": [
+      "caduco, destinato a cadere"
+    ],
+    "kind": "adj",
+    "stem": "caduc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-116",
+    "lemma": "calamus",
+    "pos": "sostantivo maschile",
+    "paradigm": "calamus, calami",
+    "glosses": [
+      "canna",
+      "penna da scrivere"
+    ],
+    "kind": "second_us",
+    "stem": "calam",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-117",
+    "lemma": "calcar",
+    "pos": "sostantivo neutro",
+    "paradigm": "calcar, calcaris",
+    "glosses": [
+      "sprone"
+    ],
+    "kind": "third_i_n",
+    "stem": "calcar",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-118",
+    "lemma": "calidus",
+    "pos": "aggettivo",
+    "paradigm": "calidus, calida, calidum",
+    "glosses": [
+      "caldo"
+    ],
+    "kind": "adj",
+    "stem": "calid",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-119",
+    "lemma": "caligo",
+    "pos": "sostantivo femminile",
+    "paradigm": "caligo, caliginis",
+    "glosses": [
+      "nebbia, oscurità"
+    ],
+    "kind": "third_f",
+    "stem": "caligin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-120",
+    "lemma": "callidus",
+    "pos": "aggettivo",
+    "paradigm": "callidus, callida, callidum",
+    "glosses": [
+      "astuto, esperto"
+    ],
+    "kind": "adj",
+    "stem": "callid",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-121",
+    "lemma": "calor",
+    "pos": "sostantivo maschile",
+    "paradigm": "calor, caloris",
+    "glosses": [
+      "calore"
+    ],
+    "kind": "third_m",
+    "stem": "calor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-122",
+    "lemma": "caminus",
+    "pos": "sostantivo maschile",
+    "paradigm": "caminus, camini",
+    "glosses": [
+      "forno, focolare"
+    ],
+    "kind": "second_us",
+    "stem": "camin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-123",
+    "lemma": "candidus",
+    "pos": "aggettivo",
+    "paradigm": "candidus, candida, candidum",
+    "glosses": [
+      "bianco splendente",
+      "limpido"
+    ],
+    "kind": "adj",
+    "stem": "candid",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-124",
+    "lemma": "candor",
+    "pos": "sostantivo maschile",
+    "paradigm": "candor, candoris",
+    "glosses": [
+      "bianchezza, splendore",
+      "schiettezza"
+    ],
+    "kind": "third_m",
+    "stem": "candor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-125",
+    "lemma": "cano",
+    "pos": "verbo",
+    "paradigm": "cano, canis, cecini, cantum, canere",
+    "glosses": [
+      "cantare",
+      "annunciare in versi"
+    ],
+    "kind": "v3",
+    "stem": "can",
+    "pf": "cecini",
+    "sup": "cantum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-126",
+    "lemma": "cantus",
+    "pos": "sostantivo maschile",
+    "paradigm": "cantus, cantus",
+    "glosses": [
+      "canto, melodia"
+    ],
+    "kind": "fourth_m",
+    "stem": "cant",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-127",
+    "lemma": "capra",
+    "pos": "sostantivo femminile",
+    "paradigm": "capra, caprae",
+    "glosses": [
+      "capra"
+    ],
+    "kind": "first_f",
+    "stem": "capr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-128",
+    "lemma": "captivus",
+    "pos": "aggettivo",
+    "paradigm": "captivus, captiva, captivum",
+    "glosses": [
+      "prigioniero, catturato"
+    ],
+    "kind": "adj",
+    "stem": "captiv",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-129",
+    "lemma": "carcer",
+    "pos": "sostantivo maschile",
+    "paradigm": "carcer, carceris",
+    "glosses": [
+      "carcere, prigione"
+    ],
+    "kind": "third_m",
+    "stem": "carcer",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-130",
+    "lemma": "careo",
+    "pos": "verbo",
+    "paradigm": "careo, cares, carui, carere",
+    "glosses": [
+      "essere privo di, mancare di (ablativo)"
+    ],
+    "kind": "special",
+    "stem": "careo",
+    "pf": " cares",
+    "sup": " carui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-131",
+    "lemma": "caritas",
+    "pos": "sostantivo femminile",
+    "paradigm": "caritas, caritatis",
+    "glosses": [
+      "affetto, amore",
+      "carestia, prezzo elevato"
+    ],
+    "kind": "third_f",
+    "stem": "caritat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-132",
+    "lemma": "caro",
+    "pos": "sostantivo femminile",
+    "paradigm": "caro, carnis",
+    "glosses": [
+      "carne"
+    ],
+    "kind": "third_f",
+    "stem": "carn",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-133",
+    "lemma": "carus",
+    "pos": "aggettivo",
+    "paradigm": "carus, cara, carum",
+    "glosses": [
+      "caro, amato",
+      "costoso"
+    ],
+    "kind": "adj",
+    "stem": "car",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-134",
+    "lemma": "castellum",
+    "pos": "sostantivo neutro",
+    "paradigm": "castellum, castelli",
+    "glosses": [
+      "fortezza, castello"
+    ],
+    "kind": "second_n",
+    "stem": "castell",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-135",
+    "lemma": "castigo",
+    "pos": "verbo",
+    "paradigm": "castigo, castigas, castigavi, castigatum, castigare",
+    "glosses": [
+      "correggere, punire"
+    ],
+    "kind": "v1",
+    "stem": "castig",
+    "pf": "castigavi",
+    "sup": "castigatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-136",
+    "lemma": "castus",
+    "pos": "aggettivo",
+    "paradigm": "castus, casta, castum",
+    "glosses": [
+      "puro, casto"
+    ],
+    "kind": "adj",
+    "stem": "cast",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-137",
+    "lemma": "catena",
+    "pos": "sostantivo femminile",
+    "paradigm": "catena, catenae",
+    "glosses": [
+      "catena"
+    ],
+    "kind": "first_f",
+    "stem": "caten",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-138",
+    "lemma": "catulus",
+    "pos": "sostantivo maschile",
+    "paradigm": "catulus, catuli",
+    "glosses": [
+      "cucciolo"
+    ],
+    "kind": "second_us",
+    "stem": "catul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-139",
+    "lemma": "cautus",
+    "pos": "aggettivo",
+    "paradigm": "cautus, cauta, cautum",
+    "glosses": [
+      "cauto, prudente"
+    ],
+    "kind": "adj",
+    "stem": "caut",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-140",
+    "lemma": "cella",
+    "pos": "sostantivo femminile",
+    "paradigm": "cella, cellae",
+    "glosses": [
+      "stanza, dispensa"
+    ],
+    "kind": "first_f",
+    "stem": "cell",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-141",
+    "lemma": "cena",
+    "pos": "sostantivo femminile",
+    "paradigm": "cena, cenae",
+    "glosses": [
+      "cena, pasto"
+    ],
+    "kind": "first_f",
+    "stem": "cen",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-142",
+    "lemma": "ceno",
+    "pos": "verbo",
+    "paradigm": "ceno, cenas, cenavi, cenatum, cenare",
+    "glosses": [
+      "cenare"
+    ],
+    "kind": "v1",
+    "stem": "cen",
+    "pf": "cenavi",
+    "sup": "cenatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-143",
+    "lemma": "census",
+    "pos": "sostantivo maschile",
+    "paradigm": "census, census",
+    "glosses": [
+      "censimento",
+      "patrimonio registrato"
+    ],
+    "kind": "fourth_m",
+    "stem": "cens",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-144",
+    "lemma": "cera",
+    "pos": "sostantivo femminile",
+    "paradigm": "cera, cerae",
+    "glosses": [
+      "cera"
+    ],
+    "kind": "first_f",
+    "stem": "cer",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-145",
+    "lemma": "cesso",
+    "pos": "verbo",
+    "paradigm": "cesso, cessas, cessavi, cessatum, cessare",
+    "glosses": [
+      "cessare, indugiare"
+    ],
+    "kind": "v1",
+    "stem": "cess",
+    "pf": "cessavi",
+    "sup": "cessatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-146",
+    "lemma": "ceterum",
+    "pos": "avverbio",
+    "paradigm": "ceterum",
+    "glosses": [
+      "del resto, tuttavia"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-147",
+    "lemma": "charta",
+    "pos": "sostantivo femminile",
+    "paradigm": "charta, chartae",
+    "glosses": [
+      "foglio, carta"
+    ],
+    "kind": "first_f",
+    "stem": "chart",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-148",
+    "lemma": "cicatrix",
+    "pos": "sostantivo femminile",
+    "paradigm": "cicatrix, cicatricis",
+    "glosses": [
+      "cicatrice"
+    ],
+    "kind": "third_f",
+    "stem": "cicatric",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-149",
+    "lemma": "cingo",
+    "pos": "verbo",
+    "paradigm": "cingo, cingis, cinxi, cinctum, cingere",
+    "glosses": [
+      "cingere, circondare"
+    ],
+    "kind": "v3",
+    "stem": "cing",
+    "pf": "cinxi",
+    "sup": "cinctum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-150",
+    "lemma": "cinis",
+    "pos": "sostantivo maschile",
+    "paradigm": "cinis, cineris",
+    "glosses": [
+      "cenere"
+    ],
+    "kind": "third_m",
+    "stem": "ciner",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-151",
+    "lemma": "circulus",
+    "pos": "sostantivo maschile",
+    "paradigm": "circulus, circuli",
+    "glosses": [
+      "circolo, cerchio"
+    ],
+    "kind": "second_us",
+    "stem": "circul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-152",
+    "lemma": "circumdo",
+    "pos": "verbo",
+    "paradigm": "circumdo, circumdas, circumdedi, circumdatum, circumdare",
+    "glosses": [
+      "circondare, porre intorno"
+    ],
+    "kind": "special",
+    "stem": "circumdo",
+    "pf": " circumdas",
+    "sup": " circumdedi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-153",
+    "lemma": "circumsto",
+    "pos": "verbo",
+    "paradigm": "circumsto, circumstas, circumsteti, circumstare",
+    "glosses": [
+      "stare intorno, circondare"
+    ],
+    "kind": "special",
+    "stem": "circumsto",
+    "pf": " circumstas",
+    "sup": " circumsteti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-154",
+    "lemma": "clam",
+    "pos": "avverbio",
+    "paradigm": "clam",
+    "glosses": [
+      "di nascosto"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-155",
+    "lemma": "clandestinus",
+    "pos": "aggettivo",
+    "paradigm": "clandestinus, clandestina, clandestinum",
+    "glosses": [
+      "clandestino, segreto"
+    ],
+    "kind": "adj",
+    "stem": "clandestin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-156",
+    "lemma": "claritas",
+    "pos": "sostantivo femminile",
+    "paradigm": "claritas, claritatis",
+    "glosses": [
+      "luminosità",
+      "fama"
+    ],
+    "kind": "third_f",
+    "stem": "claritat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-157",
+    "lemma": "classicus",
+    "pos": "aggettivo",
+    "paradigm": "classicus, classica, classicum",
+    "glosses": [
+      "appartenente a una classe",
+      "di prima classe"
+    ],
+    "kind": "adj",
+    "stem": "classic",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-158",
+    "lemma": "clavis",
+    "pos": "sostantivo femminile",
+    "paradigm": "clavis, clavis",
+    "glosses": [
+      "chiave"
+    ],
+    "kind": "third_i_f",
+    "stem": "clav",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-159",
+    "lemma": "clemens",
+    "pos": "aggettivo",
+    "paradigm": "clemens, clementis",
+    "glosses": [
+      "clemente, mite"
+    ],
+    "kind": "adj3one",
+    "stem": "clement",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-160",
+    "lemma": "clipeus",
+    "pos": "sostantivo maschile",
+    "paradigm": "clipeus, clipei",
+    "glosses": [
+      "scudo rotondo"
+    ],
+    "kind": "second_us",
+    "stem": "clipe",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-161",
+    "lemma": "cognatus",
+    "pos": "aggettivo",
+    "paradigm": "cognatus, cognata, cognatum",
+    "glosses": [
+      "imparentato, consanguineo"
+    ],
+    "kind": "adj",
+    "stem": "cognat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-162",
+    "lemma": "cohaereo",
+    "pos": "verbo",
+    "paradigm": "cohaereo, cohaeres, cohaesi, cohaerere",
+    "glosses": [
+      "essere unito, aderire"
+    ],
+    "kind": "special",
+    "stem": "cohaereo",
+    "pf": " cohaeres",
+    "sup": " cohaesi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-163",
+    "lemma": "collum",
+    "pos": "sostantivo neutro",
+    "paradigm": "collum, colli",
+    "glosses": [
+      "collo"
+    ],
+    "kind": "second_n",
+    "stem": "coll",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-164",
+    "lemma": "colo",
+    "pos": "verbo",
+    "paradigm": "colo, colis, colui, cultum, colere",
+    "glosses": [
+      "coltivare, abitare",
+      "venerare"
+    ],
+    "kind": "v3",
+    "stem": "col",
+    "pf": "colui",
+    "sup": "cultum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-165",
+    "lemma": "columba",
+    "pos": "sostantivo femminile",
+    "paradigm": "columba, columbae",
+    "glosses": [
+      "colomba"
+    ],
+    "kind": "first_f",
+    "stem": "columb",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-166",
+    "lemma": "columna",
+    "pos": "sostantivo femminile",
+    "paradigm": "columna, columnae",
+    "glosses": [
+      "colonna"
+    ],
+    "kind": "first_f",
+    "stem": "column",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-167",
+    "lemma": "coma",
+    "pos": "sostantivo femminile",
+    "paradigm": "coma, comae",
+    "glosses": [
+      "chioma, capigliatura"
+    ],
+    "kind": "first_f",
+    "stem": "com",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-168",
+    "lemma": "comes",
+    "pos": "sostantivo maschile",
+    "paradigm": "comes, comitis",
+    "glosses": [
+      "compagno, accompagnatore"
+    ],
+    "kind": "third_m",
+    "stem": "comit",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-169",
+    "lemma": "comitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "comitas, comitatis",
+    "glosses": [
+      "affabilità, cortesia"
+    ],
+    "kind": "third_f",
+    "stem": "comitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-170",
+    "lemma": "comitor",
+    "pos": "verbo deponente",
+    "paradigm": "comitor, comitaris, comitatus sum, comitari",
+    "glosses": [
+      "accompagnare, seguire"
+    ],
+    "kind": "dep1",
+    "stem": "comit",
+    "pf": "comitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-171",
+    "lemma": "commemoro",
+    "pos": "verbo",
+    "paradigm": "commemoro, commemoras, commemoravi, commemoratum, commemorare",
+    "glosses": [
+      "ricordare, menzionare"
+    ],
+    "kind": "v1",
+    "stem": "commemor",
+    "pf": "commemoravi",
+    "sup": "commemoratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-172",
+    "lemma": "commercium",
+    "pos": "sostantivo neutro",
+    "paradigm": "commercium, commercii",
+    "glosses": [
+      "commercio, scambio"
+    ],
+    "kind": "second_n",
+    "stem": "commerci",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-173",
+    "lemma": "comminor",
+    "pos": "verbo deponente",
+    "paradigm": "comminor, comminaris, comminatus sum, comminari",
+    "glosses": [
+      "minacciare"
+    ],
+    "kind": "dep1",
+    "stem": "commin",
+    "pf": "comminat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-174",
+    "lemma": "commoveo",
+    "pos": "verbo",
+    "paradigm": "commoveo, commoves, commovi, commotum, commovere",
+    "glosses": [
+      "muovere, scuotere",
+      "commuovere"
+    ],
+    "kind": "v2",
+    "stem": "commov",
+    "pf": "commovi",
+    "sup": "commotum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-175",
+    "lemma": "communico",
+    "pos": "verbo",
+    "paradigm": "communico, communicas, communicavi, communicatum, communicare",
+    "glosses": [
+      "mettere in comune, comunicare"
+    ],
+    "kind": "v1",
+    "stem": "communic",
+    "pf": "communicavi",
+    "sup": "communicatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-176",
+    "lemma": "commutatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "commutatio, commutationis",
+    "glosses": [
+      "mutamento, scambio"
+    ],
+    "kind": "third_f",
+    "stem": "commutation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-177",
+    "lemma": "commuto",
+    "pos": "verbo",
+    "paradigm": "commuto, commutas, commutavi, commutatum, commutare",
+    "glosses": [
+      "cambiare, scambiare"
+    ],
+    "kind": "v1",
+    "stem": "commut",
+    "pf": "commutavi",
+    "sup": "commutatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-178",
+    "lemma": "como",
+    "pos": "verbo",
+    "paradigm": "como, comis, compsi, comptum, comere",
+    "glosses": [
+      "ornare, acconciare"
+    ],
+    "kind": "v3",
+    "stem": "com",
+    "pf": "compsi",
+    "sup": "comptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-179",
+    "lemma": "compello",
+    "pos": "verbo",
+    "paradigm": "compello, compellis, compuli, compulsum, compellere",
+    "glosses": [
+      "spingere insieme, costringere"
+    ],
+    "kind": "v3",
+    "stem": "compell",
+    "pf": "compuli",
+    "sup": "compulsum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-180",
+    "lemma": "complector",
+    "pos": "verbo deponente",
+    "paradigm": "complector, complecteris, complexus sum, complecti",
+    "glosses": [
+      "abbracciare, comprendere"
+    ],
+    "kind": "dep3",
+    "stem": "complect",
+    "pf": "complex",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-181",
+    "lemma": "compleo",
+    "pos": "verbo",
+    "paradigm": "compleo, comples, complevi, completum, complere",
+    "glosses": [
+      "riempire, completare"
+    ],
+    "kind": "v2",
+    "stem": "compl",
+    "pf": "complevi",
+    "sup": "completum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-182",
+    "lemma": "compono",
+    "pos": "verbo",
+    "paradigm": "compono, componis, composui, compositum, componere",
+    "glosses": [
+      "mettere insieme, comporre",
+      "appianare"
+    ],
+    "kind": "v3",
+    "stem": "compon",
+    "pf": "composui",
+    "sup": "compositum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-183",
+    "lemma": "comprehendo",
+    "pos": "verbo",
+    "paradigm": "comprehendo, comprehendis, comprehendi, comprehensum, comprehendere",
+    "glosses": [
+      "afferrare, comprendere"
+    ],
+    "kind": "v3",
+    "stem": "comprehend",
+    "pf": "comprehendi",
+    "sup": "comprehensum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-184",
+    "lemma": "conatus",
+    "pos": "sostantivo maschile",
+    "paradigm": "conatus, conatus",
+    "glosses": [
+      "tentativo, sforzo"
+    ],
+    "kind": "fourth_m",
+    "stem": "conat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-185",
+    "lemma": "concipio",
+    "pos": "verbo",
+    "paradigm": "concipio, concipis, concepi, conceptum, concipere",
+    "glosses": [
+      "concepire, accogliere"
+    ],
+    "kind": "mix",
+    "stem": "concip",
+    "pf": "concepi",
+    "sup": "conceptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-186",
+    "lemma": "conclamatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "conclamatio, conclamationis",
+    "glosses": [
+      "grido collettivo"
+    ],
+    "kind": "third_f",
+    "stem": "conclamation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-187",
+    "lemma": "concludo",
+    "pos": "verbo",
+    "paradigm": "concludo, concludis, conclusi, conclusum, concludere",
+    "glosses": [
+      "chiudere, concludere"
+    ],
+    "kind": "v3",
+    "stem": "conclud",
+    "pf": "conclusi",
+    "sup": "conclusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-188",
+    "lemma": "conduco",
+    "pos": "verbo",
+    "paradigm": "conduco, conducis, conduxi, conductum, conducere",
+    "glosses": [
+      "condurre insieme",
+      "prendere a nolo"
+    ],
+    "kind": "v3",
+    "stem": "conduc",
+    "pf": "conduxi",
+    "sup": "conductum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-189",
+    "lemma": "confessio",
+    "pos": "sostantivo femminile",
+    "paradigm": "confessio, confessionis",
+    "glosses": [
+      "confessione, ammissione"
+    ],
+    "kind": "third_f",
+    "stem": "confession",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-190",
+    "lemma": "confido",
+    "pos": "verbo",
+    "paradigm": "confido, confidis, confisus sum, confidere",
+    "glosses": [
+      "fidarsi, confidare"
+    ],
+    "kind": "special",
+    "stem": "confido",
+    "pf": " confidis",
+    "sup": " confisus sum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-191",
+    "lemma": "confirmo",
+    "pos": "verbo",
+    "paradigm": "confirmo, confirmas, confirmavi, confirmatum, confirmare",
+    "glosses": [
+      "rafforzare, confermare"
+    ],
+    "kind": "v1",
+    "stem": "confirm",
+    "pf": "confirmavi",
+    "sup": "confirmatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-192",
+    "lemma": "confiteor",
+    "pos": "verbo",
+    "paradigm": "confiteor, confiteris, confessus sum, confiteri",
+    "glosses": [
+      "confessare, ammettere"
+    ],
+    "kind": "special",
+    "stem": "confiteor",
+    "pf": " confiteris",
+    "sup": " confessus sum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-193",
+    "lemma": "confligo",
+    "pos": "verbo",
+    "paradigm": "confligo, confligis, conflixi, conflictum, confligere",
+    "glosses": [
+      "scontrarsi, combattere"
+    ],
+    "kind": "v3",
+    "stem": "conflig",
+    "pf": "conflixi",
+    "sup": "conflictum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-194",
+    "lemma": "confugio",
+    "pos": "verbo",
+    "paradigm": "confugio, confugis, confugi, confugitum, confugere",
+    "glosses": [
+      "rifugiarsi, riparare"
+    ],
+    "kind": "mix",
+    "stem": "confug",
+    "pf": "confugi",
+    "sup": "confugitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-195",
+    "lemma": "confundo",
+    "pos": "verbo",
+    "paradigm": "confundo, confundis, confudi, confusum, confundere",
+    "glosses": [
+      "mescolare, confondere"
+    ],
+    "kind": "v3",
+    "stem": "confund",
+    "pf": "confudi",
+    "sup": "confusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-196",
+    "lemma": "congero",
+    "pos": "verbo",
+    "paradigm": "congero, congeris, congessi, congestum, congerere",
+    "glosses": [
+      "ammassare, accumulare"
+    ],
+    "kind": "v3",
+    "stem": "conger",
+    "pf": "congessi",
+    "sup": "congestum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-197",
+    "lemma": "congruo",
+    "pos": "verbo",
+    "paradigm": "congruo, congruis, congrui, congruere",
+    "glosses": [
+      "concordare, convenire"
+    ],
+    "kind": "special",
+    "stem": "congruo",
+    "pf": " congruis",
+    "sup": " congrui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-198",
+    "lemma": "conicio",
+    "pos": "verbo",
+    "paradigm": "conicio, conicis, conieci, coniectum, conicere",
+    "glosses": [
+      "gettare insieme",
+      "congetturare"
+    ],
+    "kind": "mix",
+    "stem": "conic",
+    "pf": "conieci",
+    "sup": "coniectum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-199",
+    "lemma": "coniungo",
+    "pos": "verbo",
+    "paradigm": "coniungo, coniungis, coniunxi, coniunctum, coniungere",
+    "glosses": [
+      "congiungere, unire"
+    ],
+    "kind": "v3",
+    "stem": "coniung",
+    "pf": "coniunxi",
+    "sup": "coniunctum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-200",
+    "lemma": "coniux",
+    "pos": "sostantivo maschile o femminile",
+    "paradigm": "coniux, coniugis",
+    "glosses": [
+      "coniuge"
+    ],
+    "kind": "third_m",
+    "stem": "coniug",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-201",
+    "lemma": "conloquium",
+    "pos": "sostantivo neutro",
+    "paradigm": "conloquium, conloquii",
+    "glosses": [
+      "colloquio, conversazione"
+    ],
+    "kind": "second_n",
+    "stem": "conloqui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-202",
+    "lemma": "conqueror",
+    "pos": "verbo deponente",
+    "paradigm": "conqueror, conquereris, conquestus sum, conqueri",
+    "glosses": [
+      "lamentarsi, dolersi"
+    ],
+    "kind": "dep3",
+    "stem": "conquer",
+    "pf": "conquest",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-203",
+    "lemma": "conscendo",
+    "pos": "verbo",
+    "paradigm": "conscendo, conscendis, conscendi, conscensum, conscendere",
+    "glosses": [
+      "salire, imbarcarsi"
+    ],
+    "kind": "v3",
+    "stem": "conscend",
+    "pf": "conscendi",
+    "sup": "conscensum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-204",
+    "lemma": "conscientia",
+    "pos": "sostantivo femminile",
+    "paradigm": "conscientia, conscientiae",
+    "glosses": [
+      "coscienza, consapevolezza"
+    ],
+    "kind": "first_f",
+    "stem": "conscienti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-205",
+    "lemma": "consecro",
+    "pos": "verbo",
+    "paradigm": "consecro, consecras, consecravi, consecratum, consecrare",
+    "glosses": [
+      "consacrare"
+    ],
+    "kind": "v1",
+    "stem": "consecr",
+    "pf": "consecravi",
+    "sup": "consecratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-206",
+    "lemma": "consensus",
+    "pos": "sostantivo maschile",
+    "paradigm": "consensus, consensus",
+    "glosses": [
+      "consenso, accordo"
+    ],
+    "kind": "fourth_m",
+    "stem": "consens",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-207",
+    "lemma": "consentio",
+    "pos": "verbo",
+    "paradigm": "consentio, consentis, consensi, consensum, consentire",
+    "glosses": [
+      "consentire, essere d'accordo"
+    ],
+    "kind": "v4",
+    "stem": "consent",
+    "pf": "consensi",
+    "sup": "consensum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-208",
+    "lemma": "consolatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "consolatio, consolationis",
+    "glosses": [
+      "consolazione"
+    ],
+    "kind": "third_f",
+    "stem": "consolation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-209",
+    "lemma": "consolor",
+    "pos": "verbo deponente",
+    "paradigm": "consolor, consolaris, consolatus sum, consolari",
+    "glosses": [
+      "consolare"
+    ],
+    "kind": "dep1",
+    "stem": "consol",
+    "pf": "consolat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-210",
+    "lemma": "conspectus",
+    "pos": "sostantivo maschile",
+    "paradigm": "conspectus, conspectus",
+    "glosses": [
+      "vista, presenza"
+    ],
+    "kind": "fourth_m",
+    "stem": "conspect",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-211",
+    "lemma": "conspiro",
+    "pos": "verbo",
+    "paradigm": "conspiro, conspiras, conspiravi, conspiratum, conspirare",
+    "glosses": [
+      "accordarsi, congiurare"
+    ],
+    "kind": "v1",
+    "stem": "conspir",
+    "pf": "conspiravi",
+    "sup": "conspiratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-212",
+    "lemma": "constans",
+    "pos": "aggettivo",
+    "paradigm": "constans, constantis",
+    "glosses": [
+      "costante, fermo"
+    ],
+    "kind": "adj3one",
+    "stem": "constant",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-213",
+    "lemma": "consternatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "consternatio, consternationis",
+    "glosses": [
+      "sgomento, costernazione"
+    ],
+    "kind": "third_f",
+    "stem": "consternation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-214",
+    "lemma": "constringo",
+    "pos": "verbo",
+    "paradigm": "constringo, constringis, constrinxi, constrictum, constringere",
+    "glosses": [
+      "stringere, vincolare"
+    ],
+    "kind": "v3",
+    "stem": "constring",
+    "pf": "constrinxi",
+    "sup": "constrictum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-215",
+    "lemma": "consulatus",
+    "pos": "sostantivo maschile",
+    "paradigm": "consulatus, consulatus",
+    "glosses": [
+      "consolato"
+    ],
+    "kind": "fourth_m",
+    "stem": "consulat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-216",
+    "lemma": "consumo",
+    "pos": "verbo",
+    "paradigm": "consumo, consumis, consumpsi, consumptum, consumere",
+    "glosses": [
+      "consumare, esaurire"
+    ],
+    "kind": "v3",
+    "stem": "consum",
+    "pf": "consumpsi",
+    "sup": "consumptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-217",
+    "lemma": "contemno",
+    "pos": "verbo",
+    "paradigm": "contemno, contemnis, contempsi, contemptum, contemnere",
+    "glosses": [
+      "disprezzare"
+    ],
+    "kind": "v3",
+    "stem": "contemn",
+    "pf": "contempsi",
+    "sup": "contemptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-218",
+    "lemma": "contemptus",
+    "pos": "sostantivo maschile",
+    "paradigm": "contemptus, contemptus",
+    "glosses": [
+      "disprezzo"
+    ],
+    "kind": "fourth_m",
+    "stem": "contempt",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-219",
+    "lemma": "contendo",
+    "pos": "verbo",
+    "paradigm": "contendo, contendis, contendi, contentum, contendere",
+    "glosses": [
+      "tendere, affrettarsi",
+      "contendere"
+    ],
+    "kind": "v3",
+    "stem": "contend",
+    "pf": "contendi",
+    "sup": "contentum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-220",
+    "lemma": "contentio",
+    "pos": "sostantivo femminile",
+    "paradigm": "contentio, contentionis",
+    "glosses": [
+      "tensione, sforzo",
+      "contesa"
+    ],
+    "kind": "third_f",
+    "stem": "contention",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-221",
+    "lemma": "contextus",
+    "pos": "sostantivo maschile",
+    "paradigm": "contextus, contextus",
+    "glosses": [
+      "intreccio, connessione"
+    ],
+    "kind": "fourth_m",
+    "stem": "context",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-222",
+    "lemma": "contraho",
+    "pos": "verbo",
+    "paradigm": "contraho, contrahis, contraxi, contractum, contrahere",
+    "glosses": [
+      "riunire, contrarre"
+    ],
+    "kind": "v3",
+    "stem": "contrah",
+    "pf": "contraxi",
+    "sup": "contractum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-223",
+    "lemma": "contrarius",
+    "pos": "aggettivo",
+    "paradigm": "contrarius, contraria, contrarium",
+    "glosses": [
+      "opposto, contrario"
+    ],
+    "kind": "adj",
+    "stem": "contrari",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-224",
+    "lemma": "contribuo",
+    "pos": "verbo",
+    "paradigm": "contribuo, contribuis, contribui, contributum, contribuere",
+    "glosses": [
+      "assegnare, attribuire"
+    ],
+    "kind": "v3",
+    "stem": "contribu",
+    "pf": "contribui",
+    "sup": "contributum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-225",
+    "lemma": "contumelia",
+    "pos": "sostantivo femminile",
+    "paradigm": "contumelia, contumeliae",
+    "glosses": [
+      "offesa, insulto"
+    ],
+    "kind": "first_f",
+    "stem": "contumeli",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-226",
+    "lemma": "convallis",
+    "pos": "sostantivo femminile",
+    "paradigm": "convallis, convallis",
+    "glosses": [
+      "valle, convalle"
+    ],
+    "kind": "third_i_f",
+    "stem": "convall",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-227",
+    "lemma": "converto",
+    "pos": "verbo",
+    "paradigm": "converto, convertis, converti, conversum, convertere",
+    "glosses": [
+      "volgere, mutare"
+    ],
+    "kind": "v3",
+    "stem": "convert",
+    "pf": "converti",
+    "sup": "conversum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-228",
+    "lemma": "convivium",
+    "pos": "sostantivo neutro",
+    "paradigm": "convivium, convivii",
+    "glosses": [
+      "banchetto, convito"
+    ],
+    "kind": "second_n",
+    "stem": "convivi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-229",
+    "lemma": "coquo",
+    "pos": "verbo",
+    "paradigm": "coquo, coquis, coxi, coctum, coquere",
+    "glosses": [
+      "cuocere"
+    ],
+    "kind": "v3",
+    "stem": "coqu",
+    "pf": "coxi",
+    "sup": "coctum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-230",
+    "lemma": "corona",
+    "pos": "sostantivo femminile",
+    "paradigm": "corona, coronae",
+    "glosses": [
+      "corona, ghirlanda"
+    ],
+    "kind": "first_f",
+    "stem": "coron",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-231",
+    "lemma": "corrigo",
+    "pos": "verbo",
+    "paradigm": "corrigo, corrigis, correxi, correctum, corrigere",
+    "glosses": [
+      "raddrizzare, correggere"
+    ],
+    "kind": "v3",
+    "stem": "corrig",
+    "pf": "correxi",
+    "sup": "correctum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-232",
+    "lemma": "corripio",
+    "pos": "verbo",
+    "paradigm": "corripio, corripis, corripui, correptum, corripere",
+    "glosses": [
+      "afferrare, rapire",
+      "rimproverare"
+    ],
+    "kind": "mix",
+    "stem": "corrip",
+    "pf": "corripui",
+    "sup": "correptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-233",
+    "lemma": "corrumpo",
+    "pos": "verbo",
+    "paradigm": "corrumpo, corrumpis, corrupi, corruptum, corrumpere",
+    "glosses": [
+      "guastare, corrompere"
+    ],
+    "kind": "v3",
+    "stem": "corrump",
+    "pf": "corrupi",
+    "sup": "corruptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-234",
+    "lemma": "corvus",
+    "pos": "sostantivo maschile",
+    "paradigm": "corvus, corvi",
+    "glosses": [
+      "corvo"
+    ],
+    "kind": "second_us",
+    "stem": "corv",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-235",
+    "lemma": "costa",
+    "pos": "sostantivo femminile",
+    "paradigm": "costa, costae",
+    "glosses": [
+      "costola, fianco"
+    ],
+    "kind": "first_f",
+    "stem": "cost",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-236",
+    "lemma": "creatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "creatio, creationis",
+    "glosses": [
+      "creazione, elezione"
+    ],
+    "kind": "third_f",
+    "stem": "creation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-237",
+    "lemma": "creo",
+    "pos": "verbo",
+    "paradigm": "creo, creas, creavi, creatum, creare",
+    "glosses": [
+      "creare, eleggere"
+    ],
+    "kind": "v1",
+    "stem": "cre",
+    "pf": "creavi",
+    "sup": "creatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-238",
+    "lemma": "cresco",
+    "pos": "verbo",
+    "paradigm": "cresco, crescis, crevi, cretum, crescere",
+    "glosses": [
+      "crescere, aumentare"
+    ],
+    "kind": "v3",
+    "stem": "cresc",
+    "pf": "crevi",
+    "sup": "cretum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-239",
+    "lemma": "crinis",
+    "pos": "sostantivo maschile",
+    "paradigm": "crinis, crinis",
+    "glosses": [
+      "capello, chioma"
+    ],
+    "kind": "third_m",
+    "stem": "crin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-240",
+    "lemma": "cruciatus",
+    "pos": "sostantivo maschile",
+    "paradigm": "cruciatus, cruciatus",
+    "glosses": [
+      "tormento, supplizio"
+    ],
+    "kind": "fourth_m",
+    "stem": "cruciat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-241",
+    "lemma": "crudus",
+    "pos": "aggettivo",
+    "paradigm": "crudus, cruda, crudum",
+    "glosses": [
+      "crudo, acerbo"
+    ],
+    "kind": "adj",
+    "stem": "crud",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-242",
+    "lemma": "cruentus",
+    "pos": "aggettivo",
+    "paradigm": "cruentus, cruenta, cruentum",
+    "glosses": [
+      "insanguinato, sanguinoso"
+    ],
+    "kind": "adj",
+    "stem": "cruent",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-243",
+    "lemma": "cubiculum",
+    "pos": "sostantivo neutro",
+    "paradigm": "cubiculum, cubiculi",
+    "glosses": [
+      "camera da letto"
+    ],
+    "kind": "second_n",
+    "stem": "cubicul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-244",
+    "lemma": "cultura",
+    "pos": "sostantivo femminile",
+    "paradigm": "cultura, culturae",
+    "glosses": [
+      "coltivazione, cura"
+    ],
+    "kind": "first_f",
+    "stem": "cultur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-245",
+    "lemma": "cultus",
+    "pos": "sostantivo maschile",
+    "paradigm": "cultus, cultus",
+    "glosses": [
+      "cura, coltivazione",
+      "culto"
+    ],
+    "kind": "fourth_m",
+    "stem": "cult",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-246",
+    "lemma": "cumulus",
+    "pos": "sostantivo maschile",
+    "paradigm": "cumulus, cumuli",
+    "glosses": [
+      "mucchio, cumulo"
+    ],
+    "kind": "second_us",
+    "stem": "cumul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-247",
+    "lemma": "cupido",
+    "pos": "sostantivo femminile",
+    "paradigm": "cupido, cupidinis",
+    "glosses": [
+      "desiderio, brama"
+    ],
+    "kind": "third_f",
+    "stem": "cupidin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-248",
+    "lemma": "curatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "curatio, curationis",
+    "glosses": [
+      "cura, amministrazione"
+    ],
+    "kind": "third_f",
+    "stem": "curation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-249",
+    "lemma": "curo",
+    "pos": "verbo",
+    "paradigm": "curo, curas, curavi, curatum, curare",
+    "glosses": [
+      "curare, provvedere"
+    ],
+    "kind": "v1",
+    "stem": "cur",
+    "pf": "curavi",
+    "sup": "curatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-250",
+    "lemma": "curvus",
+    "pos": "aggettivo",
+    "paradigm": "curvus, curva, curvum",
+    "glosses": [
+      "curvo, piegato"
+    ],
+    "kind": "adj",
+    "stem": "curv",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-251",
+    "lemma": "cutis",
+    "pos": "sostantivo femminile",
+    "paradigm": "cutis, cutis",
+    "glosses": [
+      "pelle"
+    ],
+    "kind": "third_i_f",
+    "stem": "cut",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-252",
+    "lemma": "damnatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "damnatio, damnationis",
+    "glosses": [
+      "condanna"
+    ],
+    "kind": "third_f",
+    "stem": "damnation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-253",
+    "lemma": "daps",
+    "pos": "sostantivo femminile",
+    "paradigm": "daps, dapis",
+    "glosses": [
+      "banchetto, vivanda (soprattutto al plurale)"
+    ],
+    "kind": "special",
+    "stem": "daps",
+    "pf": " dapis",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-254",
+    "lemma": "debeo",
+    "pos": "verbo",
+    "paradigm": "debeo, debes, debui, debitum, debere",
+    "glosses": [
+      "dovere, essere debitore"
+    ],
+    "kind": "v2",
+    "stem": "deb",
+    "pf": "debui",
+    "sup": "debitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-255",
+    "lemma": "debilis",
+    "pos": "aggettivo",
+    "paradigm": "debilis, debile",
+    "glosses": [
+      "debole, fiacco"
+    ],
+    "kind": "adj3",
+    "stem": "debil",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-256",
+    "lemma": "declaro",
+    "pos": "verbo",
+    "paradigm": "declaro, declaras, declaravi, declaratum, declarare",
+    "glosses": [
+      "rendere chiaro, dichiarare"
+    ],
+    "kind": "v1",
+    "stem": "declar",
+    "pf": "declaravi",
+    "sup": "declaratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-257",
+    "lemma": "declino",
+    "pos": "verbo",
+    "paradigm": "declino, declinas, declinavi, declinatum, declinare",
+    "glosses": [
+      "piegare, deviare"
+    ],
+    "kind": "v1",
+    "stem": "declin",
+    "pf": "declinavi",
+    "sup": "declinatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-258",
+    "lemma": "decoro",
+    "pos": "verbo",
+    "paradigm": "decoro, decoras, decoravi, decoratum, decorare",
+    "glosses": [
+      "ornare, onorare"
+    ],
+    "kind": "v1",
+    "stem": "decor",
+    "pf": "decoravi",
+    "sup": "decoratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-259",
+    "lemma": "decor",
+    "pos": "sostantivo maschile",
+    "paradigm": "decor, decoris",
+    "glosses": [
+      "grazia, decoro"
+    ],
+    "kind": "third_m",
+    "stem": "decor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-260",
+    "lemma": "decus",
+    "pos": "sostantivo neutro",
+    "paradigm": "decus, decoris",
+    "glosses": [
+      "onore, ornamento"
+    ],
+    "kind": "third_n",
+    "stem": "decor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-261",
+    "lemma": "dedecus",
+    "pos": "sostantivo neutro",
+    "paradigm": "dedecus, dedecoris",
+    "glosses": [
+      "disonore, vergogna"
+    ],
+    "kind": "third_n",
+    "stem": "dedecor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-262",
+    "lemma": "dedico",
+    "pos": "verbo",
+    "paradigm": "dedico, dedicas, dedicavi, dedicatum, dedicare",
+    "glosses": [
+      "dedicare, consacrare"
+    ],
+    "kind": "v1",
+    "stem": "dedic",
+    "pf": "dedicavi",
+    "sup": "dedicatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-263",
+    "lemma": "dedo",
+    "pos": "verbo",
+    "paradigm": "dedo, dedis, dedidi, deditum, dedere",
+    "glosses": [
+      "consegnare, arrendere"
+    ],
+    "kind": "v3",
+    "stem": "ded",
+    "pf": "dedidi",
+    "sup": "deditum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-264",
+    "lemma": "defatigo",
+    "pos": "verbo",
+    "paradigm": "defatigo, defatigas, defatigavi, defatigatum, defatigare",
+    "glosses": [
+      "stancare, affaticare"
+    ],
+    "kind": "v1",
+    "stem": "defatig",
+    "pf": "defatigavi",
+    "sup": "defatigatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-265",
+    "lemma": "defensio",
+    "pos": "sostantivo femminile",
+    "paradigm": "defensio, defensionis",
+    "glosses": [
+      "difesa"
+    ],
+    "kind": "third_f",
+    "stem": "defension",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-266",
+    "lemma": "defero",
+    "pos": "verbo",
+    "paradigm": "defero, defers, detuli, delatum, deferre",
+    "glosses": [
+      "portare giù, consegnare",
+      "riferire"
+    ],
+    "kind": "special",
+    "stem": "defero",
+    "pf": " defers",
+    "sup": " detuli",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-267",
+    "lemma": "defleo",
+    "pos": "verbo",
+    "paradigm": "defleo, defles, deflevi, defletum, deflere",
+    "glosses": [
+      "piangere, compiangere"
+    ],
+    "kind": "v2",
+    "stem": "defl",
+    "pf": "deflevi",
+    "sup": "defletum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-268",
+    "lemma": "deformis",
+    "pos": "aggettivo",
+    "paradigm": "deformis, deforme",
+    "glosses": [
+      "deforme, brutto"
+    ],
+    "kind": "adj3",
+    "stem": "deform",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-269",
+    "lemma": "deicio",
+    "pos": "verbo",
+    "paradigm": "deicio, deicis, deieci, deiectum, deicere",
+    "glosses": [
+      "gettare giù, abbattere"
+    ],
+    "kind": "mix",
+    "stem": "deic",
+    "pf": "deieci",
+    "sup": "deiectum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-270",
+    "lemma": "deliciae",
+    "pos": "sostantivo femminile plurale",
+    "paradigm": "deliciae, deliciarum",
+    "glosses": [
+      "delizie, piaceri"
+    ],
+    "kind": "plural_f",
+    "stem": "delici",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-271",
+    "lemma": "delictum",
+    "pos": "sostantivo neutro",
+    "paradigm": "delictum, delicti",
+    "glosses": [
+      "colpa, delitto"
+    ],
+    "kind": "second_n",
+    "stem": "delict",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-272",
+    "lemma": "deludo",
+    "pos": "verbo",
+    "paradigm": "deludo, deludis, delusi, delusum, deludere",
+    "glosses": [
+      "ingannare, beffare"
+    ],
+    "kind": "v3",
+    "stem": "delud",
+    "pf": "delusi",
+    "sup": "delusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-273",
+    "lemma": "demens",
+    "pos": "aggettivo",
+    "paradigm": "demens, dementis",
+    "glosses": [
+      "folle, dissennato"
+    ],
+    "kind": "adj3one",
+    "stem": "dement",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-274",
+    "lemma": "demitto",
+    "pos": "verbo",
+    "paradigm": "demitto, demittis, demisi, demissum, demittere",
+    "glosses": [
+      "mandare giù, abbassare"
+    ],
+    "kind": "v3",
+    "stem": "demitt",
+    "pf": "demisi",
+    "sup": "demissum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-275",
+    "lemma": "demo",
+    "pos": "verbo",
+    "paradigm": "demo, demis, dempsi, demptum, demere",
+    "glosses": [
+      "togliere, sottrarre"
+    ],
+    "kind": "special",
+    "stem": "demo",
+    "pf": " demis",
+    "sup": " dempsi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-276",
+    "lemma": "dens",
+    "pos": "sostantivo maschile",
+    "paradigm": "dens, dentis",
+    "glosses": [
+      "dente"
+    ],
+    "kind": "third_i_f",
+    "stem": "dent",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-277",
+    "lemma": "densus",
+    "pos": "aggettivo",
+    "paradigm": "densus, densa, densum",
+    "glosses": [
+      "fitto, denso"
+    ],
+    "kind": "adj",
+    "stem": "dens",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-278",
+    "lemma": "depello",
+    "pos": "verbo",
+    "paradigm": "depello, depellis, depuli, depulsum, depellere",
+    "glosses": [
+      "allontanare, scacciare"
+    ],
+    "kind": "v3",
+    "stem": "depell",
+    "pf": "depuli",
+    "sup": "depulsum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-279",
+    "lemma": "depereo",
+    "pos": "verbo",
+    "paradigm": "depereo, deperis, deperii, deperire",
+    "glosses": [
+      "perire, andare perduto"
+    ],
+    "kind": "special",
+    "stem": "depereo",
+    "pf": " deperis",
+    "sup": " deperii",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-280",
+    "lemma": "depono",
+    "pos": "verbo",
+    "paradigm": "depono, deponis, deposui, depositum, deponere",
+    "glosses": [
+      "deporre, abbandonare"
+    ],
+    "kind": "v3",
+    "stem": "depon",
+    "pf": "deposui",
+    "sup": "depositum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-281",
+    "lemma": "depopulor",
+    "pos": "verbo deponente",
+    "paradigm": "depopulor, depopularis, depopulatus sum, depopulari",
+    "glosses": [
+      "devastare, saccheggiare"
+    ],
+    "kind": "dep1",
+    "stem": "depopul",
+    "pf": "depopulat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-282",
+    "lemma": "derideo",
+    "pos": "verbo",
+    "paradigm": "derideo, derides, derisi, derisum, deridere",
+    "glosses": [
+      "deridere, schernire"
+    ],
+    "kind": "v2",
+    "stem": "derid",
+    "pf": "derisi",
+    "sup": "derisum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-283",
+    "lemma": "descendo",
+    "pos": "verbo",
+    "paradigm": "descendo, descendis, descendi, descensum, descendere",
+    "glosses": [
+      "scendere, discendere"
+    ],
+    "kind": "v3",
+    "stem": "descend",
+    "pf": "descendi",
+    "sup": "descensum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-284",
+    "lemma": "desero",
+    "pos": "verbo",
+    "paradigm": "desero, deseris, deserui, desertum, deserere",
+    "glosses": [
+      "abbandonare"
+    ],
+    "kind": "v3",
+    "stem": "deser",
+    "pf": "deserui",
+    "sup": "desertum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-285",
+    "lemma": "desertus",
+    "pos": "aggettivo",
+    "paradigm": "desertus, deserta, desertum",
+    "glosses": [
+      "deserto, abbandonato"
+    ],
+    "kind": "adj",
+    "stem": "desert",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-286",
+    "lemma": "desperatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "desperatio, desperationis",
+    "glosses": [
+      "disperazione"
+    ],
+    "kind": "third_f",
+    "stem": "desperation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-287",
+    "lemma": "despero",
+    "pos": "verbo",
+    "paradigm": "despero, desperas, desperavi, desperatum, desperare",
+    "glosses": [
+      "disperare, perdere la speranza"
+    ],
+    "kind": "v1",
+    "stem": "desper",
+    "pf": "desperavi",
+    "sup": "desperatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-288",
+    "lemma": "despicio",
+    "pos": "verbo",
+    "paradigm": "despicio, despicis, despexi, despectum, despicere",
+    "glosses": [
+      "guardare dall'alto",
+      "disprezzare"
+    ],
+    "kind": "mix",
+    "stem": "despic",
+    "pf": "despexi",
+    "sup": "despectum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-289",
+    "lemma": "destino",
+    "pos": "verbo",
+    "paradigm": "destino, destinas, destinavi, destinatum, destinare",
+    "glosses": [
+      "destinare, stabilire"
+    ],
+    "kind": "v1",
+    "stem": "destin",
+    "pf": "destinavi",
+    "sup": "destinatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-290",
+    "lemma": "deterreo",
+    "pos": "verbo",
+    "paradigm": "deterreo, deterres, deterrui, deterritum, deterrere",
+    "glosses": [
+      "distogliere con la paura"
+    ],
+    "kind": "v2",
+    "stem": "deterr",
+    "pf": "deterrui",
+    "sup": "deterritum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-291",
+    "lemma": "detineo",
+    "pos": "verbo",
+    "paradigm": "detineo, detines, detinui, detentum, detinere",
+    "glosses": [
+      "trattenere"
+    ],
+    "kind": "v2",
+    "stem": "detin",
+    "pf": "detinui",
+    "sup": "detentum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-292",
+    "lemma": "detrimentum",
+    "pos": "sostantivo neutro",
+    "paradigm": "detrimentum, detrimenti",
+    "glosses": [
+      "danno, perdita"
+    ],
+    "kind": "second_n",
+    "stem": "detriment",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-293",
+    "lemma": "diadema",
+    "pos": "sostantivo neutro",
+    "paradigm": "diadema, diadematis",
+    "glosses": [
+      "diadema, corona"
+    ],
+    "kind": "third_n",
+    "stem": "diademat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-294",
+    "lemma": "dicto",
+    "pos": "verbo",
+    "paradigm": "dicto, dictas, dictavi, dictatum, dictare",
+    "glosses": [
+      "dettare, dire ripetutamente"
+    ],
+    "kind": "v1",
+    "stem": "dict",
+    "pf": "dictavi",
+    "sup": "dictatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-295",
+    "lemma": "dilatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "dilatio, dilationis",
+    "glosses": [
+      "rinvio, differimento"
+    ],
+    "kind": "third_f",
+    "stem": "dilation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-296",
+    "lemma": "diligentia",
+    "pos": "sostantivo femminile",
+    "paradigm": "diligentia, diligentiae",
+    "glosses": [
+      "diligenza, attenzione"
+    ],
+    "kind": "first_f",
+    "stem": "diligenti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-297",
+    "lemma": "diluculum",
+    "pos": "sostantivo neutro",
+    "paradigm": "diluculum, diluculi",
+    "glosses": [
+      "alba, primo chiarore"
+    ],
+    "kind": "second_n",
+    "stem": "dilucul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-298",
+    "lemma": "dirigo",
+    "pos": "verbo",
+    "paradigm": "dirigo, dirigis, direxi, directum, dirigere",
+    "glosses": [
+      "dirigere, raddrizzare"
+    ],
+    "kind": "v3",
+    "stem": "dirig",
+    "pf": "direxi",
+    "sup": "directum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-299",
+    "lemma": "discrimen",
+    "pos": "sostantivo neutro",
+    "paradigm": "discrimen, discriminis",
+    "glosses": [
+      "distinzione, differenza",
+      "pericolo"
+    ],
+    "kind": "third_n",
+    "stem": "discrimin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-300",
+    "lemma": "disertus",
+    "pos": "aggettivo",
+    "paradigm": "disertus, diserta, disertum",
+    "glosses": [
+      "eloquente"
+    ],
+    "kind": "adj",
+    "stem": "disert",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-301",
+    "lemma": "dispello",
+    "pos": "verbo",
+    "paradigm": "dispello, dispellis, dispuli, dispulsum, dispellere",
+    "glosses": [
+      "disperdere, scacciare"
+    ],
+    "kind": "v3",
+    "stem": "dispell",
+    "pf": "dispuli",
+    "sup": "dispulsum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-302",
+    "lemma": "dispono",
+    "pos": "verbo",
+    "paradigm": "dispono, disponis, disposui, dispositum, disponere",
+    "glosses": [
+      "disporre, ordinare"
+    ],
+    "kind": "v3",
+    "stem": "dispon",
+    "pf": "disposui",
+    "sup": "dispositum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-303",
+    "lemma": "dissimulo",
+    "pos": "verbo",
+    "paradigm": "dissimulo, dissimulas, dissimulavi, dissimulatum, dissimulare",
+    "glosses": [
+      "dissimulare, nascondere"
+    ],
+    "kind": "v1",
+    "stem": "dissimul",
+    "pf": "dissimulavi",
+    "sup": "dissimulatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-304",
+    "lemma": "dissolvo",
+    "pos": "verbo",
+    "paradigm": "dissolvo, dissolvis, dissolvi, dissolutum, dissolvere",
+    "glosses": [
+      "sciogliere, dissolvere"
+    ],
+    "kind": "v3",
+    "stem": "dissolv",
+    "pf": "dissolvi",
+    "sup": "dissolutum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-305",
+    "lemma": "distinguo",
+    "pos": "verbo",
+    "paradigm": "distinguo, distinguis, distinxi, distinctum, distinguere",
+    "glosses": [
+      "distinguere, separare"
+    ],
+    "kind": "v3",
+    "stem": "distingu",
+    "pf": "distinxi",
+    "sup": "distinctum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-306",
+    "lemma": "distraho",
+    "pos": "verbo",
+    "paradigm": "distraho, distrahis, distraxi, distractum, distrahere",
+    "glosses": [
+      "tirare in direzioni diverse, separare"
+    ],
+    "kind": "v3",
+    "stem": "distrah",
+    "pf": "distraxi",
+    "sup": "distractum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-307",
+    "lemma": "diuturnus",
+    "pos": "aggettivo",
+    "paradigm": "diuturnus, diuturna, diuturnum",
+    "glosses": [
+      "duraturo, di lunga durata"
+    ],
+    "kind": "adj",
+    "stem": "diuturn",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-308",
+    "lemma": "diversus",
+    "pos": "aggettivo",
+    "paradigm": "diversus, diversa, diversum",
+    "glosses": [
+      "diverso, opposto"
+    ],
+    "kind": "adj",
+    "stem": "divers",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-309",
+    "lemma": "divitiae",
+    "pos": "sostantivo femminile plurale",
+    "paradigm": "divitiae, divitiarum",
+    "glosses": [
+      "ricchezze"
+    ],
+    "kind": "plural_f",
+    "stem": "diviti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-310",
+    "lemma": "doctrina",
+    "pos": "sostantivo femminile",
+    "paradigm": "doctrina, doctrinae",
+    "glosses": [
+      "insegnamento, dottrina"
+    ],
+    "kind": "first_f",
+    "stem": "doctrin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-311",
+    "lemma": "documentum",
+    "pos": "sostantivo neutro",
+    "paradigm": "documentum, documenti",
+    "glosses": [
+      "prova, esempio istruttivo"
+    ],
+    "kind": "second_n",
+    "stem": "document",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-312",
+    "lemma": "doleo",
+    "pos": "verbo",
+    "paradigm": "doleo, doles, dolui, dolere",
+    "glosses": [
+      "dolersi, provare dolore"
+    ],
+    "kind": "special",
+    "stem": "doleo",
+    "pf": " doles",
+    "sup": " dolui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-313",
+    "lemma": "donum",
+    "pos": "sostantivo neutro",
+    "paradigm": "donum, doni",
+    "glosses": [
+      "dono, regalo"
+    ],
+    "kind": "second_n",
+    "stem": "don",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-314",
+    "lemma": "dono",
+    "pos": "verbo",
+    "paradigm": "dono, donas, donavi, donatum, donare",
+    "glosses": [
+      "donare, elargire"
+    ],
+    "kind": "v1",
+    "stem": "don",
+    "pf": "donavi",
+    "sup": "donatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-315",
+    "lemma": "dormio",
+    "pos": "verbo",
+    "paradigm": "dormio, dormis, dormivi, dormitum, dormire",
+    "glosses": [
+      "dormire"
+    ],
+    "kind": "v4",
+    "stem": "dorm",
+    "pf": "dormivi",
+    "sup": "dormitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-316",
+    "lemma": "dos",
+    "pos": "sostantivo femminile",
+    "paradigm": "dos, dotis",
+    "glosses": [
+      "dote, qualità"
+    ],
+    "kind": "third_f",
+    "stem": "dot",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-317",
+    "lemma": "dubie",
+    "pos": "avverbio",
+    "paradigm": "dubie",
+    "glosses": [
+      "dubbiosamente"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-318",
+    "lemma": "dulcis",
+    "pos": "aggettivo",
+    "paradigm": "dulcis, dulce",
+    "glosses": [
+      "dolce, gradevole"
+    ],
+    "kind": "adj3",
+    "stem": "dulc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-319",
+    "lemma": "duritia",
+    "pos": "sostantivo femminile",
+    "paradigm": "duritia, duritiae",
+    "glosses": [
+      "durezza"
+    ],
+    "kind": "first_f",
+    "stem": "duriti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-320",
+    "lemma": "duumvir",
+    "pos": "sostantivo maschile",
+    "paradigm": "duumvir, duumviri",
+    "glosses": [
+      "duumviro"
+    ],
+    "kind": "second_er",
+    "stem": "duumvir",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-321",
+    "lemma": "ebrius",
+    "pos": "aggettivo",
+    "paradigm": "ebrius, ebria, ebrium",
+    "glosses": [
+      "ebbro"
+    ],
+    "kind": "adj",
+    "stem": "ebri",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-322",
+    "lemma": "ecce",
+    "pos": "interiezione",
+    "paradigm": "ecce",
+    "glosses": [
+      "ecco"
+    ],
+    "kind": "inv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-323",
+    "lemma": "edax",
+    "pos": "aggettivo",
+    "paradigm": "edax, edacis",
+    "glosses": [
+      "vorace"
+    ],
+    "kind": "adj3one",
+    "stem": "edac",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-324",
+    "lemma": "edo",
+    "pos": "verbo",
+    "paradigm": "edo, edis, edi, esum, edere",
+    "glosses": [
+      "mangiare, nutrirsi"
+    ],
+    "kind": "special",
+    "stem": "edo",
+    "pf": " edis",
+    "sup": " edi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-325",
+    "lemma": "educatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "educatio, educationis",
+    "glosses": [
+      "educazione, allevamento"
+    ],
+    "kind": "third_f",
+    "stem": "education",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-326",
+    "lemma": "effero",
+    "pos": "verbo",
+    "paradigm": "effero, effers, extuli, elatum, efferre",
+    "glosses": [
+      "portare fuori, elevare"
+    ],
+    "kind": "special",
+    "stem": "effero",
+    "pf": " effers",
+    "sup": " extuli",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-327",
+    "lemma": "effundo",
+    "pos": "verbo",
+    "paradigm": "effundo, effundis, effudi, effusum, effundere",
+    "glosses": [
+      "versare, spargere"
+    ],
+    "kind": "v3",
+    "stem": "effund",
+    "pf": "effudi",
+    "sup": "effusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-328",
+    "lemma": "egeo",
+    "pos": "verbo",
+    "paradigm": "egeo, eges, egui, egere",
+    "glosses": [
+      "avere bisogno, mancare"
+    ],
+    "kind": "special",
+    "stem": "egeo",
+    "pf": " eges",
+    "sup": " egui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-329",
+    "lemma": "egestas",
+    "pos": "sostantivo femminile",
+    "paradigm": "egestas, egestatis",
+    "glosses": [
+      "povertà, indigenza"
+    ],
+    "kind": "third_f",
+    "stem": "egestat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-330",
+    "lemma": "elementum",
+    "pos": "sostantivo neutro",
+    "paradigm": "elementum, elementi",
+    "glosses": [
+      "elemento, principio"
+    ],
+    "kind": "second_n",
+    "stem": "element",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-331",
+    "lemma": "elephantus",
+    "pos": "sostantivo maschile",
+    "paradigm": "elephantus, elephanti",
+    "glosses": [
+      "elefante"
+    ],
+    "kind": "second_us",
+    "stem": "elephant",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-332",
+    "lemma": "eloquentia",
+    "pos": "sostantivo femminile",
+    "paradigm": "eloquentia, eloquentiae",
+    "glosses": [
+      "eloquenza"
+    ],
+    "kind": "first_f",
+    "stem": "eloquenti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-333",
+    "lemma": "eludo",
+    "pos": "verbo",
+    "paradigm": "eludo, eludis, elusi, elusum, eludere",
+    "glosses": [
+      "eludere, schivare"
+    ],
+    "kind": "v3",
+    "stem": "elud",
+    "pf": "elusi",
+    "sup": "elusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-334",
+    "lemma": "emergo",
+    "pos": "verbo",
+    "paradigm": "emergo, emergis, emersi, emersum, emergere",
+    "glosses": [
+      "emergere, venire fuori"
+    ],
+    "kind": "v3",
+    "stem": "emerg",
+    "pf": "emersi",
+    "sup": "emersum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-335",
+    "lemma": "emitto",
+    "pos": "verbo",
+    "paradigm": "emitto, emittis, emisi, emissum, emittere",
+    "glosses": [
+      "mandare fuori, emettere"
+    ],
+    "kind": "v3",
+    "stem": "emitt",
+    "pf": "emisi",
+    "sup": "emissum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-336",
+    "lemma": "emptor",
+    "pos": "sostantivo maschile",
+    "paradigm": "emptor, emptoris",
+    "glosses": [
+      "compratore"
+    ],
+    "kind": "third_m",
+    "stem": "emptor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-337",
+    "lemma": "enimvero",
+    "pos": "avverbio",
+    "paradigm": "enimvero",
+    "glosses": [
+      "in verità, certamente"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-338",
+    "lemma": "epulae",
+    "pos": "sostantivo femminile plurale",
+    "paradigm": "epulae, epularum",
+    "glosses": [
+      "banchetto, vivande"
+    ],
+    "kind": "plural_f",
+    "stem": "epul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-339",
+    "lemma": "erubesco",
+    "pos": "verbo",
+    "paradigm": "erubesco, erubescis, erubui, erubescere",
+    "glosses": [
+      "arrossire, vergognarsi"
+    ],
+    "kind": "special",
+    "stem": "erubesco",
+    "pf": " erubescis",
+    "sup": " erubui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-340",
+    "lemma": "erumpo",
+    "pos": "verbo",
+    "paradigm": "erumpo, erumpis, erupi, eruptum, erumpere",
+    "glosses": [
+      "prorompere, uscire con impeto"
+    ],
+    "kind": "v3",
+    "stem": "erump",
+    "pf": "erupi",
+    "sup": "eruptum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-341",
+    "lemma": "erus",
+    "pos": "sostantivo maschile",
+    "paradigm": "erus, eri",
+    "glosses": [
+      "padrone"
+    ],
+    "kind": "second_us",
+    "stem": "er",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-342",
+    "lemma": "esca",
+    "pos": "sostantivo femminile",
+    "paradigm": "esca, escae",
+    "glosses": [
+      "cibo, esca"
+    ],
+    "kind": "first_f",
+    "stem": "esc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-343",
+    "lemma": "evado",
+    "pos": "verbo",
+    "paradigm": "evado, evadis, evasi, evasum, evadere",
+    "glosses": [
+      "uscire, scampare"
+    ],
+    "kind": "v3",
+    "stem": "evad",
+    "pf": "evasi",
+    "sup": "evasum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-344",
+    "lemma": "evanesco",
+    "pos": "verbo",
+    "paradigm": "evanesco, evanescis, evanui, evanescere",
+    "glosses": [
+      "svanire"
+    ],
+    "kind": "special",
+    "stem": "evanesco",
+    "pf": " evanescis",
+    "sup": " evanui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-345",
+    "lemma": "evoco",
+    "pos": "verbo",
+    "paradigm": "evoco, evocas, evocavi, evocatum, evocare",
+    "glosses": [
+      "chiamare fuori, convocare"
+    ],
+    "kind": "v1",
+    "stem": "evoc",
+    "pf": "evocavi",
+    "sup": "evocatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-346",
+    "lemma": "examen",
+    "pos": "sostantivo neutro",
+    "paradigm": "examen, examinis",
+    "glosses": [
+      "sciame",
+      "esame, prova"
+    ],
+    "kind": "third_n",
+    "stem": "examin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-347",
+    "lemma": "exardesco",
+    "pos": "verbo",
+    "paradigm": "exardesco, exardescis, exarsi, exardescere",
+    "glosses": [
+      "infiammarsi"
+    ],
+    "kind": "special",
+    "stem": "exardesco",
+    "pf": " exardescis",
+    "sup": " exarsi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-348",
+    "lemma": "excedo",
+    "pos": "verbo",
+    "paradigm": "excedo, excedis, excessi, excessum, excedere",
+    "glosses": [
+      "uscire, oltrepassare"
+    ],
+    "kind": "v3",
+    "stem": "exced",
+    "pf": "excessi",
+    "sup": "excessum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-349",
+    "lemma": "excellens",
+    "pos": "aggettivo",
+    "paradigm": "excellens, excellentis",
+    "glosses": [
+      "eccellente"
+    ],
+    "kind": "adj3one",
+    "stem": "excellent",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-350",
+    "lemma": "excelsus",
+    "pos": "aggettivo",
+    "paradigm": "excelsus, excelsa, excelsum",
+    "glosses": [
+      "alto, elevato"
+    ],
+    "kind": "adj",
+    "stem": "excels",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-351",
+    "lemma": "excitatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "excitatio, excitationis",
+    "glosses": [
+      "stimolo, eccitamento"
+    ],
+    "kind": "third_f",
+    "stem": "excitation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-352",
+    "lemma": "excito",
+    "pos": "verbo",
+    "paradigm": "excito, excitas, excitavi, excitatum, excitare",
+    "glosses": [
+      "suscitare, svegliare"
+    ],
+    "kind": "v1",
+    "stem": "excit",
+    "pf": "excitavi",
+    "sup": "excitatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-353",
+    "lemma": "exclamo",
+    "pos": "verbo",
+    "paradigm": "exclamo, exclamas, exclamavi, exclamatum, exclamare",
+    "glosses": [
+      "gridare, esclamare"
+    ],
+    "kind": "v1",
+    "stem": "exclam",
+    "pf": "exclamavi",
+    "sup": "exclamatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-354",
+    "lemma": "excludo",
+    "pos": "verbo",
+    "paradigm": "excludo, excludis, exclusi, exclusum, excludere",
+    "glosses": [
+      "escludere, chiudere fuori"
+    ],
+    "kind": "v3",
+    "stem": "exclud",
+    "pf": "exclusi",
+    "sup": "exclusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-355",
+    "lemma": "excubiae",
+    "pos": "sostantivo femminile plurale",
+    "paradigm": "excubiae, excubiarum",
+    "glosses": [
+      "veglia, guardia"
+    ],
+    "kind": "plural_f",
+    "stem": "excubi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-356",
+    "lemma": "excusatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "excusatio, excusationis",
+    "glosses": [
+      "scusa, giustificazione"
+    ],
+    "kind": "third_f",
+    "stem": "excusation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-357",
+    "lemma": "excuso",
+    "pos": "verbo",
+    "paradigm": "excuso, excusas, excusavi, excusatum, excusare",
+    "glosses": [
+      "scusare, giustificare"
+    ],
+    "kind": "v1",
+    "stem": "excus",
+    "pf": "excusavi",
+    "sup": "excusatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-358",
+    "lemma": "exhaurio",
+    "pos": "verbo",
+    "paradigm": "exhaurio, exhauris, exhausi, exhaustum, exhaurire",
+    "glosses": [
+      "svuotare, esaurire"
+    ],
+    "kind": "v4",
+    "stem": "exhaur",
+    "pf": "exhausi",
+    "sup": "exhaustum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-359",
+    "lemma": "exhibeo",
+    "pos": "verbo",
+    "paradigm": "exhibeo, exhibes, exhibui, exhibitum, exhibere",
+    "glosses": [
+      "mostrare, presentare"
+    ],
+    "kind": "v2",
+    "stem": "exhib",
+    "pf": "exhibui",
+    "sup": "exhibitum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-360",
+    "lemma": "exhortor",
+    "pos": "verbo deponente",
+    "paradigm": "exhortor, exhortaris, exhortatus sum, exhortari",
+    "glosses": [
+      "esortare, incoraggiare"
+    ],
+    "kind": "dep1",
+    "stem": "exhort",
+    "pf": "exhortat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-361",
+    "lemma": "existimatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "existimatio, existimationis",
+    "glosses": [
+      "stima, reputazione"
+    ],
+    "kind": "third_f",
+    "stem": "existimation",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-362",
+    "lemma": "exitium",
+    "pos": "sostantivo neutro",
+    "paradigm": "exitium, exitii",
+    "glosses": [
+      "rovina, morte"
+    ],
+    "kind": "second_n",
+    "stem": "exiti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-363",
+    "lemma": "exitus",
+    "pos": "sostantivo maschile",
+    "paradigm": "exitus, exitus",
+    "glosses": [
+      "uscita, esito"
+    ],
+    "kind": "fourth_m",
+    "stem": "exit",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-364",
+    "lemma": "expedio",
+    "pos": "verbo",
+    "paradigm": "expedio, expedis, expedivi, expeditum, expedire",
+    "glosses": [
+      "sciogliere, liberare",
+      "preparare"
+    ],
+    "kind": "v4",
+    "stem": "exped",
+    "pf": "expedivi",
+    "sup": "expeditum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-365",
+    "lemma": "expeditio",
+    "pos": "sostantivo femminile",
+    "paradigm": "expeditio, expeditionis",
+    "glosses": [
+      "spedizione, campagna militare"
+    ],
+    "kind": "third_f",
+    "stem": "expedition",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-366",
+    "lemma": "expensum",
+    "pos": "sostantivo neutro",
+    "paradigm": "expensum, expensi",
+    "glosses": [
+      "spesa, denaro speso"
+    ],
+    "kind": "second_n",
+    "stem": "expens",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-367",
+    "lemma": "experientia",
+    "pos": "sostantivo femminile",
+    "paradigm": "experientia, experientiae",
+    "glosses": [
+      "esperienza, prova"
+    ],
+    "kind": "first_f",
+    "stem": "experienti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-368",
+    "lemma": "expers",
+    "pos": "aggettivo",
+    "paradigm": "expers, expertis",
+    "glosses": [
+      "privo, senza parte"
+    ],
+    "kind": "adj3one",
+    "stem": "expert",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-369",
+    "lemma": "expleo",
+    "pos": "verbo",
+    "paradigm": "expleo, exples, explevi, expletum, explere",
+    "glosses": [
+      "riempire, appagare"
+    ],
+    "kind": "v2",
+    "stem": "expl",
+    "pf": "explevi",
+    "sup": "expletum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-370",
+    "lemma": "explicatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "explicatio, explicationis",
+    "glosses": [
+      "spiegazione, svolgimento"
+    ],
+    "kind": "third_f",
+    "stem": "explication",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-371",
+    "lemma": "exprobro",
+    "pos": "verbo",
+    "paradigm": "exprobro, exprobras, exprobravi, exprobratum, exprobrare",
+    "glosses": [
+      "rinfacciare, rimproverare"
+    ],
+    "kind": "v1",
+    "stem": "exprobr",
+    "pf": "exprobravi",
+    "sup": "exprobratum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-372",
+    "lemma": "exsurgo",
+    "pos": "verbo",
+    "paradigm": "exsurgo, exsurgis, exsurrexi, exsurrectum, exsurgere",
+    "glosses": [
+      "alzarsi, levarsi"
+    ],
+    "kind": "v3",
+    "stem": "exsurg",
+    "pf": "exsurrexi",
+    "sup": "exsurrectum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-373",
+    "lemma": "extremus",
+    "pos": "aggettivo",
+    "paradigm": "extremus, extrema, extremum",
+    "glosses": [
+      "estremo, ultimo"
+    ],
+    "kind": "adj",
+    "stem": "extrem",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-374",
+    "lemma": "faber",
+    "pos": "sostantivo maschile",
+    "paradigm": "faber, fabri",
+    "glosses": [
+      "artigiano, fabbro"
+    ],
+    "kind": "second_er",
+    "stem": "fabr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-375",
+    "lemma": "fabrica",
+    "pos": "sostantivo femminile",
+    "paradigm": "fabrica, fabricae",
+    "glosses": [
+      "lavorazione, officina"
+    ],
+    "kind": "first_f",
+    "stem": "fabric",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-376",
+    "lemma": "fabricor",
+    "pos": "verbo deponente",
+    "paradigm": "fabricor, fabricaris, fabricatus sum, fabricari",
+    "glosses": [
+      "fabbricare, costruire"
+    ],
+    "kind": "dep1",
+    "stem": "fabric",
+    "pf": "fabricat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-377",
+    "lemma": "fallacia",
+    "pos": "sostantivo femminile",
+    "paradigm": "fallacia, fallaciae",
+    "glosses": [
+      "inganno, frode"
+    ],
+    "kind": "first_f",
+    "stem": "fallaci",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-378",
+    "lemma": "falsitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "falsitas, falsitatis",
+    "glosses": [
+      "falsità"
+    ],
+    "kind": "third_f",
+    "stem": "falsitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-379",
+    "lemma": "fames",
+    "pos": "sostantivo femminile",
+    "paradigm": "fames, famis",
+    "glosses": [
+      "fame, carestia"
+    ],
+    "kind": "special",
+    "stem": "fam",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-380",
+    "lemma": "famulus",
+    "pos": "sostantivo maschile",
+    "paradigm": "famulus, famuli",
+    "glosses": [
+      "servitore"
+    ],
+    "kind": "second_us",
+    "stem": "famul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-381",
+    "lemma": "fas",
+    "pos": "sostantivo neutro indeclinabile",
+    "paradigm": "fas",
+    "glosses": [
+      "ciò che è lecito secondo il diritto divino"
+    ],
+    "kind": "inv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-382",
+    "lemma": "fastidium",
+    "pos": "sostantivo neutro",
+    "paradigm": "fastidium, fastidii",
+    "glosses": [
+      "disgusto, sdegno"
+    ],
+    "kind": "second_n",
+    "stem": "fastidi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-383",
+    "lemma": "fastus",
+    "pos": "sostantivo maschile",
+    "paradigm": "fastus, fastus",
+    "glosses": [
+      "orgoglio, superbia"
+    ],
+    "kind": "fourth_m",
+    "stem": "fast",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-384",
+    "lemma": "fateor",
+    "pos": "verbo",
+    "paradigm": "fateor, fateris, fassus sum, fateri",
+    "glosses": [
+      "ammettere, confessare"
+    ],
+    "kind": "special",
+    "stem": "fateor",
+    "pf": " fateris",
+    "sup": " fassus sum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-385",
+    "lemma": "faustus",
+    "pos": "aggettivo",
+    "paradigm": "faustus, fausta, faustum",
+    "glosses": [
+      "favorevole, propizio"
+    ],
+    "kind": "adj",
+    "stem": "faust",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-386",
+    "lemma": "fautor",
+    "pos": "sostantivo maschile",
+    "paradigm": "fautor, fautoris",
+    "glosses": [
+      "sostenitore, favoreggiatore"
+    ],
+    "kind": "third_m",
+    "stem": "fautor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-387",
+    "lemma": "favor",
+    "pos": "sostantivo maschile",
+    "paradigm": "favor, favoris",
+    "glosses": [
+      "favore, sostegno"
+    ],
+    "kind": "third_m",
+    "stem": "favor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-388",
+    "lemma": "febris",
+    "pos": "sostantivo femminile",
+    "paradigm": "febris, febris",
+    "glosses": [
+      "febbre"
+    ],
+    "kind": "third_i_f",
+    "stem": "febr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-389",
+    "lemma": "fecundus",
+    "pos": "aggettivo",
+    "paradigm": "fecundus, fecunda, fecundum",
+    "glosses": [
+      "fecondo, fertile"
+    ],
+    "kind": "adj",
+    "stem": "fecund",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-390",
+    "lemma": "feliciter",
+    "pos": "avverbio",
+    "paradigm": "feliciter",
+    "glosses": [
+      "felicemente, con successo"
+    ],
+    "kind": "adv",
+    "stem": "",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-391",
+    "lemma": "femur",
+    "pos": "sostantivo neutro",
+    "paradigm": "femur, femoris",
+    "glosses": [
+      "coscia"
+    ],
+    "kind": "third_n",
+    "stem": "femor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-392",
+    "lemma": "fera",
+    "pos": "sostantivo femminile",
+    "paradigm": "fera, ferae",
+    "glosses": [
+      "belva, animale selvatico"
+    ],
+    "kind": "first_f",
+    "stem": "fer",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-393",
+    "lemma": "feriae",
+    "pos": "sostantivo femminile plurale",
+    "paradigm": "feriae, feriarum",
+    "glosses": [
+      "giorni festivi"
+    ],
+    "kind": "plural_f",
+    "stem": "feri",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-394",
+    "lemma": "ferocitas",
+    "pos": "sostantivo femminile",
+    "paradigm": "ferocitas, ferocitatis",
+    "glosses": [
+      "ferocia, fierezza"
+    ],
+    "kind": "third_f",
+    "stem": "ferocitat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-395",
+    "lemma": "ferrarius",
+    "pos": "aggettivo",
+    "paradigm": "ferrarius, ferraria, ferrarium",
+    "glosses": [
+      "del ferro, relativo al ferro"
+    ],
+    "kind": "adj",
+    "stem": "ferrari",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-396",
+    "lemma": "fertilis",
+    "pos": "aggettivo",
+    "paradigm": "fertilis, fertile",
+    "glosses": [
+      "fertile, produttivo"
+    ],
+    "kind": "adj3",
+    "stem": "fertil",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-397",
+    "lemma": "festino",
+    "pos": "verbo",
+    "paradigm": "festino, festinas, festinavi, festinatum, festinare",
+    "glosses": [
+      "affrettarsi"
+    ],
+    "kind": "v1",
+    "stem": "festin",
+    "pf": "festinavi",
+    "sup": "festinatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-398",
+    "lemma": "festus",
+    "pos": "aggettivo",
+    "paradigm": "festus, festa, festum",
+    "glosses": [
+      "festivo, solenne"
+    ],
+    "kind": "adj",
+    "stem": "fest",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-399",
+    "lemma": "figo",
+    "pos": "verbo",
+    "paradigm": "figo, figis, fixi, fixum, figere",
+    "glosses": [
+      "fissare, conficcare"
+    ],
+    "kind": "v3",
+    "stem": "fig",
+    "pf": "fixi",
+    "sup": "fixum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-400",
+    "lemma": "figura",
+    "pos": "sostantivo femminile",
+    "paradigm": "figura, figurae",
+    "glosses": [
+      "forma, figura"
+    ],
+    "kind": "first_f",
+    "stem": "figur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-401",
+    "lemma": "fingo",
+    "pos": "verbo",
+    "paradigm": "fingo, fingis, finxi, fictum, fingere",
+    "glosses": [
+      "plasmare, inventare"
+    ],
+    "kind": "v3",
+    "stem": "fing",
+    "pf": "finxi",
+    "sup": "fictum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-402",
+    "lemma": "fistula",
+    "pos": "sostantivo femminile",
+    "paradigm": "fistula, fistulae",
+    "glosses": [
+      "tubo, canna"
+    ],
+    "kind": "first_f",
+    "stem": "fistul",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-403",
+    "lemma": "flamma",
+    "pos": "sostantivo femminile",
+    "paradigm": "flamma, flammae",
+    "glosses": [
+      "fiamma"
+    ],
+    "kind": "first_f",
+    "stem": "flamm",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-404",
+    "lemma": "flecto",
+    "pos": "verbo",
+    "paradigm": "flecto, flectis, flexi, flexum, flectere",
+    "glosses": [
+      "piegare, volgere"
+    ],
+    "kind": "v3",
+    "stem": "flect",
+    "pf": "flexi",
+    "sup": "flexum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-405",
+    "lemma": "fleo",
+    "pos": "verbo",
+    "paradigm": "fleo, fles, flevi, fletum, flere",
+    "glosses": [
+      "piangere"
+    ],
+    "kind": "v2",
+    "stem": "fl",
+    "pf": "flevi",
+    "sup": "fletum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-406",
+    "lemma": "floreo",
+    "pos": "verbo",
+    "paradigm": "floreo, flores, florui, florere",
+    "glosses": [
+      "fiorire, prosperare"
+    ],
+    "kind": "special",
+    "stem": "floreo",
+    "pf": " flores",
+    "sup": " florui",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-407",
+    "lemma": "flos",
+    "pos": "sostantivo maschile",
+    "paradigm": "flos, floris",
+    "glosses": [
+      "fiore"
+    ],
+    "kind": "third_m",
+    "stem": "flor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-408",
+    "lemma": "fluctus",
+    "pos": "sostantivo maschile",
+    "paradigm": "fluctus, fluctus",
+    "glosses": [
+      "onda, flutto"
+    ],
+    "kind": "fourth_m",
+    "stem": "fluct",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-409",
+    "lemma": "fluo",
+    "pos": "verbo",
+    "paradigm": "fluo, fluis, fluxi, fluxum, fluere",
+    "glosses": [
+      "scorrere, fluire"
+    ],
+    "kind": "v3",
+    "stem": "flu",
+    "pf": "fluxi",
+    "sup": "fluxum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-410",
+    "lemma": "focus",
+    "pos": "sostantivo maschile",
+    "paradigm": "focus, foci",
+    "glosses": [
+      "focolare"
+    ],
+    "kind": "second_us",
+    "stem": "foc",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-411",
+    "lemma": "fodio",
+    "pos": "verbo",
+    "paradigm": "fodio, fodis, fodi, fossum, fodere",
+    "glosses": [
+      "scavare, trafiggere"
+    ],
+    "kind": "mix",
+    "stem": "fod",
+    "pf": "fodi",
+    "sup": "fossum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-412",
+    "lemma": "fons",
+    "pos": "sostantivo maschile",
+    "paradigm": "fons, fontis",
+    "glosses": [
+      "fonte, sorgente"
+    ],
+    "kind": "third_i_f",
+    "stem": "font",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-413",
+    "lemma": "forma",
+    "pos": "sostantivo femminile",
+    "paradigm": "forma, formae",
+    "glosses": [
+      "forma, aspetto"
+    ],
+    "kind": "first_f",
+    "stem": "form",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-414",
+    "lemma": "formido",
+    "pos": "sostantivo femminile",
+    "paradigm": "formido, formidinis",
+    "glosses": [
+      "paura, terrore"
+    ],
+    "kind": "third_f",
+    "stem": "formidin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-415",
+    "lemma": "formo",
+    "pos": "verbo",
+    "paradigm": "formo, formas, formavi, formatum, formare",
+    "glosses": [
+      "formare, modellare"
+    ],
+    "kind": "v1",
+    "stem": "form",
+    "pf": "formavi",
+    "sup": "formatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-416",
+    "lemma": "formosus",
+    "pos": "aggettivo",
+    "paradigm": "formosus, formosa, formosum",
+    "glosses": [
+      "bello, avvenente"
+    ],
+    "kind": "adj",
+    "stem": "formos",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-417",
+    "lemma": "fragilis",
+    "pos": "aggettivo",
+    "paradigm": "fragilis, fragile",
+    "glosses": [
+      "fragile"
+    ],
+    "kind": "adj3",
+    "stem": "fragil",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-418",
+    "lemma": "fragmentum",
+    "pos": "sostantivo neutro",
+    "paradigm": "fragmentum, fragmenti",
+    "glosses": [
+      "frammento"
+    ],
+    "kind": "second_n",
+    "stem": "fragment",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-419",
+    "lemma": "fraternus",
+    "pos": "aggettivo",
+    "paradigm": "fraternus, fraterna, fraternum",
+    "glosses": [
+      "fraterno, del fratello"
+    ],
+    "kind": "adj",
+    "stem": "fratern",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-420",
+    "lemma": "frater",
+    "pos": "sostantivo maschile",
+    "paradigm": "frater, fratris",
+    "glosses": [
+      "fratello"
+    ],
+    "kind": "third_m",
+    "stem": "fratr",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-421",
+    "lemma": "fraudo",
+    "pos": "verbo",
+    "paradigm": "fraudo, fraudas, fraudavi, fraudatum, fraudare",
+    "glosses": [
+      "defraudare, ingannare"
+    ],
+    "kind": "v1",
+    "stem": "fraud",
+    "pf": "fraudavi",
+    "sup": "fraudatum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-422",
+    "lemma": "frequentia",
+    "pos": "sostantivo femminile",
+    "paradigm": "frequentia, frequentiae",
+    "glosses": [
+      "frequenza, affluenza"
+    ],
+    "kind": "first_f",
+    "stem": "frequenti",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-423",
+    "lemma": "frigidus",
+    "pos": "aggettivo",
+    "paradigm": "frigidus, frigida, frigidum",
+    "glosses": [
+      "freddo"
+    ],
+    "kind": "adj",
+    "stem": "frigid",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-424",
+    "lemma": "frigus",
+    "pos": "sostantivo neutro",
+    "paradigm": "frigus, frigoris",
+    "glosses": [
+      "freddo"
+    ],
+    "kind": "third_n",
+    "stem": "frigor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-425",
+    "lemma": "frutex",
+    "pos": "sostantivo maschile",
+    "paradigm": "frutex, fruticis",
+    "glosses": [
+      "arbusto"
+    ],
+    "kind": "third_m",
+    "stem": "frutic",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-426",
+    "lemma": "fugitivus",
+    "pos": "aggettivo",
+    "paradigm": "fugitivus, fugitiva, fugitivum",
+    "glosses": [
+      "fuggitivo"
+    ],
+    "kind": "adj",
+    "stem": "fugitiv",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-427",
+    "lemma": "fulgeo",
+    "pos": "verbo",
+    "paradigm": "fulgeo, fulges, fulsi, fulgere",
+    "glosses": [
+      "splendere, brillare"
+    ],
+    "kind": "special",
+    "stem": "fulgeo",
+    "pf": " fulges",
+    "sup": " fulsi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-428",
+    "lemma": "fulmen",
+    "pos": "sostantivo neutro",
+    "paradigm": "fulmen, fulminis",
+    "glosses": [
+      "fulmine"
+    ],
+    "kind": "third_n",
+    "stem": "fulmin",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-429",
+    "lemma": "fumus",
+    "pos": "sostantivo maschile",
+    "paradigm": "fumus, fumi",
+    "glosses": [
+      "fumo"
+    ],
+    "kind": "second_us",
+    "stem": "fum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-430",
+    "lemma": "fundamentum",
+    "pos": "sostantivo neutro",
+    "paradigm": "fundamentum, fundamenti",
+    "glosses": [
+      "fondamento"
+    ],
+    "kind": "second_n",
+    "stem": "fundament",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-431",
+    "lemma": "fundo",
+    "pos": "verbo",
+    "paradigm": "fundo, fundis, fudi, fusum, fundere",
+    "glosses": [
+      "versare, spargere"
+    ],
+    "kind": "v3",
+    "stem": "fund",
+    "pf": "fudi",
+    "sup": "fusum",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-432",
+    "lemma": "fundus",
+    "pos": "sostantivo maschile",
+    "paradigm": "fundus, fundi",
+    "glosses": [
+      "fondo, podere"
+    ],
+    "kind": "second_us",
+    "stem": "fund",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-433",
+    "lemma": "funis",
+    "pos": "sostantivo maschile",
+    "paradigm": "funis, funis",
+    "glosses": [
+      "fune, corda"
+    ],
+    "kind": "third_i_f",
+    "stem": "fun",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-434",
+    "lemma": "funus",
+    "pos": "sostantivo neutro",
+    "paradigm": "funus, funeris",
+    "glosses": [
+      "funerale, morte"
+    ],
+    "kind": "third_n",
+    "stem": "funer",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-435",
+    "lemma": "fur",
+    "pos": "sostantivo maschile",
+    "paradigm": "fur, furis",
+    "glosses": [
+      "ladro"
+    ],
+    "kind": "third_m",
+    "stem": "fur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-436",
+    "lemma": "furor",
+    "pos": "sostantivo maschile",
+    "paradigm": "furor, furoris",
+    "glosses": [
+      "furore, follia"
+    ],
+    "kind": "third_m",
+    "stem": "furor",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-437",
+    "lemma": "furtum",
+    "pos": "sostantivo neutro",
+    "paradigm": "furtum, furti",
+    "glosses": [
+      "furto"
+    ],
+    "kind": "second_n",
+    "stem": "furt",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b064-438",
+    "lemma": "futurus",
+    "pos": "aggettivo",
+    "paradigm": "futurus, futura, futurum",
+    "glosses": [
+      "futuro, che sarà"
+    ],
+    "kind": "adj",
+    "stem": "futur",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  }
+]
