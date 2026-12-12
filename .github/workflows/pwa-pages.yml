@@ -61,8 +61,7 @@ jobs:
           cd build/browser-tests
           npm install --no-audit --no-fund playwright@1.58.2
           npx playwright install --with-deps chromium webkit
-          python3 -m http.server 8765 --directory ../site > /tmp/latino-pwa-http.log 2>&1 &
-          node pwa-smoke.cjs || { cat /tmp/latino-pwa-http.log; exit 1; }
+          node pwa-smoke.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/site/LatinoItaliano
