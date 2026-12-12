@@ -3,11 +3,11 @@ on:
   push:
     branches: ['experiment/l06-sense-evidence']
     paths:
-      - 'app/**'
       - 'pipeline/build_c21_c26.py'
       - 'pipeline/test_build_c21_c26.py'
       - 'data/expansion/c21-c26-original.json'
       - '.github/workflows/c21-c26.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

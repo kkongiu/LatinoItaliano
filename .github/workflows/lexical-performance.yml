@@ -1,0 +1,22 @@
+name: Lexical factory equivalence and performance
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/benchmark_b070_append.py'
+      - '.github/workflows/lexical-performance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/benchmark_b070_append.py --report build/performance.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lexical-performance
+          path: build/performance.json

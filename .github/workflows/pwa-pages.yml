@@ -1,13 +1,10 @@
-name: PWA offline - GitHub Pages
+name: PWA - build and offline verification
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
     paths:
       - 'app/**'
-      - 'pipeline/**'
-      - 'data/expansion/**'
-      - 'data/b070/**'
-      - '.github/workflows/pwa-pages.yml'
+      - 'release/pwa-build.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -72,18 +69,5 @@ jobs:
         with:
           name: latinoitaliano-pwa-testing
           path: build/site/LatinoItaliano
-          retention-days: 7
-  deploy:
-    needs: build
-    runs-on: ubuntu-24.04
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/configure-pages@v5
-      - name: Publish tested prototype
-        id: deployment
-        uses: actions/deploy-pages@v4
+          retention-days: 14
+          include-hidden-files: true

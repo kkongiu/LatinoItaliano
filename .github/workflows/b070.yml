@@ -5,8 +5,13 @@ on:
     paths:
       - 'data/b070/**'
       - 'pipeline/build_b070.py'
+      - 'pipeline/build_b065.py'
+      - 'pipeline/lexical_factory.py'
+      - 'pipeline/test_lexical_factory.py'
+      - 'pipeline/benchmark_b070_append.py'
       - 'pipeline/test_build_b070.py'
       - '.github/workflows/b070.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -16,6 +21,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s pipeline -p test_build_b070.py -v
       - run: python3 pipeline/build_b070.py --db build/b070.sqlite
+      - run: B070_DB=build/b070.sqlite python3 -m unittest discover -s pipeline -p test_build_b070.py -v
       - run: python3 pipeline/release_audit.py --db build/b070.sqlite --expect-blocked
+      - run: python3 -m unittest discover -s pipeline -p test_lexical_factory.py -v
+      - run: python3 pipeline/lexical_factory.py --db build/b070.sqlite --out build/lexical-plan --development-corpus
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b070-lexical-plan
+          path: build/lexical-plan/
+          retention-days: 14

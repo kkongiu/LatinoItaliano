@@ -62,23 +62,26 @@ def draft_forms(p):
         yield from deponent(k[-1],s,s+("ari" if k=="dep1" else "i"),pf)
     elif k not in ("special","adv","inv"):
         raise ValueError("unrecognized class "+k)
-def apply(db,lotfiles,morph=True):
-    old=tasks(db);ids=dict(db.execute("SELECT draft_id,entry_id FROM draft_identity"))
+def apply(db,lotfiles,morph=True,*,append_only=False):
+    # Append-only calls start from a validated snapshot and verify it in the outer builder.
+    old=None if append_only else tasks(db);ids=dict(db.execute("SELECT draft_id,entry_id FROM draft_identity"))
     occupied={r[0] for r in db.execute("SELECT search_key FROM entry")}
-    existing={(i,key(s),c) for i,s,c in db.execute("SELECT entry_id,surface,analysis_code FROM form")}
+    seen_ids=set(ids)
+    existing=set() if append_only else {(i,key(s),c) for i,s,c in db.execute("SELECT entry_id,surface,analysis_code FROM form")}
     counts=Counter()
     def add(eid,rows):
         for s,c,a,t in rows:
-            k=(eid,key(s),c)
-            if k in existing or not WORD.fullmatch(s):continue
-            fid=db.execute("INSERT INTO form(entry_id,surface,search_key,analysis_code,analysis_it) VALUES(?,?,?,?,?)",(eid,s,key(s),c,a)).lastrowid
+            if not WORD.fullmatch(s):continue
+            sk=key(s);k=(eid,sk,c)
+            if k in existing:continue
+            fid=db.execute("INSERT INTO form(entry_id,surface,search_key,analysis_code,analysis_it) VALUES(?,?,?,?,?)",(eid,s,sk,c,a)).lastrowid
             db.execute("INSERT INTO form_review VALUES(?,'draft')",(fid,))
             db.execute("INSERT INTO form_topic VALUES(?,?)",(fid,t))
             existing.add(k);counts["new_forms"]+=1
     for lot in lotfiles:
         for p in json.loads(lot.read_text()):
             assert p["status"]=="pending_independent_review" and p["origin"]=="original_editorial_draft"
-            assert p["id"] not in ids and key(p["lemma"]) not in occupied and all(g.strip() and g.strip()!="-" for g in p["glosses"]),p
+            assert p["id"] not in seen_ids and key(p["lemma"]) not in occupied and all(g.strip() and g.strip()!="-" for g in p["glosses"]),p
             eid=db.execute("INSERT INTO entry(lemma,search_key,pos,paradigm,review_status) VALUES(?,?,?,?,'draft')",(p["lemma"],key(p["lemma"]),p["pos"],p["paradigm"])).lastrowid
             db.execute("INSERT INTO draft_identity VALUES(?,?)",(eid,p["id"]))
             db.execute("INSERT INTO editorial_proposal_v1 VALUES(?,?,?,'pending_independent_review')",(eid,"B064 original lexical draft","{}"))
@@ -88,8 +91,8 @@ def apply(db,lotfiles,morph=True):
                 db.execute("INSERT INTO editorial_sense_queue VALUES(?,'new_proposal')",(sid,))
                 counts["new_senses"]+=1
             if morph:add(eid,draft_forms(p))
-            occupied.add(key(p["lemma"]));counts["new_keys"]+=1
-    if morph:
+            occupied.add(key(p["lemma"]));seen_ids.add(p["id"]);counts["new_keys"]+=1
+    if morph and not append_only:
         add(ids["l07-g-003"],perfect("coep"))
         for stem in ("petiv","peti"):add(ids["draft-008"],perfect(stem))
         add(ids["draft-008"],regular("3","pet","petivi","petere",True))
@@ -114,11 +117,12 @@ def apply(db,lotfiles,morph=True):
         add(ids["l07-g-064"],noun_rows("exsilium","second_n","exili"))
         add(ids["l07-b-027"],mixed("fug","fugi","fugere",False))
         add(ids["l07-f-034"],deponent("3io","aggred","aggredi","aggress"))
-    after=tasks(db);newids=dict(db.execute("SELECT draft_id,entry_id FROM draft_identity"))
-    assert all(after[k]==v for k,v in old.items())
-    assert all(newids[k]==v for k,v in ids.items())
-    assert not db.execute("SELECT count(*) FROM source_document").fetchone()[0]
-    assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok" and not db.execute("PRAGMA foreign_key_check").fetchall()
+    if not append_only:
+        after=tasks(db);newids=dict(db.execute("SELECT draft_id,entry_id FROM draft_identity"))
+        assert all(after[k]==v for k,v in old.items())
+        assert all(newids[k]==v for k,v in ids.items())
+        assert not db.execute("SELECT count(*) FROM source_document").fetchone()[0]
+        assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok" and not db.execute("PRAGMA foreign_key_check").fetchall()
     return dict(counts)
 def build(output,stage="all",morph=True):
     if output.exists():raise FileExistsError(output)

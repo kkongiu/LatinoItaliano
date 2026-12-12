@@ -7,7 +7,7 @@ on:
       - 'pipeline/build_b043.py'
       - 'pipeline/test_build_b043.py'
       - 'data/expansion/biennio-b043-original.json'
-      - 'app/**'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

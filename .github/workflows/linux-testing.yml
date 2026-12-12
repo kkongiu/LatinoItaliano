@@ -1,10 +1,5 @@
 name: Linux x86-64 testing build
 on:
-  push:
-    branches: ['experiment/l06-sense-evidence']
-    paths:
-      - 'app/**'
-      - '.github/workflows/linux-testing.yml'
   workflow_dispatch:
 permissions:
   contents: read

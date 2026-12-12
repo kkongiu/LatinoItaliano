@@ -3,12 +3,12 @@ on:
   push:
     branches: ['experiment/l06-sense-evidence']
     paths:
-      - 'app/**'
       - 'pipeline/build_c27_c32.py'
       - 'pipeline/morph_c27_c28.py'
       - 'pipeline/test_build_c27_c32.py'
       - 'data/audit/c29-heldout-diagnostic.json'
       - '.github/workflows/c27-c32.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
