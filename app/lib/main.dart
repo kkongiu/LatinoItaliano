@@ -81,7 +81,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   final controller=TextEditingController();
   final contextController=TextEditingController();
   int contextSerial=0;
-  List<Map<String,Object?>> contextHints=[];
+  List<Map<String,Object?>> contextHints=[],paradigmForms=[];
   List<SearchHit> hits=[];
   SearchHit? selected;
   List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[];
@@ -129,15 +129,16 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
     ++contextSerial;contextController.clear();
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];contextHints=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];contextHints=[];paradigmForms=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
       final notes=await widget.repo.annotations(h.id);
+      final forms=await widget.repo.allForms(h.id);
       final phrases=await widget.repo.locutions(h.id);
       final grammar=await widget.repo.formDetails(h.id,controller.text);
       final isSaved=await widget.repo.isSaved(h.id);
       if(!mounted||seq!=detailSerial)return;
-      setState((){senses=data;annotations=notes;locutions=phrases;formDetails=grammar;saved=isSaved;detailBusy=false;});
+      setState((){senses=data;paradigmForms=forms;annotations=notes;locutions=phrases;formDetails=grammar;saved=isSaved;detailBusy=false;});
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
@@ -199,7 +200,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       Expanded(child:ListView.builder(itemCount:hits.length,itemBuilder:(context,i){
         final h=hits[i];final label=savedOnly?'Salvato':reverse?'Significato italiano':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
         return ListTile(selected:selected?.id==h.id,title:Text(h.lemma,style:const TextStyle(fontWeight:FontWeight.w600)),
-          subtitle:Text(h.pos+'\n'+label+(h.analyses.isEmpty?'':' · '+h.analyses.length.toString()+' analisi')),
+          subtitle:Text(h.pos+' · '+h.paradigm+'\n'+label+(h.analyses.isEmpty?'':' · '+h.analyses.length.toString()+' analisi')),
           isThreeLine:true,onTap:()=>open(h));
       }))
     ]);
@@ -222,6 +223,9 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
         for(final g in formDetails)if(g['explanation_it']!=null)ExpansionTile(title:Text('Come riconoscerla: '+(g['label_it'] as String)),children:[Padding(padding:const EdgeInsets.all(12),child:Text(g['explanation_it'] as String,style:reading))]),
         const Divider(),
       ],
+      if(paradigmForms.isNotEmpty)ExpansionTile(title:Text('Forme disponibili (bozza) · ${paradigmForms.length} analisi'),children:[
+        for(final f in paradigmForms)ListTile(dense:true,contentPadding:EdgeInsets.zero,title:Text(f['surface'] as String),subtitle:Text(f['analysis_it'] as String)),
+      ]),
       if(detailBusy)const LinearProgressIndicator(semanticsLabel:'Caricamento voce'),
       if(suggestions.isNotEmpty)...[
         Semantics(header:true,child:const Text('Suggerimenti per il tuo percorso (bozza)',style:TextStyle(fontWeight:FontWeight.bold))),

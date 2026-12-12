@@ -1,0 +1,255 @@
+{
+  "status": "model_assisted_heldout_diagnostic_not_independent_gold",
+  "context": [
+    {
+      "id": "h1",
+      "lemma": "os",
+      "context": "lingua dolorem sentit",
+      "expected": "l07-c-033"
+    },
+    {
+      "id": "h2",
+      "lemma": "os",
+      "context": "os fracta sunt",
+      "expected": null
+    },
+    {
+      "id": "h3",
+      "lemma": "os",
+      "context": "medicus os inspicit",
+      "expected": null
+    },
+    {
+      "id": "h4",
+      "lemma": "os",
+      "context": "os aperuit",
+      "expected": "l07-c-033"
+    },
+    {
+      "id": "h5",
+      "lemma": "os",
+      "context": "os fregit",
+      "expected": "l07-c-034"
+    },
+    {
+      "id": "h6",
+      "lemma": "os",
+      "context": "lingua fracta",
+      "expected": null
+    },
+    {
+      "id": "h7",
+      "lemma": "populus",
+      "context": "senatus de pace agit",
+      "expected": "l07-a-053"
+    },
+    {
+      "id": "h8",
+      "lemma": "populus",
+      "context": "frondes cadunt",
+      "expected": "l07-a-102"
+    },
+    {
+      "id": "h9",
+      "lemma": "populus",
+      "context": "populus magna est",
+      "expected": null
+    },
+    {
+      "id": "h10",
+      "lemma": "populus",
+      "context": "arbor alta est",
+      "expected": "l07-a-102"
+    },
+    {
+      "id": "h11",
+      "lemma": "populus",
+      "context": "cives ad forum veniunt",
+      "expected": "l07-a-053"
+    },
+    {
+      "id": "h12",
+      "lemma": "populus",
+      "context": "arbor et senatus",
+      "expected": null
+    },
+    {
+      "id": "h13",
+      "lemma": "occido",
+      "context": "sol post montes occidit",
+      "expected": "l07-b-013"
+    },
+    {
+      "id": "h14",
+      "lemma": "occido",
+      "context": "gladio hostem occidit",
+      "expected": "l07-b-014"
+    },
+    {
+      "id": "h15",
+      "lemma": "occido",
+      "context": "luna iam occidit",
+      "expected": "l07-b-013"
+    },
+    {
+      "id": "h16",
+      "lemma": "occido",
+      "context": "occidit subito",
+      "expected": null
+    },
+    {
+      "id": "h17",
+      "lemma": "occido",
+      "context": "latronem occidit",
+      "expected": "l07-b-014"
+    },
+    {
+      "id": "h18",
+      "lemma": "occido",
+      "context": "sol gladio",
+      "expected": null
+    }
+  ],
+  "morphology": [
+    {
+      "surface": "aquarum",
+      "lemma": "aqua",
+      "expected": true
+    },
+    {
+      "surface": "terrarum",
+      "lemma": "terra",
+      "expected": true
+    },
+    {
+      "surface": "oppidorum",
+      "lemma": "oppidum",
+      "expected": true
+    },
+    {
+      "surface": "agros",
+      "lemma": "ager",
+      "expected": true
+    },
+    {
+      "surface": "pueris",
+      "lemma": "puer",
+      "expected": true
+    },
+    {
+      "surface": "equorum",
+      "lemma": "equus",
+      "expected": true
+    },
+    {
+      "surface": "animis",
+      "lemma": "animus",
+      "expected": true
+    },
+    {
+      "surface": "rei",
+      "lemma": "res",
+      "expected": true
+    },
+    {
+      "surface": "sperum",
+      "lemma": "spes",
+      "expected": false
+    },
+    {
+      "surface": "spebus",
+      "lemma": "spes",
+      "expected": true
+    },
+    {
+      "surface": "amamus",
+      "lemma": "amo",
+      "expected": true
+    },
+    {
+      "surface": "amaverunt",
+      "lemma": "amo",
+      "expected": true
+    },
+    {
+      "surface": "monent",
+      "lemma": "moneo",
+      "expected": true
+    },
+    {
+      "surface": "monuistis",
+      "lemma": "moneo",
+      "expected": true
+    },
+    {
+      "surface": "legunt",
+      "lemma": "lego",
+      "expected": true
+    },
+    {
+      "surface": "legant",
+      "lemma": "lego",
+      "expected": false
+    },
+    {
+      "surface": "ferunt",
+      "lemma": "fero",
+      "expected": true
+    },
+    {
+      "surface": "potuerunt",
+      "lemma": "possum",
+      "expected": true
+    },
+    {
+      "surface": "eunt",
+      "lemma": "eo",
+      "expected": true
+    },
+    {
+      "surface": "volunt",
+      "lemma": "volo",
+      "expected": true
+    },
+    {
+      "surface": "nolunt",
+      "lemma": "nolo",
+      "expected": true
+    },
+    {
+      "surface": "mavult",
+      "lemma": "malo",
+      "expected": true
+    },
+    {
+      "surface": "facimus",
+      "lemma": "facio",
+      "expected": true
+    },
+    {
+      "surface": "capiunt",
+      "lemma": "capio",
+      "expected": true
+    },
+    {
+      "surface": "produnt",
+      "lemma": "prosum",
+      "expected": false
+    },
+    {
+      "surface": "prodest",
+      "lemma": "prosum",
+      "expected": true
+    },
+    {
+      "surface": "absunt",
+      "lemma": "absum",
+      "expected": true
+    },
+    {
+      "surface": "adsunt",
+      "lemma": "adsum",
+      "expected": true
+    }
+  ]
+}

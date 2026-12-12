@@ -1,0 +1,63 @@
+name: C27-C32 offline original demo builds
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'app/**'
+      - 'pipeline/build_c27_c32.py'
+      - 'pipeline/morph_c27_c28.py'
+      - 'pipeline/test_build_c27_c32.py'
+      - 'data/audit/c29-heldout-diagnostic.json'
+      - '.github/workflows/c27-c32.yml'
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_c27_c32.py -v
+      - run: python3 pipeline/build_c27_c32.py --db build/c32.sqlite
+      - run: python3 pipeline/release_audit.py --db build/c32.sqlite --expect-blocked
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: bash app/bootstrap.sh
+      - working-directory: build/flutter_app
+        run: flutter pub get
+      - working-directory: build/flutter_app
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - working-directory: build/flutter_app
+        run: flutter test
+      - working-directory: build/flutter_app
+        run: flutter build apk --debug
+  ipad-simulator:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: bash app/bootstrap.sh
+      - working-directory: build/flutter_app
+        run: flutter pub get
+      - working-directory: build/flutter_app
+        run: flutter test
+      - working-directory: build/flutter_app
+        run: flutter build ios --simulator --debug

@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-c26.sqlite');
+    final path=p.join(root,'learning-demo-c32.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');
@@ -124,6 +124,8 @@ class DictionaryRepository {
       return d!=0?d:(a['sort_order'] as int).compareTo(b['sort_order'] as int);
     });return out;
   }
+  Future<List<Map<String,Object?>>> allForms(int id) => db.rawQuery('''SELECT surface,analysis_it,analysis_code
+      FROM form WHERE entry_id=? ORDER BY surface,analysis_code''',[id]);
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
   Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
       SELECT f.surface,f.analysis_it,g.label_it,g.explanation_it FROM form f

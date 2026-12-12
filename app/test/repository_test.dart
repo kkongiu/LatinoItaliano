@@ -20,6 +20,13 @@ void main(){
   });
   tearDown(() async {await prefs.close();});
   tearDownAll(() async {await dictionary.close();});
+  test('expanded morphology and paradigm listing',() async{
+    for(final item in {'aquarum':'aqua','ferunt':'fero','potuerunt':'possum','capiunt':'capio'}.entries){
+      expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
+    }
+    final h=(await repo.search('fero')).firstWhere((h)=>h.tier==0);
+    expect((await repo.allForms(h.id)).any((f)=>f['surface']=='ferunt'),isTrue);
+  });
   test('expanded original demo and three morphology fixes',() async{
     expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1000);
     for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
