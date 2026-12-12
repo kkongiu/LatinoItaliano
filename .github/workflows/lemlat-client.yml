@@ -1,0 +1,19 @@
+name: Upstream LEMLAT client fallback
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/run_lemlat_client.py'
+      - '.github/workflows/lemlat-client.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_run_lemlat_engine.py -v
+      - run: python3 pipeline/run_lemlat_client.py --max-types 3000
