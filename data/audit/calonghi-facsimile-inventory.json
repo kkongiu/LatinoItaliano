@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "manifest_fingerprint": "da6f42656f1bf97ff34b5663bcd2aebc2a0068e04b8b72d9846765dace8c913c",
+  "pages": [
+    {
+      "case_id": "dizionariolatino00calouoft-third-1",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 131,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n131.jpg",
+      "sha256": "b1e79527e95dfdff4525900c5942ca8e3ee235d051bd39a8d5c0e5070a9a8201",
+      "bytes": 1145874,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino00calouoft-third-1",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 132,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n132.jpg",
+      "sha256": "cdf8cdafcbff18ed95e9814c750b38f3f8d379302aa022970df1ef106e627f13",
+      "bytes": 1093718,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino00calouoft-third-2",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 658,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n658.jpg",
+      "sha256": "0db0e0c17d59e1c2db60b3d570465719bae441d38f8693774be9dd5f65af2add",
+      "bytes": 1114654,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino00calouoft-third-2",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 659,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n659.jpg",
+      "sha256": "3a456f92f4ba27ddd1a851f78aa9c000dfc39f6a05b0381df55817035dd2f29d",
+      "bytes": 1235590,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino00calouoft-third-3",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 1057,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n1057.jpg",
+      "sha256": "7677d9185ca016475c25214e2947a5fe315d6766ba2aecc869fe152687151189",
+      "bytes": 1252178,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino00calouoft-third-3",
+      "edition": "dizionariolatino00calouoft",
+      "scan": 1058,
+      "download": "https://archive.org/download/dizionariolatino00calouoft/page/n1058.jpg",
+      "sha256": "fb110315ba2c3246633881250b73dbefaf5367169ba44743bc928a0830cb613c",
+      "bytes": 1083530,
+      "width": 2312,
+      "height": 3653
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-1",
+      "edition": "dizionariolatino02geor",
+      "scan": 92,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n92.jpg",
+      "sha256": "3f2d3169e00016f5e69d7854fd3729653c80c575550e2643f96a3aa70a27af19",
+      "bytes": 1905690,
+      "width": 2682,
+      "height": 4722
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-1",
+      "edition": "dizionariolatino02geor",
+      "scan": 93,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n93.jpg",
+      "sha256": "cde4861ccdb0e3272f14ed4de9eb93f0bc0a091cb1b2404a6f191df52f997619",
+      "bytes": 1914197,
+      "width": 2712,
+      "height": 4640
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-2",
+      "edition": "dizionariolatino02geor",
+      "scan": 605,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n605.jpg",
+      "sha256": "a9e9af6f0a11f5b980f973f5323c7be6761bf71a51ea10efce028cc7bcc9b901",
+      "bytes": 1817354,
+      "width": 2712,
+      "height": 4640
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-2",
+      "edition": "dizionariolatino02geor",
+      "scan": 606,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n606.jpg",
+      "sha256": "fcb605cf4eccb694b26ec6bf34051f9430d96bd70beec75a2731a0a0490feec0",
+      "bytes": 1863572,
+      "width": 2682,
+      "height": 4640
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-3",
+      "edition": "dizionariolatino02geor",
+      "scan": 1195,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n1195.jpg",
+      "sha256": "135fc901f0b4e088a27f8454129c6b48e9638f68744338a4d450fd0d1c80dfbb",
+      "bytes": 1974947,
+      "width": 2712,
+      "height": 4640
+    },
+    {
+      "case_id": "dizionariolatino02geor-third-3",
+      "edition": "dizionariolatino02geor",
+      "scan": 1196,
+      "download": "https://archive.org/download/dizionariolatino02geor/page/n1196.jpg",
+      "sha256": "bbcb89c5d6be3af82c77f11c63c60e72ed3c31d0b75d2be1efbc167d62fb6643",
+      "bytes": 1820713,
+      "width": 2682,
+      "height": 4722
+    }
+  ]
+}
