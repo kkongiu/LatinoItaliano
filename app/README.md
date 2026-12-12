@@ -45,3 +45,5 @@ In Runner > Signing & Capabilities, Automatically manage signing, Team: Personal
 
 ## Canale unico PWA — decisione 12 dicembre 2026
 La PWA Flutter Web su GitHub Pages è il canale primario per iPad, Android e desktop. Stesso codice e lessico; SQLite WASM e IndexedDB, nessun servizio esterno a runtime. Primo avvio online, attendere il messaggio di disponibilità offline; aggiungere a Home da Safari o installare dal browser Android/desktop. Nessuna firma Apple. Il browser può eliminare dati locali/cache per pressione di spazio o impostazioni dell'utente; nessuna garanzia di conservazione indefinita. Il workflow pwa-pages.yml verifica il riavvio offline su Chromium e WebKit prima della pubblicazione. Impostare Settings > Pages > Source > GitHub Actions se non già attivo. Nessuna modifica a Running Fast. Prototipo in bozza, non release editoriale.
+
+La pagina principale non presenta elenchi delle risorse candidate, numerazioni delle versioni o link alle release native. Conservare cronologia Git, release storiche e avvisi obbligatori. Le citazioni autentiche mantengono autore, opera e passo.

@@ -307,7 +307,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
       return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
-        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 3807 lemmi · bozze non validate'))),
+        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('Vocabolario offline · contenuti in revisione'))),
         if(settingsOpen)Flexible(flex:2,child:SingleChildScrollView(child:settings())),
         if(!wide&&showDetail)Align(alignment:Alignment.centerLeft,child:TextButton.icon(onPressed:()=>setState(()=>showDetail=false),icon:const Icon(Icons.arrow_back),label:const Text('Torna alla ricerca'))),
         Expanded(flex:3,child:wide?Row(children:[

@@ -21,9 +21,9 @@ Il progetto mira a costruire un lessico originale e documentato utilizzando font
 - Consultazione offline senza dipendenza da AI; AI eventualmente utilizzata durante la redazione, con revisione.
 - Revisione editoriale delle accezioni e riferimenti puntuali delle citazioni; documentazione sintetica delle acquisizioni e delle licenze dove necessarie.
 
-## Piattaforme e uso scolastico (11 dicembre 2026)
+## Piattaforma e uso scolastico
 
-Target primario vincolante: tablet Android e iPad; desktop Linux come piattaforma di testing, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Vista essenziale facoltativa, liberamente reversibile, senza PIN, blocchi o disabilitazioni imposte; nessuna traduzione automatica delle versioni. Le regole di utilizzo durante le verifiche spettano alla scuola. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
+Un'unica app web installabile (PWA) per iPad, Android e computer. Dopo il primo caricamento online, il vocabolario è consultabile offline. Nessun login, backend, pubblicità, telemetria o AI online. Interfaccia adattiva, vista essenziale facoltativa e strumenti didattici. Le regole di utilizzo durante le verifiche spettano alla scuola.
 
 ## Accessibilità prioritaria
 
@@ -37,11 +37,9 @@ Priorità P0: ridurre lo sforzo di ricerca, comprensione grammaticale e navigazi
 
 Profilo offline e facoltativo per indirizzo scolastico, anno e argomenti svolti. Suggerimenti, esempi e spiegazioni contestualizzati senza ridurre il vocabolario o nascondere ambiguità; modalità neutra sempre disponibile. Specifiche e test: [profili didattici](docs/educational-profiles.md).
 
-## Principi editoriali e fonti
+## Principi editoriali
 
-LatinoItaliano costruisce un vocabolario unitario e indipendente. Lemmi, paradigmi, regole grammaticali, fatti linguistici e contenuti storici di pubblico dominio possono essere elaborati e integrati liberamente, nei limiti dei diritti effettivamente applicabili. Non è richiesta un'attribuzione artificiale per ogni parola o desinenza: si conserva la documentazione delle acquisizioni e la verificabilità delle citazioni, oltre agli avvisi obbligatori dei materiali protetti.
-
-Le risorse moderne e le digitalizzazioni con condizioni proprie sono trattate secondo i rispettivi diritti. La qualità delle voci e il rispetto delle licenze restano distinti. Vedi [politica dati](DATA_LICENSES.md) e [conformità](docs/legal-compliance.md).
+Vocabolario unitario e indipendente, con contenuti in revisione. I riferimenti testuali delle citazioni e gli avvisi obbligatori sono conservati; la politica editoriale è documentata nei file dedicati.
 
 ## Roadmap
 
@@ -53,6 +51,6 @@ Per ogni lemma: verificare paradigma e categoria, separazione delle accezioni, r
 
 Obiettivi indicativi a regime: almeno 50.000 lemmi, 150.000 accezioni, 1 milione di forme riconoscibili. Sono target, non dati disponibili o verificati. La qualità ha precedenza sul conteggio.
 
-## Stato — 12 dicembre 2026
+## Consultazione
 
-Prototipo offline in sviluppo, non ancora un vocabolario validato. Desktop Linux disponibile per test tecnici; Android e iPad restano obiettivi primari. Il profilo definitivo delle risorse lessicografiche è in definizione. Per il testing: [guida](app/README.md), [Releases](https://github.com/kkongiu/LatinoItaliano/releases) e [compilazioni](https://github.com/kkongiu/LatinoItaliano/actions).
+LatinoItaliano è un prototipo didattico in sviluppo, non ancora un vocabolario validato. Il servizio PWA è il canale unico di consultazione, con modalità offline. [Guida tecnica](app/README.md).
