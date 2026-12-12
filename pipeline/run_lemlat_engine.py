@@ -113,7 +113,7 @@ def run_isolated(exe,words,runner=run_engine,chunk_size=128,max_calls=512):
       "counts":dict(counts),"feature_code_widths":dict(widths)},features,failed
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");args=p.parse_args()
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);exe,archive=install(folder)
         controls=set(map(norm,CONTROL))
@@ -146,5 +146,15 @@ def main():
         report={"engine":stats,"source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen),"ud":sources},
           "evaluation":{tb:{"full_tokens":len(rows),"memory_failed_tokens":sum(r[0] in failed for r in rows),"selected":evaluate([r for r in rows if r[0] in wanted],{"kaikki":kaindex,"generated":genindex,"lemlat":engine},heads)["counts"]} for tb,rows in gold.items()},
           "limitations":"Frequency-selected ASCII types, previously inspected UD test, exact normalized lemma recall only; no context ranking or feature gold mapping. Failed types remain in denominator and contribute no LEMLAT candidates. Batch isolation is a diagnostic workaround, not a memory safety fix. Engine upstream Linux not tablet. NC-SA isolated and no source payload released."}
+        if args.compare_policies:
+            from run_whitaker_comparison import install as install_whitaker, analyze
+            from compare_morphology_policies import compare,aggregate
+            parser,finder,source=install_whitaker(folder)
+            wi,wstats=analyze(parser,finder,wanted)
+            comparisons={tb:compare([r for r in rows if r[0] in wanted],heads,kaindex,genindex,wi,engine,failed)
+              for tb,rows in gold.items()}
+            report["policy_comparison"]={"aggregate":aggregate(comparisons),
+                "per_corpus":{k:{a:b for a,b in v.items() if a!="by_pos"} for k,v in comparisons.items()},
+                "whitaker":wstats,"whitaker_source":source}
         print(json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
