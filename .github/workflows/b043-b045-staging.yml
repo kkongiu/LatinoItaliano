@@ -1,0 +1,23 @@
+name: B043-B045 school prioritized candidate inventories
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - '.github/workflows/b043-b045-staging.yml'
+      - 'pipeline/biennio_staged_levels.py'
+      - 'pipeline/test_biennio_staged_levels.py'
+      - 'data/audit/b043-new-proxy.json'
+      - 'pipeline/build_b043.py'
+      - 'data/expansion/biennio-b043-original.json'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_biennio_staged_levels.py -v
+      - run: python3 pipeline/biennio_staged_levels.py --report build/b043-b045.json
