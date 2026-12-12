@@ -1,0 +1,25 @@
+name: Editorial SQLite staging
+on:
+  push:
+    branches: ['experiment/l06-editorial-database']
+    paths:
+      - 'pipeline/build_editorial_review.py'
+      - '.github/workflows/editorial-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/build_editorial_review.py --report reports/local/editorial-review.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-review-metrics
+          path: reports/local/editorial-review.json
+          retention-days: 7
+          if-no-files-found: error
