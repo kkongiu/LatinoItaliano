@@ -7,7 +7,7 @@ class TestEnrichment(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.p=Path(self.tmp.name)/"draft.sqlite";self.data=json.loads(DATA.read_text())
     def test_build(self):
         r=build_enrichment(self.p,self.data)
-        self.assertEqual((r["keys"],r["senses"],r["governance_frames"],r["locutions"],r["examples"],r["assessments"]),(1000,2038,80,40,13,12))
+        self.assertEqual((r["keys"],r["senses"],r["governance_frames"],r["locutions"],r["examples"],r["assessments"]),(1000,2038,80,40,13,36))
         self.assertEqual(r["classical_authors"],4)
         self.assertFalse(audit(self.p)["release_ready"])
         with sqlite3.connect(self.p) as db:

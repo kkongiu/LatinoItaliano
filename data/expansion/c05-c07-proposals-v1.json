@@ -36,6 +36,31 @@
       "author": "Lewis & Short",
       "work": "A Latin Dictionary, ius / ius2",
       "url": "https://logeion.uchicago.edu/ius"
+    },
+    "ls_ago": {
+      "author": "Lewis & Short (riferimento candidato via Logeion)",
+      "work": "A Latin Dictionary, ago",
+      "url": "https://logeion.uchicago.edu/ago"
+    },
+    "ls_fero": {
+      "author": "Lewis & Short (riferimento candidato via Logeion)",
+      "work": "A Latin Dictionary, fero",
+      "url": "https://logeion.uchicago.edu/fero"
+    },
+    "ls_ratio": {
+      "author": "Lewis & Short (riferimento candidato via Logeion)",
+      "work": "A Latin Dictionary, ratio",
+      "url": "https://logeion.uchicago.edu/ratio"
+    },
+    "ls_volo": {
+      "author": "Lewis & Short (riferimento candidato via Logeion)",
+      "work": "A Latin Dictionary, volo (velle)",
+      "url": "https://logeion.uchicago.edu/volo"
+    },
+    "ls_volo2": {
+      "author": "Lewis & Short (riferimento candidato via Logeion)",
+      "work": "A Latin Dictionary, volo2 (volare)",
+      "url": "https://logeion.uchicago.edu/volo"
     }
   },
   "locutions": [
@@ -716,6 +741,246 @@
       "source": "ls_ius",
       "decision": "retain_candidate",
       "note": "Food homonym explicitly distinct; not related to juridical meaning.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 1,
+      "expected_gloss": "spingere, condurre",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Distinguere movimento imposto e guida. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 2,
+      "expected_gloss": "fare, compiere",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Valore generico di azione; non sempre produzione di un oggetto. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 3,
+      "expected_gloss": "trattare, discutere",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Ambito deliberativo; de con ablativo per il tema. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 4,
+      "expected_gloss": "trascorrere il tempo",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Con oggetto temporale o durata della vita. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 5,
+      "expected_gloss": "recitare, rappresentare",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Uso performativo; distinguere il ruolo dalla produzione dell'opera. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 6,
+      "expected_gloss": "agire in giudizio",
+      "source": "ls_ago",
+      "decision": "retain_candidate",
+      "note": "Contesto processuale, non ogni azione generica. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 1,
+      "expected_gloss": "portare, recare",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Trasporto materiale o trasferimento. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 2,
+      "expected_gloss": "produrre, generare",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Produzione o frutto; richiede soggetti e oggetti compatibili. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 3,
+      "expected_gloss": "sopportare, tollerare",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Esperienza subita; distinguere dal trasporto fisico. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 4,
+      "expected_gloss": "riferire, tramandare",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Comunicazione di notizie o tradizioni. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 5,
+      "expected_gloss": "proporre una legge",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Uso istituzionale con legem; non equivale necessariamente ad approvare. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 6,
+      "expected_gloss": "muovere, trascinare",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Controllare direzione e ruolo del soggetto; non assimilare sempre a trahere. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 7,
+      "expected_gloss": "essere detto, essere tramandato (forme passive)",
+      "source": "ls_fero",
+      "decision": "retain_candidate",
+      "note": "Uso passivo di comunicazione; da collegare al senso attivo. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 1,
+      "expected_gloss": "calcolo, conto",
+      "source": "ls_ratio",
+      "decision": "retain_candidate",
+      "note": "Ambito numerico o contabile. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 2,
+      "expected_gloss": "ragione, motivo",
+      "source": "ls_ratio",
+      "decision": "split_candidate",
+      "note": "Distinguere facoltà razionale da causa o giustificazione quando attestato. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 3,
+      "expected_gloss": "metodo, sistema",
+      "source": "ls_ratio",
+      "decision": "retain_candidate",
+      "note": "Organizzazione o procedimento. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 4,
+      "expected_gloss": "ragionamento",
+      "source": "ls_ratio",
+      "decision": "retain_candidate",
+      "note": "Processo inferenziale; delimitare rispetto alla facoltà razionale. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 5,
+      "expected_gloss": "rapporto, proporzione",
+      "source": "ls_ratio",
+      "decision": "retain_candidate",
+      "note": "Relazione quantitativa o simmetria; non ogni rapporto generico. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 6,
+      "expected_gloss": "considerazione",
+      "source": "ls_ratio",
+      "decision": "retain_candidate",
+      "note": "Precisare soprattutto nelle locuzioni con habere. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-018",
+      "order": 1,
+      "expected_gloss": "volere",
+      "source": "ls_volo",
+      "decision": "retain_candidate",
+      "note": "Identità irregolare con infinito velle, distinta da volare. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-018",
+      "order": 2,
+      "expected_gloss": "desiderare",
+      "source": "ls_volo",
+      "decision": "retain_candidate",
+      "note": "Valutare se sottosenso del volere anziché accezione parallela. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-018",
+      "order": 3,
+      "expected_gloss": "intendere",
+      "source": "ls_volo",
+      "decision": "retain_candidate",
+      "note": "Intenzione deliberata, non comprensione intellettuale. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-019",
+      "order": 1,
+      "expected_gloss": "volare",
+      "source": "ls_volo2",
+      "decision": "retain_candidate",
+      "note": "Prima coniugazione, volare; distinto da velle. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-019",
+      "order": 2,
+      "expected_gloss": "affrettarsi",
+      "source": "ls_volo2",
+      "decision": "retain_candidate",
+      "note": "Movimento rapido figurato; non ogni uso italiano di affrettarsi. Riscontro preliminare; sottosezione e contesto da verificare nello snapshot autorizzato.",
       "relation": "lexical_reference_candidate",
       "status": "pending_independent_review"
     }

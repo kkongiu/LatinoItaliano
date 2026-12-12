@@ -14,7 +14,7 @@ class RouteTest(unittest.TestCase):
             self.assertEqual(len(packets),2038)
             self.assertEqual(r["historical_entry_spans"],8)
             self.assertEqual(r["identities_with_historical_candidates"],4)
-            self.assertEqual(r["counts"]["tasks_with_lexical_assessments"],12)
+            self.assertEqual(r["counts"]["tasks_with_lexical_assessments"],36)
             self.assertEqual(sum(v for k,v in r["counts"].items() if k.startswith("priority_")),2038)
             self.assertTrue(all(not x["verified_evidence"] for x in packets))
             self.assertEqual(p.read_bytes(),before)
