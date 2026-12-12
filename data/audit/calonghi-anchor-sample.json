@@ -58,7 +58,8 @@
         43,
         1441
       ]
-    }
+    },
+    "direction": "la-it"
   },
   "dizionariolatino00calouoft": {
     "sha256": "97682f3eda92c788867219a53978537886132f59839930ab34c3a53f40176838",
@@ -119,7 +120,8 @@
         40,
         1443
       ]
-    }
+    },
+    "direction": "la-it"
   },
   "dizionarioitalia00calo": {
     "sha256": "c2378e2a232fd153c45497c9232c02a576c6f1d9c343fe3a591c1f512f6fa402",
@@ -130,6 +132,7 @@
         73,
         533
       ]
-    }
+    },
+    "direction": "it-la"
   }
 }

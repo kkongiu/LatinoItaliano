@@ -1,0 +1,262 @@
+[
+  {
+    "source": "dizionariolatino02geor",
+    "direction": "la-it",
+    "lemma": "ius",
+    "homonym": 1,
+    "anchor": "ius:1",
+    "start": [
+      752,
+      110,
+      749
+    ],
+    "next_start": [
+      752,
+      114,
+      749
+    ],
+    "evidence": []
+  },
+  {
+    "source": "dizionariolatino02geor",
+    "direction": "la-it",
+    "lemma": "ius",
+    "homonym": 2,
+    "anchor": "ius:2",
+    "start": [
+      752,
+      114,
+      749
+    ],
+    "next_start": [
+      753,
+      59,
+      750
+    ],
+    "evidence": []
+  },
+  {
+    "source": "dizionariolatino02geor",
+    "direction": "la-it",
+    "lemma": "peto",
+    "homonym": 1,
+    "anchor": "peto",
+    "start": [
+      1024,
+      25,
+      1021
+    ],
+    "next_start": [
+      1025,
+      9,
+      1022
+    ],
+    "evidence": [
+      {
+        "kind": "citation",
+        "code": "eutropius_breviarium_2_24",
+        "tokens": [
+          "eutr",
+          "2",
+          "24"
+        ],
+        "at": [
+          1024,
+          65,
+          1021
+        ]
+      },
+      {
+        "kind": "reggenza",
+        "code": "ut_subjunctive",
+        "tokens": [
+          "ut",
+          "cong"
+        ],
+        "at": [
+          1024,
+          86,
+          1021
+        ]
+      }
+    ]
+  },
+  {
+    "source": "dizionariolatino02geor",
+    "direction": "la-it",
+    "lemma": "virtus",
+    "homonym": 1,
+    "anchor": "virtus",
+    "start": [
+      1444,
+      43,
+      1441
+    ],
+    "next_start": [
+      1444,
+      72,
+      1441
+    ],
+    "evidence": [
+      {
+        "kind": "citation",
+        "code": "cicero_de_natura_deorum_2_61",
+        "tokens": [
+          "cic",
+          "2",
+          "61"
+        ],
+        "at": [
+          1444,
+          70,
+          1441
+        ]
+      },
+      {
+        "kind": "citation",
+        "code": "livy_ab_urbe_condita_27_25_7",
+        "tokens": [
+          "liv",
+          "27",
+          "25",
+          "7"
+        ],
+        "at": [
+          1444,
+          71,
+          1441
+        ]
+      }
+    ]
+  },
+  {
+    "source": "dizionariolatino00calouoft",
+    "direction": "la-it",
+    "lemma": "ius",
+    "homonym": 1,
+    "anchor": "ius:1",
+    "start": [
+      766,
+      109,
+      755
+    ],
+    "next_start": [
+      766,
+      113,
+      755
+    ],
+    "evidence": []
+  },
+  {
+    "source": "dizionariolatino00calouoft",
+    "direction": "la-it",
+    "lemma": "ius",
+    "homonym": 2,
+    "anchor": "ius:2",
+    "start": [
+      766,
+      113,
+      755
+    ],
+    "next_start": [
+      767,
+      56,
+      756
+    ],
+    "evidence": []
+  },
+  {
+    "source": "dizionariolatino00calouoft",
+    "direction": "la-it",
+    "lemma": "peto",
+    "homonym": 1,
+    "anchor": "peto",
+    "start": [
+      1044,
+      22,
+      1025
+    ],
+    "next_start": [
+      1045,
+      7,
+      1026
+    ],
+    "evidence": [
+      {
+        "kind": "citation",
+        "code": "eutropius_breviarium_2_24",
+        "tokens": [
+          "eutr",
+          "2",
+          "24"
+        ],
+        "at": [
+          1044,
+          62,
+          1025
+        ]
+      },
+      {
+        "kind": "reggenza",
+        "code": "ut_subjunctive",
+        "tokens": [
+          "ut",
+          "cong"
+        ],
+        "at": [
+          1044,
+          84,
+          1025
+        ]
+      }
+    ]
+  },
+  {
+    "source": "dizionariolatino00calouoft",
+    "direction": "la-it",
+    "lemma": "virtus",
+    "homonym": 1,
+    "anchor": "virtus",
+    "start": [
+      1466,
+      40,
+      1443
+    ],
+    "next_start": [
+      1466,
+      69,
+      1443
+    ],
+    "evidence": [
+      {
+        "kind": "citation",
+        "code": "cicero_de_natura_deorum_2_61",
+        "tokens": [
+          "cic",
+          "2",
+          "61"
+        ],
+        "at": [
+          1466,
+          67,
+          1443
+        ]
+      },
+      {
+        "kind": "citation",
+        "code": "livy_ab_urbe_condita_27_25_7",
+        "tokens": [
+          "liv",
+          "27",
+          "25",
+          "7"
+        ],
+        "at": [
+          1466,
+          68,
+          1443
+        ]
+      }
+    ]
+  }
+]
