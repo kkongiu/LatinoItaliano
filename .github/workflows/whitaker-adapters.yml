@@ -1,0 +1,21 @@
+name: Whitaker adapter version comparison
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/whitaker_adapter.py'
+      - 'pipeline/benchmark_whitaker_adapters.py'
+      - 'pipeline/test_whitaker_adapter.py'
+      - '.github/workflows/whitaker-adapters.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_whitaker_adapter.py -v
+      - run: python3 pipeline/benchmark_whitaker_adapters.py
