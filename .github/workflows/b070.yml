@@ -1,0 +1,21 @@
+name: B070 original lexicon expansion
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/b070/**'
+      - 'pipeline/build_b070.py'
+      - 'pipeline/test_build_b070.py'
+      - '.github/workflows/b070.yml'
+permissions:
+  contents: read
+jobs:
+  lexical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_b070.py -v
+      - run: python3 pipeline/build_b070.py --db build/b070.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b070.sqlite --expect-blocked
