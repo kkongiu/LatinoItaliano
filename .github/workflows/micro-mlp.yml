@@ -1,0 +1,32 @@
+name: Micro neural grammar feasibility
+on:
+  push:
+    branches: ['experiment/l10-translation-benchmark']
+    paths:
+      - 'pipeline/benchmark_micro_mlp.py'
+      - '.github/workflows/micro-mlp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6
+      - run: python pipeline/benchmark_micro_mlp.py --output reports/local/micro-mlp.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: micro-mlp-metrics
+          path: reports/local/micro-mlp.json
+          retention-days: 7
+          if-no-files-found: error
