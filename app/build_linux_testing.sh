@@ -18,7 +18,9 @@ bundle=build/flutter_app/build/linux/x64/release/bundle
 test -x "$bundle/latino_italiano"
 mkdir -p build/linux-package
 cp -a "$bundle/." build/linux-package/
-cp LICENSE DATA_LICENSES.md build/linux-package/
+cp LICENSE DATA_LICENSES.md THIRD_PARTY_NOTICES.md build/linux-package/
+cp LICENSES/CC-BY-NC-SA-4.0.txt build/linux-package/
+test -f build/linux-package/data/flutter_assets/NOTICES.Z
 cat > build/linux-package/README-TESTING.txt <<'EOF'
 LATINOITALIANO — PROTOTIPO DIDATTICO NON VALIDATO
 Estrarre tutto l'archivio e lanciare ./latino_italiano dalla cartella estratta.

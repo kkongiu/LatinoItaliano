@@ -53,14 +53,6 @@ Per ogni lemma: verificare paradigma e categoria, separazione delle accezioni, r
 
 Obiettivi indicativi a regime: almeno 50.000 lemmi, 150.000 accezioni, 1 milione di forme riconoscibili. Sono target, non dati disponibili o verificati. La qualità ha precedenza sul conteggio.
 
-## Stato — 11 dicembre 2026
+## Stato — 12 dicembre 2026
 
-- L01–L03: audit iniziale e acquisizioni temporanee di Kaikki, Lewis & Short e Calonghi OCR eseguite su CI. Licenze finali, fonti aggiuntive e archivio raw persistente da completare.
-- L04–L05: schema SQLite e importatore TEI verificati su dati reali; staging Kaikki (90.300 record, 162.314 sense) verificato. Lewis & Short: 51.596 voci, 101.992 sense, 223.223 cit, zero errori di integrità referenziale. Database di staging, non distribuibile.
-- L06: campione 100 lemmi, copertura candidata LS 100/100, Calonghi 97/100, Kaikki 88/100. Pilota italiano v0 costruito e testato (111 record, 331 gruppi di significato), esclusivamente DEMONSTRATION_ONLY. Nessuna definizione italiana validata.
-- Calonghi: 1.470 elementi page, 204.509 righe con coordinate e 22.025 candidati inizio voce; confini e accuratezza da verificare. Forcellini v1.3: wrapper HTML, nessun database lessicale separato trovato.
-- L07: estensione italiana non ancora completata; gate filologico L06 aperto. L08–L10: 1.474.426 forme candidate Zenodo; generator Whitaker con 98/100 paradigmi pilota. Copertura candidata su 40.000 token 59,395% → 86,9925%, non accuratezza. L11–L15: Flutter v0.1 compilato Android e iPad simulatore, v0.2 con grammatica/ripasso e 12 test PASS; build v0.2 da confermare. L14 audio ancora non implementato. L16–L20 non chiusi: test fisici, accessibilità, filologia e distribuzione. Politica multilicenza approvata; diritti degli snapshot, attribuzioni e condizioni di distribuzione finale da verificare.
-
-Report misurati: [Kaikki](reports/2026-12-11-kaikki.md), [TEI/OCR](reports/2026-12-11-tei-ocr.md), [staging](reports/2026-12-11-staging.md), [pilot](reports/2026-12-11-pilot.md), [layout Calonghi](reports/2026-12-11-calonghi-layout.md). [Checkpoint fase 1](reports/2026-12-11-phase1-checkpoint.md). Pubblicati report numerici e bozze editoriali originali, non i dati grezzi delle fonti. La fase lessicografica non è conclusa.
-
-[Checkpoint sviluppo parallelo](reports/2026-12-11-parallel-development.md) · [Guida prototipo Flutter](app/README.md) · [Registro diritti fonti](docs/source-rights.md).
+Prototipo offline in sviluppo, non ancora un vocabolario validato. Desktop Linux disponibile per test tecnici; Android e iPad restano obiettivi primari. Il profilo definitivo delle risorse lessicografiche è in definizione. Per il testing: [guida](app/README.md), [Releases](https://github.com/kkongiu/LatinoItaliano/releases) e [compilazioni](https://github.com/kkongiu/LatinoItaliano/actions).
