@@ -58,9 +58,13 @@ def read_output(path,requested):
                     if l.get("type"):c["typed_lemma_nodes"]+=1
     return links,dict(c),dict(codes),raw_features
 
+class EngineMemoryCrash(RuntimeError):
+    pass
+
 def run_engine(exe,words,name):
     # Short relative filenames: upstream command line buffers have fixed size.
     inp=exe.parent/(name+".txt");out=exe.parent/(name+".xml")
+    out.unlink(missing_ok=True)
     inp.write_text("\n".join(sorted(words))+"\n",encoding="ascii")
     t=time.perf_counter()
     env={k:v for k,v in os.environ.items() if k in {"PATH","LANG","LC_ALL","HOME","TMPDIR"}}
@@ -70,15 +74,43 @@ def run_engine(exe,words,name):
     p=subprocess.run([str(exe),"-s","3","-i",inp.name,"-x",out.name],cwd=exe.parent,
         env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=240)
     elapsed=time.perf_counter()-t
+    if p.returncode in {-6,-11}:
+        raise EngineMemoryCrash("upstream process aborted or segfaulted")
     if p.returncode or not out.is_file():
         # No raw analysis content in logs. Only runtime diagnostic.
         print(json.dumps({"engine_returncode":p.returncode,"output_file_exists":out.is_file(),
            "diagnostic":p.stdout.decode("utf-8","replace")[-1800:]}))
         raise RuntimeError("standalone execution failed")
     links,codes_count,widths,features=read_output(out,words)
-    if not links:raise ValueError("engine returned no analyses")
     return links,{"seconds":round(elapsed,3),"requested_types":len(words),"recognized_types":len(links),
          "xml_bytes":out.stat().st_size,"counts":codes_count,"feature_code_widths":widths},features
+
+def run_isolated(exe,words,runner=run_engine,chunk_size=128,max_calls=512):
+    """Retry only memory-failed batches; never trust a partial XML result."""
+    links=defaultdict(set);counts=Counter();widths=Counter();features=Counter()
+    failed=set(); calls=0; crashes=0; xml_bytes=0
+    def visit(batch):
+        nonlocal calls,crashes,xml_bytes
+        if calls>=max_calls:raise RuntimeError("batch recovery call budget exceeded")
+        calls+=1
+        try:
+            got,stats,feat=runner(exe,set(batch),"batch")
+        except EngineMemoryCrash:
+            crashes+=1
+            if len(batch)==1:failed.add(batch[0]);return
+            mid=len(batch)//2
+            visit(batch[:mid]);visit(batch[mid:]);return
+        for k,v in got.items():links[k].update(v)
+        counts.update(stats["counts"]);widths.update(stats["feature_code_widths"])
+        features.update(feat);xml_bytes+=stats["xml_bytes"]
+    start=time.perf_counter()
+    ordered=sorted(words)
+    for i in range(0,len(ordered),chunk_size):visit(ordered[i:i+chunk_size])
+    if not links:raise ValueError("engine returned no analyses")
+    return links,{"seconds":round(time.perf_counter()-start,3),"requested_types":len(words),
+      "recognized_types":len(links),"memory_failed_types":len(failed),
+      "engine_calls":calls,"memory_crashes":crashes,"xml_bytes_successful_batches":xml_bytes,
+      "counts":dict(counts),"feature_code_widths":dict(widths)},features,failed
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");args=p.parse_args()
@@ -97,7 +129,7 @@ def main():
             gold[tb]=read_gold(path);sources[tb]=metadata(path)
         freq=Counter(f for rows in gold.values() for f,_,_ in rows if re.fullmatch("[a-z]+",f) and len(f)<=100)
         wanted=set(sorted(freq,key=lambda f:(-freq[f],f))[:args.max_types])
-        engine,stats,features=run_engine(exe,wanted,"corpus")
+        engine,stats,features,failed=run_isolated(exe,wanted)
         # Decode feature widths against original source codebook. Do not equate to UD labels.
         lemlat(folder,set())
         with sqlite3.connect(folder/"lemlat.sqlite") as db:book=codebook(db)
@@ -112,7 +144,7 @@ def main():
             f=norm(f)
             if f in wanted:kaindex[f].update(norm(k) for k in ks)
         report={"engine":stats,"source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen),"ud":sources},
-          "evaluation":{tb:{"full_tokens":len(rows),"selected":evaluate([r for r in rows if r[0] in wanted],{"kaikki":kaindex,"generated":genindex,"lemlat":engine},heads)["counts"]} for tb,rows in gold.items()},
-          "limitations":"Frequency-selected ASCII types, previously inspected UD test, exact normalized lemma recall only; no context ranking or feature gold mapping. Engine upstream Linux not tablet. NC-SA isolated and no source payload released."}
+          "evaluation":{tb:{"full_tokens":len(rows),"memory_failed_tokens":sum(r[0] in failed for r in rows),"selected":evaluate([r for r in rows if r[0] in wanted],{"kaikki":kaindex,"generated":genindex,"lemlat":engine},heads)["counts"]} for tb,rows in gold.items()},
+          "limitations":"Frequency-selected ASCII types, previously inspected UD test, exact normalized lemma recall only; no context ranking or feature gold mapping. Failed types remain in denominator and contribute no LEMLAT candidates. Batch isolation is a diagnostic workaround, not a memory safety fix. Engine upstream Linux not tablet. NC-SA isolated and no source payload released."}
         print(json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
