@@ -9,7 +9,7 @@ import tempfile
 from build_editorial_review import assemble
 from extract_pilot_candidates import extract
 from audit_tei_ocr import fetch, SOURCES, metadata
-from audit_kaikki import acquire, classify, URL
+from audit_kaikki import acquire, classify, audit as audit_kaikki, URL
 from import_tei import key
 
 LS_SHA="421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c"
@@ -32,14 +32,24 @@ def register(db,k,title,url,sha,license_label):
 
 def index(db_path,ls_path,k_path,candidate_path):
     ls_meta=metadata(ls_path);k_meta=metadata(k_path)
-    if ls_meta["sha256"]!=LS_SHA or k_meta["sha256"]!=K_SHA:
-        raise ValueError("Source snapshot changed; re-audit before using new locators")
+    if ls_meta["sha256"]!=LS_SHA:
+        raise ValueError("LS snapshot changed: "+ls_meta["sha256"])
+    # Kaikki is a rolling export. Audit the actual new snapshot in full before
+    # constructing entirely new locators; never reuse old line numbers.
+    kaudit=audit_kaikki(k_path)
+    if kaudit["sha256"]!=k_meta["sha256"]:
+        raise ValueError("Kaikki snapshot changed during audit")
+    changed=k_meta["sha256"]!=K_SHA
+    if changed:
+        print("Kaikki rolling snapshot changed:",K_SHA,"->",k_meta["sha256"])
+    if kaudit["counts"]["latin_records"]<80000 or kaudit["counts"]["gloss_candidate"]<9000:
+        raise ValueError("Unexpected Kaikki inventory; inspect source before continuing")
     with sqlite3.connect(db_path) as db:
         db.execute("PRAGMA foreign_keys=ON")
         db.executescript(DDL)
         keys={r[0] for r in db.execute("SELECT DISTINCT search_key FROM entry")}
         ls=register(db,"ls-perseus","Lewis & Short / Perseus",SOURCES["ls1"],LS_SHA,"CC BY-SA 4.0; release attribution pending")
-        kk=register(db,"kaikki-it-la","Wikizionario italiano via Kaikki",URL,K_SHA,"CC BY-SA 4.0 / GFDL; exceptions and attribution pending")
+        kk=register(db,"kaikki-it-la","Wikizionario italiano via Kaikki",URL,k_meta["sha256"],"CC BY-SA 4.0 / GFDL; exceptions and attribution pending")
         extraction=extract(ls_path,keys,candidate_path)
         def insert(row):
             db.execute("INSERT INTO editorial_source_candidate(document_id,normalized_key,source_entry_key,entry_locator,locator,role) VALUES(?,?,?,?,?,?)",row)
@@ -67,7 +77,7 @@ def index(db_path,ls_path,k_path,candidate_path):
         assert not db.execute("PRAGMA foreign_key_check").fetchall()
         assert db.execute("SELECT count(*) FROM sense_source").fetchone()[0]==0
         assert db.execute("SELECT count(*) FROM sense_text WHERE review_status='reviewed'").fetchone()[0]==0
-        result={"source_snapshots":{"ls":ls_meta,"kaikki":k_meta},"headwords":len(keys),
+        result={"source_snapshots":{"ls":ls_meta,"kaikki":k_meta},"kaikki_previous_sha256":K_SHA,"kaikki_changed":changed,"kaikki_full_reaudit":{"counts":kaudit["counts"],"distinct_surface_words":kaudit["distinct_surface_words"],"distinct_gloss_candidate_words":kaudit["distinct_gloss_candidate_words"]},"headwords":len(keys),
          "source_coverage":{str(k):n for k,n in db.execute("SELECT d.source_key,count(DISTINCT c.normalized_key) FROM editorial_source_candidate c JOIN source_document d ON d.id=c.document_id GROUP BY d.source_key")},
          "candidate_counts":dict(db.execute("SELECT role,count(*) FROM editorial_source_candidate GROUP BY role")),
          "review_tasks":dict(db.execute("SELECT task,count(*) FROM editorial_review GROUP BY task")),
