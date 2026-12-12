@@ -1,0 +1,254 @@
+[
+  {
+    "id": "biennio-b041-001",
+    "lemma": "Miltiades",
+    "gloss": "Milziade, generale ateniese",
+    "paradigm": "Miltiades, Miltiadis",
+    "forms": [
+      "Miltiadis",
+      "Miltiadi",
+      "Miltiadem",
+      "Miltiade"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-002",
+    "lemma": "Cicero",
+    "gloss": "Cicerone, cognome romano",
+    "paradigm": "Cicero, Ciceronis",
+    "forms": [
+      "Ciceronis",
+      "Ciceroni",
+      "Ciceronem",
+      "Cicerone"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-003",
+    "lemma": "Chersonesus",
+    "gloss": "Chersoneso, penisola",
+    "paradigm": "Chersonesus, Chersonesi",
+    "forms": [
+      "Chersonesi",
+      "Chersoneso",
+      "Chersonesum",
+      "Chersoneso"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-004",
+    "lemma": "Theophrastus",
+    "gloss": "Teofrasto, nome greco",
+    "paradigm": "Theophrastus, Theophrasti",
+    "forms": [
+      "Theophrasti",
+      "Theophrasto",
+      "Theophrastum",
+      "Theophrasto"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-005",
+    "lemma": "Italia",
+    "gloss": "Italia",
+    "paradigm": "Italia, Italiae",
+    "forms": [
+      "Italiae",
+      "Italiae",
+      "Italiam",
+      "Italia"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-006",
+    "lemma": "Asia",
+    "gloss": "Asia; provincia romana d'Asia secondo il contesto",
+    "paradigm": "Asia, Asiae",
+    "forms": [
+      "Asiae",
+      "Asiae",
+      "Asiam",
+      "Asia"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-007",
+    "lemma": "Gracchus",
+    "gloss": "Gracco, cognome romano",
+    "paradigm": "Gracchus, Gracchi",
+    "forms": [
+      "Gracchi",
+      "Graccho",
+      "Gracchum",
+      "Graccho"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-008",
+    "lemma": "Vesta",
+    "gloss": "Vesta, divinità romana",
+    "paradigm": "Vesta, Vestae",
+    "forms": [
+      "Vestae",
+      "Vestae",
+      "Vestam",
+      "Vesta"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-009",
+    "lemma": "Lemnus",
+    "gloss": "Lemno, isola dell'Egeo",
+    "paradigm": "Lemnus, Lemni",
+    "forms": [
+      "Lemni",
+      "Lemno",
+      "Lemnum",
+      "Lemno"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-010",
+    "lemma": "Hannibal",
+    "gloss": "Annibale, nome punico",
+    "paradigm": "Hannibal, Hannibalis",
+    "forms": [
+      "Hannibalis",
+      "Hannibali",
+      "Hannibalem",
+      "Hannibale"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-011",
+    "lemma": "Athenae",
+    "gloss": "Atene",
+    "paradigm": "Athenae, Athenarum",
+    "forms": [
+      "Athenarum",
+      "Athenis",
+      "Athenas",
+      "Athenis"
+    ],
+    "number": "PL",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-012",
+    "lemma": "Graecia",
+    "gloss": "Grecia",
+    "paradigm": "Graecia, Graeciae",
+    "forms": [
+      "Graeciae",
+      "Graeciae",
+      "Graeciam",
+      "Graecia"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-013",
+    "lemma": "Aristides",
+    "gloss": "Aristide, nome greco",
+    "paradigm": "Aristides, Aristidis",
+    "forms": [
+      "Aristidis",
+      "Aristidi",
+      "Aristidem",
+      "Aristide"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-014",
+    "lemma": "Cimon",
+    "gloss": "Cimone, nome greco",
+    "paradigm": "Cimon, Cimonis",
+    "forms": [
+      "Cimonis",
+      "Cimoni",
+      "Cimonem",
+      "Cimone"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-015",
+    "lemma": "Lysander",
+    "gloss": "Lisandro, nome greco",
+    "paradigm": "Lysander, Lysandri",
+    "forms": [
+      "Lysandri",
+      "Lysandro",
+      "Lysandrum",
+      "Lysandro"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-016",
+    "lemma": "Socrates",
+    "gloss": "Socrate, nome greco",
+    "paradigm": "Socrates, Socratis",
+    "forms": [
+      "Socratis",
+      "Socrati",
+      "Socratem",
+      "Socrate"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-017",
+    "lemma": "Themistocles",
+    "gloss": "Temistocle, nome greco",
+    "paradigm": "Themistocles, Themistoclis",
+    "forms": [
+      "Themistoclis",
+      "Themistocli",
+      "Themistoclem",
+      "Themistocle"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  },
+  {
+    "id": "biennio-b041-018",
+    "lemma": "Thucydides",
+    "gloss": "Tucidide, nome greco",
+    "paradigm": "Thucydides, Thucydidis",
+    "forms": [
+      "Thucydidis",
+      "Thucydidi",
+      "Thucydidem",
+      "Thucydide"
+    ],
+    "number": "SG",
+    "status": "pending_independent_review"
+  }
+]
