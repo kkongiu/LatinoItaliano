@@ -16,4 +16,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s pipeline -p test_run_lemlat_engine.py -v
-      - run: python3 pipeline/run_lemlat_client.py --max-types 3000
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmariadb-dev
+      - run: python3 pipeline/run_lemlat_client.py --compile --max-types 3000
