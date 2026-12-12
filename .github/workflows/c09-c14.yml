@@ -1,0 +1,31 @@
+name: C09-C14 candidate expansion and benchmark
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_c09_c14.py'
+      - 'pipeline/audit_c10_historical.py'
+      - 'pipeline/test_build_c09_c14.py'
+      - '.github/workflows/c09-c14.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_c09_c14.py -v
+      - run: python3 pipeline/build_c09_c14.py --report build/c09-c14.json
+      - run: python3 pipeline/build_c05_c07.py --db build/enrichment.sqlite
+      - run: python3 pipeline/release_audit.py --db build/enrichment.sqlite --expect-blocked
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_c10_historical.py --report build/c10.json
