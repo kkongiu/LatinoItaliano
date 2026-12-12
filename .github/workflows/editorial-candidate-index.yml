@@ -1,0 +1,25 @@
+name: Full pilot editorial candidate index
+on:
+  push:
+    branches: ['experiment/l06-editorial-database']
+    paths:
+      - 'pipeline/index_editorial_candidates.py'
+      - '.github/workflows/editorial-candidate-index.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/index_editorial_candidates.py --report reports/local/editorial-candidate-index.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-candidate-index-metrics
+          path: reports/local/editorial-candidate-index.json
+          retention-days: 7
+          if-no-files-found: error
