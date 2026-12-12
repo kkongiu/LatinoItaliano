@@ -25,3 +25,6 @@ A future approved component is opened read-only after exact manifest/file/hash c
 - Verify legal compatibility of app-store terms and independent components before release. No external publication until these gates pass.
 
 No change to the approved legal policy, no redistribution approval, no package or download generated in C31.
+
+## Superseding editorial policy — 12 December 2026
+The isolation design above remains relevant for modern components with incompatible conditions, not for linguistic facts, original editorial work or confirmed public-domain material. A unified lexicon is preferred for legally reusable content, with batch-level reproducibility and required notices. No automatic snapshot clearance; the updated legal-compliance.md governs new development.

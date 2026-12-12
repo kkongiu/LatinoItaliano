@@ -19,11 +19,11 @@ Il progetto mira a costruire un lessico originale e documentato utilizzando font
 - Citazioni latine verificabili con autore, opera e riferimento puntuale.
 - Ricerca per lemma, forma flessa e significato italiano; gestione delle analisi ambigue.
 - Consultazione offline senza dipendenza da AI; AI eventualmente utilizzata durante la redazione, con revisione.
-- Tracciabilità di ogni accezione e citazione, distinzione fra dati importati e redatti, stato di revisione.
+- Revisione editoriale delle accezioni e riferimenti puntuali delle citazioni; documentazione sintetica delle acquisizioni e delle licenze dove necessarie.
 
 ## Piattaforme e uso scolastico (11 dicembre 2026)
 
-Target primario vincolante: tablet Android e iPad, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Vista essenziale facoltativa, liberamente reversibile, senza PIN, blocchi o disabilitazioni imposte; nessuna traduzione automatica delle versioni. Le regole di utilizzo durante le verifiche spettano alla scuola. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
+Target primario vincolante: tablet Android e iPad; desktop Linux come piattaforma di testing, con vocabolario completo incluso nell'installazione e consultabile dal primo avvio offline. Niente login, backend, pubblicità, telemetria o AI online. Interfaccia tablet in verticale e orizzontale. Proposta tecnica: Flutter/Dart + SQLite; pipeline di costruzione Python separata. Vista essenziale facoltativa, liberamente reversibile, senza PIN, blocchi o disabilitazioni imposte; nessuna traduzione automatica delle versioni. Le regole di utilizzo durante le verifiche spettano alla scuola. Dettagli e test: [requisiti tablet](docs/tablet-offline.md).
 
 ## Accessibilità prioritaria
 
@@ -37,23 +37,15 @@ Priorità P0: ridurre lo sforzo di ricerca, comprensione grammaticale e navigazi
 
 Profilo offline e facoltativo per indirizzo scolastico, anno e argomenti svolti. Suggerimenti, esempi e spiegazioni contestualizzati senza ridurre il vocabolario o nascondere ambiguità; modalità neutra sempre disponibile. Specifiche e test: [profili didattici](docs/educational-profiles.md).
 
-## Fonti candidate (da verificare prima dell'importazione)
+## Principi editoriali e fonti
 
-| Fonte | Uso previsto |
-|---|---|
-| Georges–Calonghi, edizioni storiche | Base lessicografica italiana; verificare completezza e diritti della specifica digitalizzazione |
-| Lewis & Short / Perseus | Struttura semantica, esempi e citazioni; verificare licenza del file XML e obblighi della traduzione |
-| Forcellini | Confronto storico e semantico; verificare licenza della trascrizione |
-| Wikizionario italiano / Kaikki | Integrazione e forme; verificare licenze e attribuzione |
-| Whitaker's Words / Collatinus | Morfologia; verificare separatamente licenza del software e dei dati |
+LatinoItaliano costruisce un vocabolario unitario e indipendente. Lemmi, paradigmi, regole grammaticali, fatti linguistici e contenuti storici di pubblico dominio possono essere elaborati e integrati liberamente, nei limiti dei diritti effettivamente applicabili. Non è richiesta un'attribuzione artificiale per ogni parola o desinenza: si conserva la documentazione delle acquisizioni e la verificabilità delle citazioni, oltre agli avvisi obbligatori dei materiali protetti.
 
-Riferimenti di partenza: https://kaikki.org/itwiktionary/Latino/index.html ; https://github.com/PerseusDL/lexica ; https://it.wikisource.org/wiki/Dizionario_Latino-Italiano_(Georges,_Calonghi) ; https://latin-dict.github.io/dictionaries/Forcellini.html ; https://github.com/biblissima/collatinus .
-
-Non importare materiali di diritto incerto nel repository pubblico. Conservare attribuzioni, versioni, URL, checksum e licenze per fonte; non assegnare una licenza unica ai dati di terzi senza verifica.
+Le risorse moderne e le digitalizzazioni con condizioni proprie sono trattate secondo i rispettivi diritti. La qualità delle voci e il rispetto delle licenze restano distinti. Vedi [politica dati](DATA_LICENSES.md) e [conformità](docs/legal-compliance.md).
 
 ## Roadmap
 
-Piano operativo aggiornato: [L01–L20](docs/roadmap.md). Sostituisce la scaletta iniziale L01–L07. La issue #1 resta il punto di partenza.
+Piano operativo aggiornato: [Biennio 1.0](docs/roadmap-biennio.md) e [L01–L20](docs/roadmap.md). Sostituisce la scaletta iniziale L01–L07. La issue #1 resta il punto di partenza.
 
 ## Criteri del pilota
 
