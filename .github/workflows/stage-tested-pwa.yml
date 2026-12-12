@@ -29,7 +29,7 @@ jobs:
       - name: Check tested files before staging
         run: |
           python3 - <<'PY'
-          import sqlite3,json,re
+          import sqlite3,json
           from pathlib import Path
           site=Path('tested')
           for name in ['index.html','manifest.json','offline-sw.js','main.dart.js','sqlite-wasm-data.js','assets/assets/learning-demo.sqlite']:
@@ -41,33 +41,11 @@ jobs:
               assert db.execute('SELECT value FROM build_metadata WHERE key=?',('release_status',)).fetchone()==('DEMONSTRATION_ONLY',)
               assert db.execute('SELECT count(DISTINCT search_key) FROM entry').fetchone()==(4503,)
               assert db.execute('SELECT count(*) FROM source_document').fetchone()==(0,)
-          # Permit updates only to files declared by the old published cache
-          # or newly generated files that do not collide with repository sources.
+          # Replace only previously published assets, never source files.
           dest=Path('published')
           def manifest(root):
-              m=re.search(r'^const FILES = (\[.*\]);          PY
-      - name: Commit only the verified public static assets
-        run: |
-          cp -a tested/. published/
-          touch published/.nojekyll
-          cd published
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f -- index.html .nojekyll
-          find ../tested -type f -print0 | while IFS= read -r -d '' f; do
-            p="${f#../tested/}"
-            git add -f -- "$p"
-          done
-          git diff --cached --stat
-          if git diff --cached --quiet; then echo "Already staged"; else
-            git commit -m "Publish validated offline PWA artifact 49023209809"
-            git push origin HEAD:dot/latinoitaliano-l09-indexed-typos
-          fi
-          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
-          echo "A normal push to the Pages source branch triggers branch publication; GITHUB_TOKEN pushes alone do not."
-,(root/'offline-sw.js').read_text(),re.M)
-              assert m is not None
-              paths=set(json.loads(m.group(1)))
+              line=next(x for x in (root/'offline-sw.js').read_text().splitlines() if x.startswith('const FILES = '))
+              paths=set(json.loads(line.removeprefix('const FILES = ').removesuffix(';')))
               assert all(not Path(p).is_absolute() and '..' not in Path(p).parts and '.git' not in Path(p).parts and '.github' not in Path(p).parts for p in paths)
               return paths|{'offline-sw.js','.nojekyll'}
           prior=manifest(dest)
