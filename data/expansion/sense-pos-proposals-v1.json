@@ -1,0 +1,1032 @@
+{
+  "version": 1,
+  "status": "pending_independent_review",
+  "taxonomy": "editorial UD-inspired coarse categories, not token-level UD annotation",
+  "sources": {
+    "conj": {
+      "url": "https://grammars.alpheios.net/allen-greenough/conjunctions.htm",
+      "locator": "§223, classified conjunctions; general reference"
+    },
+    "pron": {
+      "url": "https://grammars.alpheios.net/allen-greenough/pronouns.htm",
+      "locator": "Pronouns, indefinite/pronominal adjectives; general reference"
+    },
+    "dem": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/demonstrative-pronouns",
+      "locator": "§296, demonstrative pronouns, adjectival and substantival use"
+    },
+    "prep": {
+      "url": "https://grammars.alpheios.net/allen-greenough/prepositions.htm",
+      "locator": "§§219–221, prepositions and uses"
+    },
+    "adv": {
+      "url": "https://grammars.alpheios.net/allen-greenough/adverbs.htm",
+      "locator": "Adverbs and correlatives"
+    },
+    "numeral": {
+      "url": "https://grammars.alpheios.net/allen-greenough/speech.htm",
+      "locator": "Parts of speech; general taxonomy only"
+    },
+    "speech": {
+      "url": "https://dcc.dickinson.edu/ro/grammar/latin/parts-speech",
+      "locator": "§20, general taxonomy only; lexical verification pending"
+    }
+  },
+  "proposals": [
+    {
+      "id": "draft-007",
+      "lemma": "ut",
+      "order": 1,
+      "expected_gloss": "come, secondo che",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "modale comparativa: il contesto distingue avverbio e subordinante",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-007",
+      "lemma": "ut",
+      "order": 2,
+      "expected_gloss": "quando",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "temporale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-007",
+      "lemma": "ut",
+      "order": 3,
+      "expected_gloss": "affinché",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "finale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-007",
+      "lemma": "ut",
+      "order": 4,
+      "expected_gloss": "cosicché",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "consecutiva",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-007",
+      "lemma": "ut",
+      "order": 5,
+      "expected_gloss": "che, in certe completive",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "completiva",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-067",
+      "lemma": "alter",
+      "order": 1,
+      "expected_gloss": "l'altro di due",
+      "categories": [
+        "ADJ",
+        "PRON"
+      ],
+      "note": "alternativa fra due; uso attributivo o sostantivato",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-067",
+      "lemma": "alter",
+      "order": 2,
+      "expected_gloss": "secondo",
+      "categories": [
+        "ADJ"
+      ],
+      "note": "ordinale in una successione di due",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-067",
+      "lemma": "alter",
+      "order": 3,
+      "expected_gloss": "uno dei due",
+      "categories": [
+        "ADJ",
+        "PRON"
+      ],
+      "note": "distribuzione fra due; distinguere l'uso",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-068",
+      "lemma": "alius",
+      "order": 1,
+      "expected_gloss": "altro",
+      "categories": [
+        "ADJ",
+        "PRON"
+      ],
+      "note": "alterità; uso attributivo o autonomo",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-068",
+      "lemma": "alius",
+      "order": 2,
+      "expected_gloss": "diverso",
+      "categories": [
+        "ADJ"
+      ],
+      "note": "qualità diversa",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-068",
+      "lemma": "alius",
+      "order": 3,
+      "expected_gloss": "un altro",
+      "categories": [
+        "ADJ",
+        "PRON"
+      ],
+      "note": "altro elemento, anche sostantivato",
+      "source": "pron",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-069",
+      "lemma": "idem",
+      "order": 1,
+      "expected_gloss": "lo stesso, il medesimo",
+      "categories": [
+        "PRON"
+      ],
+      "note": "pronome identificativo; uso aggettivale o sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-078",
+      "lemma": "hic",
+      "order": 1,
+      "expected_gloss": "questo",
+      "categories": [
+        "PRON"
+      ],
+      "note": "dimostrativo; uso aggettivale o sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-078",
+      "lemma": "hic",
+      "order": 2,
+      "expected_gloss": "costui",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-080",
+      "lemma": "ille",
+      "order": 1,
+      "expected_gloss": "quello",
+      "categories": [
+        "PRON"
+      ],
+      "note": "dimostrativo; uso aggettivale o sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-080",
+      "lemma": "ille",
+      "order": 2,
+      "expected_gloss": "colui",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-080",
+      "lemma": "ille",
+      "order": 3,
+      "expected_gloss": "quel famoso",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso aggettivale, valore di notorietà",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-081",
+      "lemma": "is",
+      "order": 1,
+      "expected_gloss": "egli, ella, esso",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso anaforico sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-081",
+      "lemma": "is",
+      "order": 2,
+      "expected_gloss": "quello",
+      "categories": [
+        "PRON"
+      ],
+      "note": "dimostrativo, uso aggettivale o sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-081",
+      "lemma": "is",
+      "order": 3,
+      "expected_gloss": "colui",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-082",
+      "lemma": "ipse",
+      "order": 1,
+      "expected_gloss": "stesso",
+      "categories": [
+        "PRON"
+      ],
+      "note": "rafforzativo; uso aggettivale o sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-082",
+      "lemma": "ipse",
+      "order": 2,
+      "expected_gloss": "in persona",
+      "categories": [
+        "PRON"
+      ],
+      "note": "rafforzamento della persona, non avverbio latino",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-082",
+      "lemma": "ipse",
+      "order": 3,
+      "expected_gloss": "proprio lui",
+      "categories": [
+        "PRON"
+      ],
+      "note": "uso sostantivale",
+      "source": "dem",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-096",
+      "lemma": "contra",
+      "order": 1,
+      "expected_gloss": "contro, di fronte a",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione; uso autonomo possibile",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-096",
+      "lemma": "contra",
+      "order": 2,
+      "expected_gloss": "al contrario",
+      "categories": [
+        "ADV"
+      ],
+      "note": "opposizione o contrasto",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-096",
+      "lemma": "vel",
+      "order": 1,
+      "expected_gloss": "o, oppure",
+      "categories": [
+        "CCONJ"
+      ],
+      "note": "disgiuntiva",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-096",
+      "lemma": "vel",
+      "order": 2,
+      "expected_gloss": "anche, perfino",
+      "categories": [
+        "ADV"
+      ],
+      "note": "rafforzativo",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-099",
+      "lemma": "ubi",
+      "order": 1,
+      "expected_gloss": "dove, in quale luogo",
+      "categories": [
+        "ADV"
+      ],
+      "note": "interrogativo o relativo di luogo",
+      "source": "adv",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-099",
+      "lemma": "ubi",
+      "order": 2,
+      "expected_gloss": "quando, non appena",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "temporale",
+      "source": "adv",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-091",
+      "lemma": "ante",
+      "order": 1,
+      "expected_gloss": "prima di, davanti a (accusativo)",
+      "categories": [
+        "ADP"
+      ],
+      "note": "accusativo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-091",
+      "lemma": "ante",
+      "order": 2,
+      "expected_gloss": "prima, anteriormente",
+      "categories": [
+        "ADV"
+      ],
+      "note": "tempo o posizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-092",
+      "lemma": "post",
+      "order": 1,
+      "expected_gloss": "dopo, dietro (accusativo)",
+      "categories": [
+        "ADP"
+      ],
+      "note": "accusativo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-092",
+      "lemma": "post",
+      "order": 2,
+      "expected_gloss": "in seguito",
+      "categories": [
+        "ADV"
+      ],
+      "note": "tempo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-094",
+      "lemma": "super",
+      "order": 1,
+      "expected_gloss": "sopra, al di sopra di",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "relazione spaziale; verificare il caso dal contesto",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-094",
+      "lemma": "super",
+      "order": 2,
+      "expected_gloss": "inoltre, oltre",
+      "categories": [
+        "ADV"
+      ],
+      "note": "aggiunta o superamento",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-097",
+      "lemma": "circa",
+      "order": 1,
+      "expected_gloss": "intorno a, nei pressi di",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-097",
+      "lemma": "circa",
+      "order": 2,
+      "expected_gloss": "circa, all'incirca",
+      "categories": [
+        "ADV"
+      ],
+      "note": "approssimazione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-100",
+      "lemma": "ergo",
+      "order": 1,
+      "expected_gloss": "dunque, perciò",
+      "categories": [
+        "ADV",
+        "CCONJ"
+      ],
+      "note": "conclusivo o inferenziale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-100",
+      "lemma": "ergo",
+      "order": 2,
+      "expected_gloss": "allora",
+      "categories": [
+        "ADV",
+        "CCONJ"
+      ],
+      "note": "connettivo; resa contestuale da approfondire",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-090",
+      "lemma": "ne",
+      "order": 1,
+      "expected_gloss": "affinché non, perché non",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "finale negativa",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-090",
+      "lemma": "ne",
+      "order": 2,
+      "expected_gloss": "che (con verbi di timore)",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "completiva di timore",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-090",
+      "lemma": "ne",
+      "order": 3,
+      "expected_gloss": "non (divieto)",
+      "categories": [
+        "PART"
+      ],
+      "note": "negazione volitiva; non confondere con -ne interrogativo",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-007",
+      "lemma": "adversus",
+      "order": 1,
+      "expected_gloss": "contro, di fronte a",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione; uso avverbiale autonomo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-007",
+      "lemma": "adversus",
+      "order": 2,
+      "expected_gloss": "verso",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "direzione; distinguere con o senza complemento",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-009",
+      "lemma": "extra",
+      "order": 1,
+      "expected_gloss": "fuori di (accusativo)",
+      "categories": [
+        "ADP"
+      ],
+      "note": "accusativo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-009",
+      "lemma": "extra",
+      "order": 2,
+      "expected_gloss": "al di fuori",
+      "categories": [
+        "ADV"
+      ],
+      "note": "posizione esterna",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-010",
+      "lemma": "intra",
+      "order": 1,
+      "expected_gloss": "dentro, entro (accusativo)",
+      "categories": [
+        "ADP"
+      ],
+      "note": "accusativo",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-010",
+      "lemma": "intra",
+      "order": 2,
+      "expected_gloss": "all'interno",
+      "categories": [
+        "ADV"
+      ],
+      "note": "posizione interna",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-011",
+      "lemma": "infra",
+      "order": 1,
+      "expected_gloss": "sotto, al di sotto di",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-011",
+      "lemma": "infra",
+      "order": 2,
+      "expected_gloss": "più in basso",
+      "categories": [
+        "ADV"
+      ],
+      "note": "posizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-012",
+      "lemma": "supra",
+      "order": 1,
+      "expected_gloss": "sopra, al di sopra di",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-012",
+      "lemma": "supra",
+      "order": 2,
+      "expected_gloss": "più in alto, precedentemente",
+      "categories": [
+        "ADV"
+      ],
+      "note": "posizione o riferimento testuale",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-014",
+      "lemma": "quasi",
+      "order": 1,
+      "expected_gloss": "come se, quasi",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "comparazione o ipotesi",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-014",
+      "lemma": "quasi",
+      "order": 2,
+      "expected_gloss": "all'incirca",
+      "categories": [
+        "ADV"
+      ],
+      "note": "approssimazione",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-015",
+      "lemma": "sicut",
+      "order": 1,
+      "expected_gloss": "come, così come",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "comparazione; classificazione dipendente dalla costruzione",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-016",
+      "lemma": "quemadmodum",
+      "order": 1,
+      "expected_gloss": "in che modo, come",
+      "categories": [
+        "ADV"
+      ],
+      "note": "interrogativo di modo",
+      "source": "adv",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-016",
+      "lemma": "quemadmodum",
+      "order": 2,
+      "expected_gloss": "nel modo in cui",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "relativo di modo o subordinante comparativo",
+      "source": "adv",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-019",
+      "lemma": "quando",
+      "order": 1,
+      "expected_gloss": "quando",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "interrogativo o subordinante temporale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-019",
+      "lemma": "quando",
+      "order": 2,
+      "expected_gloss": "dal momento che",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "causale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-021",
+      "lemma": "quo",
+      "order": 1,
+      "expected_gloss": "verso dove, dove",
+      "categories": [
+        "ADV"
+      ],
+      "note": "direzione interrogativa o relativa",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-021",
+      "lemma": "quo",
+      "order": 2,
+      "expected_gloss": "affinché (spesso con comparativo)",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "finale con valore strumentale, spesso comparativo",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-023",
+      "lemma": "vero",
+      "order": 1,
+      "expected_gloss": "davvero, certamente",
+      "categories": [
+        "ADV"
+      ],
+      "note": "affermazione o rafforzamento",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-023",
+      "lemma": "vero",
+      "order": 2,
+      "expected_gloss": "invece, ma",
+      "categories": [
+        "CCONJ",
+        "ADV"
+      ],
+      "note": "connettivo avversativo",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-032",
+      "lemma": "quam",
+      "order": 1,
+      "expected_gloss": "quanto, come",
+      "categories": [
+        "ADV",
+        "SCONJ"
+      ],
+      "note": "grado o modo; distinzione contestuale",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-032",
+      "lemma": "quam",
+      "order": 2,
+      "expected_gloss": "che, di quanto (confronto)",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "comparativa; non implica sempre una proposizione esplicita",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-038",
+      "lemma": "quot",
+      "order": 1,
+      "expected_gloss": "quanti, quante",
+      "categories": [
+        "NUM"
+      ],
+      "note": "interrogativo o relativo, indeclinabile; uso aggettivale",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-039",
+      "lemma": "tot",
+      "order": 1,
+      "expected_gloss": "tanti, tante",
+      "categories": [
+        "NUM"
+      ],
+      "note": "correlativo indeclinabile; uso aggettivale",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-045",
+      "lemma": "nihil",
+      "order": 1,
+      "expected_gloss": "nulla, niente",
+      "categories": [
+        "PRON"
+      ],
+      "note": "neutro indefinito negativo",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-045",
+      "lemma": "nihil",
+      "order": 2,
+      "expected_gloss": "per niente (uso avverbiale)",
+      "categories": [
+        "ADV"
+      ],
+      "note": "uso avverbiale dell'accusativo; proposta da verificare",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-056",
+      "lemma": "duo",
+      "order": 1,
+      "expected_gloss": "due",
+      "categories": [
+        "NUM"
+      ],
+      "note": "cardinale, declinabile",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-057",
+      "lemma": "tres",
+      "order": 1,
+      "expected_gloss": "tre",
+      "categories": [
+        "NUM"
+      ],
+      "note": "cardinale, declinabile",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-082",
+      "lemma": "plus",
+      "order": 1,
+      "expected_gloss": "più, in maggior quantità",
+      "categories": [
+        "ADV"
+      ],
+      "note": "quantità comparativa",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-082",
+      "lemma": "plus",
+      "order": 2,
+      "expected_gloss": "una quantità maggiore",
+      "categories": [
+        "NOUN",
+        "ADJ"
+      ],
+      "note": "neutro sostantivato; analisi lessicale da approfondire",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-096",
+      "lemma": "satis",
+      "order": 1,
+      "expected_gloss": "abbastanza, a sufficienza",
+      "categories": [
+        "ADV"
+      ],
+      "note": "grado sufficiente",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-096",
+      "lemma": "satis",
+      "order": 2,
+      "expected_gloss": "quanto basta",
+      "categories": [
+        "NOUN",
+        "ADV"
+      ],
+      "note": "valore quantitativo sostantivale; classificazione da approfondire",
+      "source": "speech",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-100",
+      "lemma": "prope",
+      "order": 1,
+      "expected_gloss": "vicino, presso",
+      "categories": [
+        "ADP",
+        "ADV"
+      ],
+      "note": "accusativo se preposizione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-100",
+      "lemma": "prope",
+      "order": 2,
+      "expected_gloss": "quasi, pressappoco",
+      "categories": [
+        "ADV"
+      ],
+      "note": "approssimazione",
+      "source": "prep",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-004",
+      "lemma": "licet",
+      "order": 1,
+      "expected_gloss": "è lecito, è permesso",
+      "categories": [
+        "VERB"
+      ],
+      "note": "impersonale; conservare la reggenza del consolidamento v1",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-004",
+      "lemma": "licet",
+      "order": 2,
+      "expected_gloss": "benché (uso congiunzionale)",
+      "categories": [
+        "SCONJ"
+      ],
+      "note": "concessiva; conservare la nota sul congiuntivo",
+      "source": "conj",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-h-099",
+      "lemma": "singuli",
+      "order": 1,
+      "expected_gloss": "uno per ciascuno, singoli",
+      "categories": [
+        "NUM"
+      ],
+      "note": "distributivo, uso aggettivale",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-i-101",
+      "lemma": "bis",
+      "order": 1,
+      "expected_gloss": "due volte",
+      "categories": [
+        "ADV"
+      ],
+      "note": "avverbio numerale; non cardinale aggettivale",
+      "source": "numeral",
+      "status": "pending_independent_review"
+    }
+  ]
+}

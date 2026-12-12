@@ -1,0 +1,21 @@
+name: C03 sense category proposals
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/sense-pos-proposals-v1.json'
+      - 'pipeline/build_sense_pos_proposals.py'
+      - 'pipeline/test_sense_pos_proposals.py'
+      - '.github/workflows/sense-pos-proposals.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_sense_pos_proposals.py -v
+      - run: python3 pipeline/build_sense_pos_proposals.py --db build/sense-pos.sqlite
+      - run: python3 pipeline/release_audit.py --db build/sense-pos.sqlite --expect-blocked
