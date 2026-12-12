@@ -36,7 +36,7 @@ def proxy(ws,selected,heads,links):
         if candidates and candidates<=selected:c["all_candidates_in_inventory"]+=n
     return dict(c)
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--check-lot-a",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--check-lot-a",action="store_true");p.add_argument("--check-manifest",action="store_true");args=p.parse_args()
     pilot={norm(json.loads(l)["lemma"]) for l in (ROOT/"data/pilot/draft-v0.jsonl").read_text().splitlines() if l.strip()}
     assert len(pilot)==100
     with tempfile.TemporaryDirectory() as d:
@@ -82,6 +82,29 @@ def main():
                 "with_kaikki_gloss_candidates":len(ka_keys),"selection_proxy":{a:proxy(ws,pilot|lot,heads,links) for a,ws in samples.items()},
                 "adjacent_sample_proxy":{a:proxy(ws,pilot|lot,heads,links) for a,ws in holdouts.items()},
                 "status":"lemma-level candidates only, no source gloss imported or validated"}
+        if args.check_manifest:
+            from build_expansion_manifest import load_manifest
+            from audit_kaikki import classify
+            groups={spec["id"]:{norm(r["lemma"]) for r in rows} for spec,rows in load_manifest()}
+            cumulative=set(pilot)
+            missing_gloss=set().union(*groups.values())
+            ka_keys=set()
+            for line in ka.open(encoding="utf-8"):
+                if not line.strip():continue
+                row=json.loads(line)
+                k=norm(row.get("word",""))
+                if row.get("lang_code")=="la" and k in missing_gloss and any(classify(s)=="gloss_candidate" for s in row.get("senses",[])):
+                    ka_keys.add(k)
+            results={}
+            for lot,group in groups.items():
+                if cumulative&group:raise ValueError("duplicate key across lots")
+                cumulative.update(group)
+                results[lot]={"lot_keys":len(group),"cumulative_keys":len(cumulative),"in_inventory":len(group&inventory),
+                    "cumulative_in_inventory":len(cumulative&inventory),"in_ls":len(group&heads),"with_kaikki_gloss_candidates":len(group&ka_keys),
+                    "selection_proxy":{a:proxy(ws,cumulative,heads,links) for a,ws in samples.items()},
+                    "adjacent_sample_proxy":{a:proxy(ws,cumulative,heads,links) for a,ws in holdouts.items()}}
+            report["manifest_coverage"]={"lots":results,"remaining_priority_keys":len(inventory-cumulative),
+                "status":"lemma-level candidate overlap only, no source gloss imported or validated"}
     args.report.parent.mkdir(parents=True,exist_ok=True)
     args.report.write_text(json.dumps(report,indent=2)+"\n")
     print(json.dumps(report,ensure_ascii=False))
