@@ -16,7 +16,7 @@ from import_tei import key
 from release_audit import audit
 from benchmark_b01 import samples,measure,index
 DIR=ROOT/"data/expansion"
-LOTS=[DIR/"b064-original.json",DIR/"b064b-original.json"]
+LOTS=[DIR/"b064-original.json",DIR/"b064b-original.json",DIR/"b068-original.json"]
 def noun_explicit(forms,number="SG"):
     for c,s in zip(("NOM","GEN","DAT","ACC","ABL","VOC"),forms.split()):
         if s!="-":yield s,f"N;{c};{number}",CASES[c]+(" singolare" if number=="SG" else " plurale"),"case."+c.lower()
