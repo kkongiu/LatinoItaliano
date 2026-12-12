@@ -18,6 +18,16 @@ class ParadigmTests(unittest.TestCase):
         report=audit(rows,lambda l:[])
         self.assertEqual(report["counts"]["parsed_homonym_identities"],2)
         self.assertEqual(report["nonhomonym_review_candidates"],0)
+    def test_extended_adjectives(self):
+        _,s=plan("prudens","aggettivo","prudens, prudentis")
+        self.assertEqual(s[1][0],"adj_genitive")
+        _,s=plan("fortis","aggettivo","fortis, forte")
+        self.assertEqual(s[1][0],"nom_n")
+    def test_compound_component_only(self):
+        _,s=plan("utor","verbo deponente","utor, uteris, usus sum, uti")
+        part=[x for x in s if x[0]=="perfect_participle_component"][0]
+        self.assertEqual(part[1],["usus"])
+        self.assertEqual(part[2]["VerbForm"],"Part")
     def test_features(self):
         self.assertEqual(feats_dict("Case=Gen|Number=Sing"),{"Case":"Gen","Number":"Sing"})
     def test_noun_plural(self):

@@ -27,6 +27,11 @@ def plan(lemma,pos,paradigm):
              (parts[2],"perfect_1sg",{"VerbForm":"Fin","Mood":"Ind","Tense":"Past","Aspect":"Perf","Person":"1","Number":"Sing"}),
              (parts[-1],"present_infinitive",{"VerbForm":"Inf","Tense":"Pres"})]
         if len(parts)==5:raw.insert(3,(parts[3],"supine",{"VerbForm":"Sup","Case":"Acc"}))
+        # Check only the participial component of an expressly declared compound perfect.
+        # This is not a check of the whole finite verb form.
+        compound=re.fullmatch(r"([A-Za-z]+) sum",parts[2])
+        if compound:
+            raw[2]=(compound.group(1),"perfect_participle_component",{"VerbForm":"Part","Tense":"Past","Case":"Nom","Number":"Sing","Gender":"Masc"})
     elif family=="noun":
         if len(parts)!=2 or key(parts[0])!=key(lemma):return family,[]
         # Gender and plural labels are editorial metadata, not surface characters.
@@ -35,7 +40,20 @@ def plan(lemma,pos,paradigm):
         number="Plur" if plural else "Sing"
         raw=[(parts[0],"nominative",{"Case":"Nom","Number":number}),(gen,"genitive",{"Case":"Gen","Number":number})]
     else:
-        if len(parts)!=3 or key(parts[0])!=key(lemma):return family,[]
+        if key(parts[0])!=key(lemma):return family,[]
+        if len(parts)==2:
+            second=parts[1]
+            # Heuristic for one-termination adjectives with explicit genitive,
+            # and two-termination -is/-e forms. Do not guess other layouts.
+            if WORD.fullmatch(second) and second.endswith("is"):
+                raw=[(parts[0],"adj_nom_common",{"Case":"Nom","Number":"Sing"}),
+                     (second,"adj_genitive",{"Case":"Gen","Number":"Sing"})]
+            elif WORD.fullmatch(second) and parts[0].endswith("is") and second.endswith("e"):
+                raw=[(parts[0],"adj_nom_common",{"Case":"Nom","Number":"Sing"}),
+                     (second,"nom_n",{"Case":"Nom","Number":"Sing","Gender":"Neut"})]
+            else:return family,[]
+            return family,[s for t,r,f in raw if (s:=simple_slot(t,r,f)) is not None]
+        if len(parts)!=3:return family,[]
         third=re.sub(r"\s*\(gen\.\s+[A-Za-z]+\)$","",parts[2]).strip()
         raw=[(parts[0],"nom_m",{"Case":"Nom","Number":"Sing","Gender":"Masc"}),
             (parts[1],"nom_f",{"Case":"Nom","Number":"Sing","Gender":"Fem"}),
@@ -96,7 +114,7 @@ def audit(rows,generate):
         "Perfect tense/aspect and supine checks use explicit UD-like features; upstream convention differences can cause mismatches.",
         "No automatic corrections, no source output redistributed."]}
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--analyzer",type=Path,required=True);args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--analyzer",type=Path,required=True);p.add_argument("--emit-draft-flags",action="store_true");args=p.parse_args()
     from latincy_lexicon.generator import Generator
     gen=Generator.from_json(str(args.analyzer))
     with tempfile.TemporaryDirectory() as d:
@@ -107,6 +125,6 @@ def main():
         report["package_version"]=importlib.metadata.version("latincy-lexicon");report["analyzer"]=metadata(args.analyzer)
         # Keep detailed draft-only flags local in the temporary directory.
         (Path(d)/"paradigm-triage.json").write_text(json.dumps(report,ensure_ascii=False))
-        report.pop("flags")
+        if not args.emit_draft_flags:report.pop("flags")
         print(json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
