@@ -93,6 +93,17 @@
       "homonyms": {
         "frons": 2
       }
+    },
+    {
+      "id": "I",
+      "path": "data/expansion/lot-i-original.jsonl",
+      "sha256": "25d9441739d492db838826fd876b97f67a334c361d3f4ef2f15b2293dc36bc4e",
+      "keys": 100,
+      "identities": 101,
+      "senses": 180,
+      "homonyms": {
+        "educo": 2
+      }
     }
   ]
 }
