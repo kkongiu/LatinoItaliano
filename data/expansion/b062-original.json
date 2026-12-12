@@ -1,0 +1,364 @@
+[
+  {
+    "id": "biennio-b062-001",
+    "lemma": "gero",
+    "pos": "verbo",
+    "paradigm": "gero, geris, gessi, gestum, gerere",
+    "glosses": [
+      "portare, sostenere",
+      "compiere, condurre (un'azione)",
+      "amministrare, ricoprire (una carica)"
+    ],
+    "kind": "v3",
+    "stem": "ger",
+    "pf": "gessi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-002",
+    "lemma": "patria",
+    "pos": "sostantivo femminile",
+    "paradigm": "patria, patriae",
+    "glosses": [
+      "patria, paese natale"
+    ],
+    "kind": "first",
+    "stem": "patri",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-003",
+    "lemma": "tyrannus",
+    "pos": "sostantivo maschile",
+    "paradigm": "tyrannus, tyranni",
+    "glosses": [
+      "tiranno, sovrano assoluto"
+    ],
+    "kind": "second_us",
+    "stem": "tyrann",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-004",
+    "lemma": "deficio",
+    "pos": "verbo",
+    "paradigm": "deficio, deficis, defeci, defectum, deficere",
+    "glosses": [
+      "venir meno, mancare",
+      "abbandonare, disertare",
+      "ribellarsi, staccarsi"
+    ],
+    "kind": "mixed",
+    "stem": "defic",
+    "pf": "defeci",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-005",
+    "lemma": "adiuvo",
+    "pos": "verbo",
+    "paradigm": "adiuvo, adiuvas, adiuvi, adiutum, adiuvare",
+    "glosses": [
+      "aiutare, soccorrere",
+      "favorire, sostenere"
+    ],
+    "kind": "v1",
+    "stem": "adiuv",
+    "pf": "adiuvi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-006",
+    "lemma": "adipiscor",
+    "pos": "verbo deponente",
+    "paradigm": "adipiscor, adipisceris, adeptus sum, adipisci",
+    "glosses": [
+      "raggiungere, conseguire",
+      "ottenere, acquistare"
+    ],
+    "kind": "dep3",
+    "stem": "adipisc",
+    "pf": "adept",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-007",
+    "lemma": "pedester",
+    "pos": "aggettivo",
+    "paradigm": "pedester, pedestris, pedestre",
+    "glosses": [
+      "a piedi, terrestre",
+      "di fanteria"
+    ],
+    "kind": "adj3er",
+    "stem": "pedestr",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-008",
+    "lemma": "partim",
+    "pos": "avverbio",
+    "paradigm": "partim",
+    "glosses": [
+      "in parte, in parte sì e in parte no"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-009",
+    "lemma": "triginta",
+    "pos": "numerale indeclinabile",
+    "paradigm": "triginta",
+    "glosses": [
+      "trenta"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-010",
+    "lemma": "umquam",
+    "pos": "avverbio",
+    "paradigm": "umquam",
+    "glosses": [
+      "mai, qualche volta (soprattutto in contesto negativo o interrogativo)"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-011",
+    "lemma": "Chabrias",
+    "pos": "nome proprio",
+    "paradigm": "Chabrias, Chabriae",
+    "glosses": [
+      "Cabria, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Chabriae Chabriae Chabriam Chabria",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-012",
+    "lemma": "Dion",
+    "pos": "nome proprio",
+    "paradigm": "Dion, Dionis",
+    "glosses": [
+      "Dione, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Dionis Dioni Dionem Dione",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-013",
+    "lemma": "Conon",
+    "pos": "nome proprio",
+    "paradigm": "Conon, Cononis",
+    "glosses": [
+      "Conone, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Cononis Cononi Cononem Conone",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-014",
+    "lemma": "Agesilaus",
+    "pos": "nome proprio",
+    "paradigm": "Agesilaus, Agesilai",
+    "glosses": [
+      "Agesilao, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Agesilai Agesilao Agesilaum Agesilao",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-015",
+    "lemma": "Dionysius",
+    "pos": "nome proprio",
+    "paradigm": "Dionysius, Dionysii",
+    "glosses": [
+      "Dionisio, nome greco"
+    ],
+    "kind": "name",
+    "stem": "Dionysii Dionysio Dionysium Dionysio",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-016",
+    "lemma": "Peloponnesus",
+    "pos": "nome proprio",
+    "paradigm": "Peloponnesus, Peloponnesi",
+    "glosses": [
+      "Peloponneso, penisola greca"
+    ],
+    "kind": "name",
+    "stem": "Peloponnesi Peloponneso Peloponnesum Peloponneso",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-017",
+    "lemma": "Artaxerxes",
+    "pos": "nome proprio",
+    "paradigm": "Artaxerxes, Artaxerxis",
+    "glosses": [
+      "Artaserse, nome persiano"
+    ],
+    "kind": "name",
+    "stem": "Artaxerxis Artaxerxi Artaxerxem Artaxerxe",
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-018",
+    "lemma": "delecto",
+    "pos": "verbo",
+    "paradigm": "delecto, delectas, delectavi, delectatum, delectare",
+    "glosses": [
+      "dilettare, rallegrare",
+      "piacere (nel passivo: provar piacere)"
+    ],
+    "kind": "v1",
+    "stem": "delect",
+    "pf": "delectavi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-019",
+    "lemma": "moror",
+    "pos": "verbo deponente",
+    "paradigm": "moror, moraris, moratus sum, morari",
+    "glosses": [
+      "indugiare, trattenersi",
+      "ritardare, ostacolare"
+    ],
+    "kind": "dep1",
+    "stem": "mor",
+    "pf": "morat",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-020",
+    "lemma": "queo",
+    "pos": "verbo difettivo",
+    "paradigm": "queo, quis, quivi, quire",
+    "glosses": [
+      "potere, essere in grado"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-021",
+    "lemma": "nequeo",
+    "pos": "verbo difettivo",
+    "paradigm": "nequeo, nequis, nequivi, nequire",
+    "glosses": [
+      "non potere, non essere in grado"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-022",
+    "lemma": "proinde",
+    "pos": "avverbio",
+    "paradigm": "proinde",
+    "glosses": [
+      "perciò, dunque",
+      "allo stesso modo"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-023",
+    "lemma": "istiusmodi",
+    "pos": "avverbio",
+    "paradigm": "istiusmodi",
+    "glosses": [
+      "di tale genere, di codesto tipo"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-024",
+    "lemma": "absens",
+    "pos": "aggettivo e participio",
+    "paradigm": "absens, absentis",
+    "glosses": [
+      "assente, lontano"
+    ],
+    "kind": null,
+    "stem": null,
+    "pf": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b062-025",
+    "lemma": "contingo",
+    "pos": "verbo",
+    "paradigm": "contingo, contingis, contigi, contactum, contingere",
+    "glosses": [
+      "toccare, raggiungere",
+      "accadere, capitare",
+      "ottenere in sorte"
+    ],
+    "kind": "v3",
+    "stem": "conting",
+    "pf": "contigi",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  }
+]

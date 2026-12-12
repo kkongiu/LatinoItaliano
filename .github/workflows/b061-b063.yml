@@ -1,0 +1,23 @@
+name: B061-B063 original coverage
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - '.github/workflows/b061-b063.yml'
+      - 'pipeline/build_b062.py'
+      - 'pipeline/test_build_b062.py'
+      - 'data/expansion/b062-original.json'
+      - 'data/audit/b061-new-proxy.json'
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_b062.py -v
+      - run: python3 pipeline/build_b062.py --db build/b062.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b062.sqlite --expect-blocked
+      - run: python3 pipeline/build_b062.py --compare

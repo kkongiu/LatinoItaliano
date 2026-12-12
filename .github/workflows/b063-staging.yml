@@ -1,0 +1,21 @@
+name: B063 isolated candidate coverage
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - '.github/workflows/b063-staging.yml'
+      - 'pipeline/b063_staged_levels.py'
+      - 'pipeline/build_b062.py'
+      - 'data/expansion/b062-original.json'
+      - 'data/audit/b061-new-proxy.json'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/b063_staged_levels.py --report build/b063-staging.json
