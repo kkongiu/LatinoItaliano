@@ -26,6 +26,17 @@
       "homonyms": {
         "occido": 2
       }
+    },
+    {
+      "id": "C",
+      "path": "data/expansion/lot-c-original.jsonl",
+      "sha256": "04354a15da7c61dfb45277d6106ba2fcd85b52b8020d3a1796de686ebbaad1cc",
+      "keys": 100,
+      "identities": 101,
+      "senses": 206,
+      "homonyms": {
+        "os": 2
+      }
     }
   ]
 }

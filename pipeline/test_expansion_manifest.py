@@ -10,7 +10,8 @@ class ManifestTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.p=Path(self.tmp.name)
     def test_build_and_parity(self):
         db=self.p/"all.sqlite";r=build(db,load_manifest())
-        self.assertEqual((r["total_keys"],r["total_identities"],r["total_senses"]),(300,317,793))
+        specs=load_manifest()
+        self.assertEqual((r["total_keys"],r["total_identities"],r["total_senses"]),tuple(base+sum(s[k] for s,_ in specs) for base,k in [(100,"keys"),(112,"identities"),(345,"senses")]))
         old=self.p/"a.sqlite";build_a(old,load_lot())
         with sqlite3.connect(old) as a,sqlite3.connect(db) as b:
             x,y=tasks(a),tasks(b)
