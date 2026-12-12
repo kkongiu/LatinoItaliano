@@ -1,0 +1,21 @@
+name: Morphology source policy comparison
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/compare_morphology_policies.py'
+      - 'pipeline/test_morphology_policies.py'
+      - '.github/workflows/morphology-policies.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_morphology_policies.py -v
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmariadb-dev
+      - run: python3 pipeline/run_lemlat_client.py --compile --max-types 3000 --compare-policies
