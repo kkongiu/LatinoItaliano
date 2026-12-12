@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "status": "pending_independent_review",
+  "sources": {
+    "pronouns": {
+      "url": "https://grammars.alpheios.net/allen-greenough/pronouns.htm",
+      "locator": "Indefinite pronouns, §§151–154"
+    },
+    "nemo": {
+      "url": "https://logeion.org/nemo",
+      "locator": "Lewis & Short, nemo, genitive and ablative"
+    },
+    "plural": {
+      "url": "https://grammars.alpheios.net/allen-greenough/noun-declensions.htm",
+      "locator": "Nouns lacking the singular"
+    },
+    "extollo": {
+      "url": "https://it.wikisource.org/wiki/Pagina%3ADizionario_della_lingua_latina_-_Latino-Italiano_-_Georges%2C_Calonghi_1896.djvu/527",
+      "locator": "extollo, cross-reference to effero"
+    },
+    "exsto": {
+      "url": "https://cld.bbaw.de/lemma/lat/exsto",
+      "locator": "Lewis & Short, headword"
+    },
+    "exsisto": {
+      "url": "https://cld.bbaw.de/lemma/lat/exsisto",
+      "locator": "Lewis & Short, headword"
+    },
+    "eo": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/irregular-verbs-d%C5%8D-e%C5%8D-and-ade%C5%8D",
+      "locator": "Perfect system of eo and compounds"
+    }
+  },
+  "proposals": [
+    {
+      "id": "l07-e-040",
+      "lemma": "aliquis",
+      "old_pos": "pronome",
+      "old_paradigm": "aliquis, aliquis, aliquid",
+      "new_pos": "pronome indefinito",
+      "new_paradigm": "aliquis, aliquid; uso aggettivale aliqui, aliqua, aliquod",
+      "source": "pronouns",
+      "reason": "Eliminare duplicazione meccanica e distinguere uso sostantivale e aggettivale."
+    },
+    {
+      "id": "l07-e-041",
+      "lemma": "quisquam",
+      "old_pos": "pronome",
+      "old_paradigm": "quisquam, quisquam, quidquam (quicquam)",
+      "new_pos": "pronome indefinito",
+      "new_paradigm": "quisquam (m./f.), quidquam/quicquam (n.); senza plurale",
+      "source": "pronouns",
+      "reason": "Una forma comune ai due generi, non due forme separate."
+    },
+    {
+      "id": "l07-e-042",
+      "lemma": "quisque",
+      "old_pos": "pronome",
+      "old_paradigm": "quisque, quisque, quidque",
+      "new_pos": "pronome indefinito",
+      "new_paradigm": "quisque, quidque; uso aggettivale quique, quaeque, quodque",
+      "source": "pronouns",
+      "reason": "Distinguere forma sostantivale e aggettivale."
+    },
+    {
+      "id": "l07-e-043",
+      "lemma": "quidam",
+      "old_pos": "pronome",
+      "old_paradigm": "quidam, quidam, quaedam, quiddam (aggettivale quoddam)",
+      "new_pos": "pronome indefinito",
+      "new_paradigm": "quidam, quaedam, quiddam; neutro aggettivale quoddam",
+      "source": "pronouns",
+      "reason": "Rimuovere ripetizione del nominativo maschile."
+    },
+    {
+      "id": "l07-e-044",
+      "lemma": "nemo",
+      "old_pos": "pronome",
+      "old_paradigm": "nemo, nemo, neminis",
+      "new_pos": "pronome indefinito",
+      "new_paradigm": "nemo; gen. nullius (anche neminis, raro); dat. nemini; acc. neminem; abl. nullo/nulla",
+      "source": "nemo",
+      "reason": "Esplicitare supplenza dei casi e rarità del genitivo neminis."
+    },
+    {
+      "id": "l07-e-048",
+      "lemma": "uter",
+      "old_pos": "pronome",
+      "old_paradigm": "uter, uter, utra, utrum (gen. utrius)",
+      "new_pos": "pronome e aggettivo interrogativo",
+      "new_paradigm": "uter, utra, utrum (gen. utrius, dat. utri)",
+      "source": "pronouns",
+      "reason": "Eliminare la duplicazione e distinguere il paradigma pronominale."
+    },
+    {
+      "id": "l07-e-049",
+      "lemma": "uterque",
+      "old_pos": "pronome",
+      "old_paradigm": "uterque, uterque, utraque, utrumque",
+      "new_pos": "pronome e aggettivo indefinito",
+      "new_paradigm": "uterque, utraque, utrumque (gen. utriusque, dat. utrique)",
+      "source": "pronouns",
+      "reason": "Eliminare ripetizione; mantenere declinazione pronominale."
+    },
+    {
+      "id": "l07-b-039",
+      "lemma": "arma",
+      "old_pos": "sostantivo neutro",
+      "old_paradigm": "arma, armorum (n. pl.)",
+      "new_pos": "sostantivo neutro plurale",
+      "new_paradigm": "arma, armorum (n. pl.)",
+      "source": "plural",
+      "reason": "Rendere esplicito il plurale già presente nel paradigma."
+    }
+  ],
+  "cautions": [
+    {
+      "id": "l07-f-014",
+      "lemma": "extollo",
+      "source": "extollo",
+      "note": "Perfetto condiviso con effero secondo Calonghi; mantenere separata identità e verificare attribuzione del supino. Non cancellare elatum per sola assenza nel generatore."
+    },
+    {
+      "id": "l07-i-024",
+      "lemma": "exsto",
+      "source": "exsto",
+      "note": "Intestazione LS non conferma il perfetto exstiti; non concludere che sia impossibile. Da verificare contro exsisto."
+    },
+    {
+      "id": "l07-i-025",
+      "lemma": "exsisto",
+      "source": "exsisto",
+      "note": "LS riporta perfetto e supino; proporre revisione del paradigma e della distinzione da exsto, senza dedurre unicità della forma."
+    }
+  ]
+}

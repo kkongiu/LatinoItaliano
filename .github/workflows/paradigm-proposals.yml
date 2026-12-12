@@ -1,0 +1,20 @@
+name: C02 paradigm correction proposals
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/paradigm-proposals-v1.json'
+      - 'pipeline/audit_paradigm_proposals.py'
+      - 'pipeline/test_audit_paradigm_proposals.py'
+      - '.github/workflows/paradigm-proposals.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_audit_paradigm_proposals.py -v
+      - run: python3 pipeline/audit_paradigm_proposals.py
