@@ -22,8 +22,30 @@ def client(folder):
     found=[p for p in target.rglob("lemlat_client") if p.is_file() and os.access(p,os.X_OK)]
     if len(found)!=1:raise ValueError("client executable not uniquely found")
     return found[0],metadata(archive)
+def build_client(folder):
+    src=folder/"upstream"
+    cmd("git","init","-q",str(src))
+    cmd("git","-C",str(src),"fetch","--depth=1","https://github.com/CIRCSE/LEMLAT3.git",REV)
+    cmd("git","-C",str(src),"checkout","--detach","FETCH_HEAD")
+    if cmd("git","-C",str(src),"rev-parse","HEAD").decode().strip()!=REV:
+        raise ValueError("unexpected upstream revision")
+    ws=src/"lemlat_workspace"
+    target=folder/"compiled";target.mkdir()
+    exe=target/"lemlat_client"
+    parts=["mysqlUtil","LemLatDB","LemLatLIB","LemLat_client"]
+    sources=[str(p) for part in parts for p in sorted((ws/part/part).glob("*.c")) if p.name!="tabLES.c"]
+    inc=["-I"+str(ws/part/"include") for part in parts]
+    flags=cmd("mariadb_config","--cflags").decode().split()
+    libs=cmd("mariadb_config","--libs").decode().split()
+    proc=subprocess.run(["gcc","-std=gnu99","-fcommon","-O2",*inc,*flags,*sources,"-o",str(exe),*libs,"-lm"],
+        stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=120)
+    if proc.returncode:
+        # Compiler output concerns only public upstream code, never database contents.
+        print(proc.stderr.decode("utf-8","replace")[-6000:],flush=True)
+        raise RuntimeError("modern client compilation failed")
+    return exe,{"upstream_revision":REV,"compiled":True,"compiler":"gcc","bytes":exe.stat().st_size,"sha256":metadata(exe)["sha256"]}
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compile",action="store_true");args=p.parse_args()
     name="latinoitaliano-lemlat-"+secrets.token_hex(6)
     password=secrets.token_hex(16)
     rootpw=secrets.token_hex(16)
@@ -51,7 +73,7 @@ def main():
                 raise RuntimeError("isolated dump import failed")
             port=cmd("docker","port",name,"3306/tcp").decode().strip().split(":")[-1]
             def install_with_config(tmp):
-                exe,meta=client(tmp)
+                exe,meta=build_client(tmp) if args.compile else client(tmp)
                 (exe.parent/"my.cnf").write_text("[lemlat_CLIENT]\ndefault-character-set=latin1\nhost=127.0.0.1\nuser=lemlat\nport="+port+"\npassword="+password+"\ndatabase=lemlat_db\n")
                 return exe,meta
             import sys
