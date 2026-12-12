@@ -270,7 +270,7 @@
         {
           "latin": "facio → fio",
           "italian": "fare → essere fatto",
-          "explanation": "Per le forme passive semplici di facio si usa fio; consultare anche il suo paradigma."
+          "explanation": "Nel paradigma di facio non composto, fio fornisce il passivo del sistema del presente; factus sum il perfetto passivo."
         }
       ]
     },
@@ -371,7 +371,7 @@
       "constructions": [
         {
           "latin": "si / nisi / ne / num + quis",
-          "italian": "se qualcuno; se nessuno; affinché nessuno; forse qualcuno?",
+          "italian": "qualcuno, qualcosa (valore indefinito; resa dipendente dalla frase)",
           "explanation": "In queste combinazioni quis può essere indefinito; non assegnare automaticamente un valore interrogativo."
         }
       ]
