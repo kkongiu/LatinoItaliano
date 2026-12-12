@@ -20,7 +20,7 @@
     "livy": {
       "author": "Livio",
       "work": "Ab urbe condita, Praefatio",
-      "url": "https://185.52.149.97www.thelatinlibrary.com/livy/liv.pr.shtml"
+      "url": "https://www.thelatinlibrary.com/livy/liv.pr.shtml"
     },
     "ls_peto": {
       "author": "Lewis & Short",
@@ -111,11 +111,11 @@
     },
     {
       "id": "draft-004",
-      "order": 5,
-      "expected_gloss": "rapporto, proporzione",
-      "latin": "pro rata parte",
-      "italian": "in proporzione",
-      "note": "Formula illustrativa; collegamento semantico al rapporto.",
+      "order": 6,
+      "expected_gloss": "considerazione",
+      "latin": "ratione habita",
+      "italian": "tenuto conto",
+      "note": "Ablativo assoluto illustrativo; la cosa considerata può essere specificata al genitivo.",
       "origin": "original_illustrative",
       "status": "pending_independent_review"
     },

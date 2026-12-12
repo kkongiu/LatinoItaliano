@@ -7,6 +7,8 @@ on:
       - 'data/expansion/governance-proposals-v1.json'
       - 'pipeline/build_c05_c07.py'
       - 'pipeline/test_build_c05_c07.py'
+      - 'pipeline/route_semantic_review.py'
+      - 'pipeline/test_route_semantic_review.py'
       - '.github/workflows/c05-c07.yml'
 permissions:
   contents: read
@@ -21,3 +23,5 @@ jobs:
       - run: python3 -m unittest discover -s pipeline -p test_build_c05_c07.py -v
       - run: python3 pipeline/build_c05_c07.py --db build/enrichment.sqlite
       - run: python3 pipeline/release_audit.py --db build/enrichment.sqlite --expect-blocked
+      - run: python3 -m unittest discover -s pipeline -p test_route_semantic_review.py -v
+      - run: python3 pipeline/route_semantic_review.py
