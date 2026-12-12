@@ -1,0 +1,26 @@
+name: Latin UD grammar baseline
+on:
+  push:
+    branches: ['experiment/l10-translation-benchmark']
+    paths:
+      - 'pipeline/benchmark_ud_latin.py'
+      - '.github/workflows/ud-baseline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/benchmark_ud_latin.py --self-test
+      - run: python3 pipeline/benchmark_ud_latin.py --output reports/local/ud-baseline.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ud-baseline-metrics
+          path: reports/local/ud-baseline.json
+          retention-days: 7
+          if-no-files-found: error
