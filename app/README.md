@@ -31,3 +31,14 @@ Primo CI Android/iPad simulator dimostra compilazione, non installazione offline
 
 ## Linux x86-64 testing
 Install Flutter 3.50.3 and build prerequisites: clang, cmake, ninja-build, pkg-config, libgtk-3-dev, libsqlite3-dev, liblzma-dev, Python 3. Run `bash app/build_linux_testing.sh` from repository root; the resulting `build/LatinoItaliano-linux-x86_64-testing.tar.gz` is a local testing bundle. Extract, then launch `./latino_italiano` inside linux-package. The explicitly authorized Linux testing prerelease is distributed via GitHub Releases, not committed to Git. Normal CI does not publish releases. Existing build/flutter_app must be moved aside. No external lexical sources shipped. GTK/runtime compatibility with distributions older than the build host is not guaranteed.
+
+## Testing su iPad fisico (firma personale)
+Prerequisiti: Mac, Xcode, Flutter e iPad collegato. Apple Account gratuito sufficiente per testing personale, profilo valido 7 giorni. Da root, spostare eventuale build/flutter_app, poi:
+
+```bash
+PLATFORMS=ios bash app/bootstrap.sh
+cd build/flutter_app
+flutter pub get
+open ios/Runner.xcworkspace
+```
+In Runner > Signing & Capabilities, Automatically manage signing, Team: Personal Team; se necessario impostare un Bundle Identifier univoco. Selezionare iPad fisico, autorizzare il collegamento e attivare Developer Mode quando richiesto. Per un avvio indipendente dal debugger: flutter run --release. La firma rimane sul Mac del tester: non inserire certificati, password, chiavi o profili personali nel repository. Per testing su più dispositivi valutare Apple Developer Program e TestFlight. Il repository non distribuisce IPA firmate. Guide: https://docs.flutter.dev/platform-integration/ios/setup e https://developer.apple.com/help/account/basics/about-your-developer-account . Nessuna prova fisica ancora eseguita.
