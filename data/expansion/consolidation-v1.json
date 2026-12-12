@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "status": "model_assisted_proposals_pending_independent_review",
+  "sources": {
+    "comparison": {
+      "url": "https://grammars.alpheios.net/allen-greenough/adjective-declensions.htm",
+      "locator": "§129, irregular comparison",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "prepositions": {
+      "url": "https://dcc.dickinson.edu/pl/grammar/latin/uses-prepositions",
+      "locator": "§§220–221",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "finis": {
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n18202/",
+      "locator": "finis, plural geographical sense",
+      "consulted": "2026-12-12",
+      "kind": "lexical_reference"
+    },
+    "certus": {
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n7592/",
+      "locator": "certus, comparative usage",
+      "consulted": "2026-12-12",
+      "kind": "lexical_reference"
+    },
+    "reflexive": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/reflexive-pronouns-paradigm",
+      "locator": "§143",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "impersonal": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/infinitive-subject-impersonal",
+      "locator": "§455.1",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "concessive": {
+      "url": "https://dcc.dickinson.edu/tr/grammar/latin/concessive-clauses",
+      "locator": "§527.b",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "ablative": {
+      "url": "https://dcc.dickinson.edu/pt/grammar/latin/ablative-means",
+      "locator": "§410",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    },
+    "dative": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/dative-special-verbs",
+      "locator": "§367",
+      "consulted": "2026-12-12",
+      "kind": "grammar_rule"
+    }
+  },
+  "links": [
+    {
+      "from": "l07-e-005",
+      "lemma": "a",
+      "to": "draft-089",
+      "target": "ab",
+      "target_pos": "preposizione",
+      "relation": "variant",
+      "source": "prepositions",
+      "note": "Variante preposizionale, mantiene ricerca diretta."
+    },
+    {
+      "from": "l07-e-006",
+      "lemma": "e",
+      "to": "draft-090",
+      "target": "ex",
+      "target_pos": "preposizione",
+      "relation": "variant",
+      "source": "prepositions",
+      "note": "Variante preposizionale, mantiene ricerca diretta."
+    },
+    {
+      "from": "l07-f-036",
+      "lemma": "fines",
+      "to": "l07-a-070",
+      "target": "finis",
+      "target_pos": "sostantivo maschile",
+      "relation": "inflection",
+      "source": "finis",
+      "note": "Plurale con accezione territoriale: non eliminare la scheda."
+    },
+    {
+      "from": "l07-e-065",
+      "lemma": "plures",
+      "to": "draft-070",
+      "target": "multus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Comparativo plurale, conservare la consultazione."
+    },
+    {
+      "from": "l07-e-082",
+      "lemma": "plus",
+      "to": "draft-070",
+      "target": "multus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Rinvio per il valore quantitativo; non sostituire le categorie d'uso."
+    },
+    {
+      "from": "l07-g-027",
+      "lemma": "certior",
+      "to": "l07-a-087",
+      "target": "certus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "certus",
+      "note": "Rinvio al positivo; mantenere l'uso predicativo e la locuzione certiorem facere."
+    },
+    {
+      "from": "l07-e-066",
+      "lemma": "minor",
+      "to": "draft-063",
+      "target": "parvus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Comparativo irregolare."
+    },
+    {
+      "from": "l07-e-067",
+      "lemma": "maior",
+      "to": "draft-062",
+      "target": "magnus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Comparativo irregolare."
+    },
+    {
+      "from": "l07-e-068",
+      "lemma": "maximus",
+      "to": "draft-062",
+      "target": "magnus",
+      "target_pos": "aggettivo",
+      "relation": "superlative",
+      "source": "comparison",
+      "note": "Superlativo irregolare."
+    },
+    {
+      "from": "l07-e-069",
+      "lemma": "minimus",
+      "to": "draft-063",
+      "target": "parvus",
+      "target_pos": "aggettivo",
+      "relation": "superlative",
+      "source": "comparison",
+      "note": "Superlativo irregolare."
+    },
+    {
+      "from": "l07-e-070",
+      "lemma": "optimus",
+      "to": "draft-058",
+      "target": "bonus",
+      "target_pos": "aggettivo",
+      "relation": "superlative",
+      "source": "comparison",
+      "note": "Superlativo irregolare."
+    },
+    {
+      "from": "l07-e-071",
+      "lemma": "pessimus",
+      "to": "draft-059",
+      "target": "malus",
+      "target_pos": "aggettivo",
+      "relation": "superlative",
+      "source": "comparison",
+      "note": "Rinvio esclusivamente all'aggettivo, non ai sostantivi omonimi."
+    },
+    {
+      "from": "l07-e-072",
+      "lemma": "melior",
+      "to": "draft-058",
+      "target": "bonus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Comparativo irregolare."
+    },
+    {
+      "from": "l07-e-073",
+      "lemma": "peior",
+      "to": "draft-059",
+      "target": "malus",
+      "target_pos": "aggettivo",
+      "relation": "comparative",
+      "source": "comparison",
+      "note": "Rinvio esclusivamente all'aggettivo, non ai sostantivi omonimi."
+    }
+  ],
+  "notes": [
+    {
+      "id": "l07-g-004",
+      "order": 1,
+      "expected_gloss": "è lecito, è permesso",
+      "category": "verbo impersonale",
+      "governance": "Dat + Inf",
+      "source": "impersonal",
+      "note": "La persona cui è consentito può essere espressa al dativo con infinito. Non è l'unica costruzione possibile."
+    },
+    {
+      "id": "l07-g-004",
+      "order": 2,
+      "expected_gloss": "benché (uso congiunzionale)",
+      "category": "congiunzione concessiva",
+      "governance": "Subj",
+      "source": "concessive",
+      "note": "Uso concessivo con congiuntivo presente o perfetto; distinto dall'uso verbale."
+    },
+    {
+      "id": "l07-d-012",
+      "order": 1,
+      "expected_gloss": "usare, servirsi di (ablativo)",
+      "category": "verbo deponente",
+      "governance": "Abl",
+      "source": "ablative",
+      "note": "Il complemento retto dal verbo è normalmente all'ablativo."
+    },
+    {
+      "id": "l07-d-012",
+      "order": 2,
+      "expected_gloss": "valersi di",
+      "category": "verbo deponente",
+      "governance": "Abl",
+      "source": "ablative",
+      "note": "Costruzione con ablativo."
+    },
+    {
+      "id": "l07-d-013",
+      "order": 1,
+      "expected_gloss": "godere di, usufruire di (ablativo)",
+      "category": "verbo deponente",
+      "governance": "Abl",
+      "source": "ablative",
+      "note": "Costruzione con ablativo."
+    },
+    {
+      "id": "l07-d-014",
+      "order": 1,
+      "expected_gloss": "esercitare, adempiere (ablativo)",
+      "category": "verbo deponente",
+      "governance": "Abl",
+      "source": "ablative",
+      "note": "Costruzione con ablativo."
+    },
+    {
+      "id": "l07-d-021",
+      "order": 1,
+      "expected_gloss": "obbedire, sottostare (dativo)",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona o autorità cui si obbedisce."
+    },
+    {
+      "id": "l07-d-022",
+      "order": 1,
+      "expected_gloss": "risparmiare, preservare",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo dell'entità risparmiata, per l'uso pertinente."
+    },
+    {
+      "id": "l07-d-022",
+      "order": 2,
+      "expected_gloss": "avere riguardo per (dativo)",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona o cosa verso cui si ha riguardo."
+    },
+    {
+      "id": "l07-d-023",
+      "order": 1,
+      "expected_gloss": "perdonare, condonare (dativo della persona)",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Persona perdonata al dativo."
+    },
+    {
+      "id": "l07-d-024",
+      "order": 1,
+      "expected_gloss": "nuocere, danneggiare (dativo)",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona o cosa danneggiata."
+    },
+    {
+      "id": "l07-a-025",
+      "order": 1,
+      "expected_gloss": "comandare, ordinare",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo del destinatario del comando; non descrive tutta la sintassi della proposizione."
+    },
+    {
+      "id": "l07-b-019",
+      "order": 2,
+      "expected_gloss": "opporsi, resistere",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo dell'entità cui ci si oppone."
+    },
+    {
+      "id": "l07-c-031",
+      "order": 1,
+      "expected_gloss": "persuadere, convincere",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona persuasa nel costrutto ordinario."
+    },
+    {
+      "id": "l07-c-031",
+      "order": 2,
+      "expected_gloss": "indurre a credere",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona persuasa nel costrutto ordinario."
+    },
+    {
+      "id": "l07-a-017",
+      "order": 2,
+      "expected_gloss": "prestare fede, fidarsi",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo della persona o cosa cui si presta fede."
+    },
+    {
+      "id": "l07-g-009",
+      "order": 1,
+      "expected_gloss": "dedicarsi a, applicarsi",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo dell'oggetto dell'interesse."
+    },
+    {
+      "id": "l07-g-009",
+      "order": 2,
+      "expected_gloss": "aspirare a (dativo)",
+      "category": "verbo",
+      "governance": "Dat",
+      "source": "dative",
+      "note": "Dativo nel costrutto pertinente."
+    }
+  ],
+  "entry_notes": [
+    {
+      "id": "draft-086",
+      "lemma": "se",
+      "note": "Intestazione di consultazione se: pronome riflessivo di terza persona senza nominativo, genitivo sui, dativo sibi, accusativo e ablativo se; forme uguali al singolare e al plurale.",
+      "source": "reflexive"
+    }
+  ]
+}
