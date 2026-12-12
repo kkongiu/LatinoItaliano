@@ -72,7 +72,7 @@ def build_client(folder):
         raise RuntimeError("modern client compilation failed")
     return exe,{"upstream_revision":REV,"compiled":True,"compiler":"gcc","bytes":exe.stat().st_size,"sha256":metadata(exe)["sha256"]}
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compile",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");p.add_argument("--compile",action="store_true");args=p.parse_args()
     name="latinoitaliano-lemlat-"+secrets.token_hex(6)
     password=secrets.token_hex(16)
     rootpw=secrets.token_hex(16)
@@ -104,7 +104,7 @@ def main():
                 (exe.parent/"my.cnf").write_text("[lemlat_CLIENT]\ndefault-character-set=latin1\nhost=127.0.0.1\nuser=lemlat\nport="+port+"\npassword="+password+"\ndatabase=lemlat_db\n")
                 return exe,meta
             import sys
-            sys.argv=[sys.argv[0],"--max-types",str(args.max_types)]+(["--smoke-only"] if args.smoke_only else [])
+            sys.argv=[sys.argv[0],"--max-types",str(args.max_types)]+(["--smoke-only"] if args.smoke_only else [])+(["--compare-policies"] if args.compare_policies else [])
             with patch.object(engine,"install",install_with_config):
                 engine.main()
         finally:
