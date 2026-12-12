@@ -1,0 +1,14 @@
+# C02 — Audit dei paradigmi delle 1.000 chiavi
+12 dicembre 2026, 13:34 CET (log CI). Ramo experiment/l06-sense-evidence.
+## Esecuzione
+Baseline 1000 chiavi, 1025 identità, 2038 gruppi. Script pipeline/audit_expansion_paradigms.py, generatore latincy-lexicon 0.13.0; analyzer SHA256 02b0104a321399af87d5c01ed2351afbbd3603d286eb3080e53c4efe96ab7c7c, 15881970 byte. CI iniziale https://github.com/kkongiu/LatinoItaliano/actions/runs/48974701456 success, 5 test, 796 identità analizzabili, 2444/2519 alternative con tratti attesi. Estensione commit 3c696f2166df20c7d1ccef07d4d3777a1b7cc9e7, CI https://github.com/kkongiu/LatinoItaliano/actions/runs/48974832685 job 150633725629 success, 7/7 test.
+## Risultati estesi
+844/1025 identità con almeno uno slot interpretabile; 829 con candidati generati, 15 senza. 181 non analizzate (139 altre categorie, 25 miste, 12 verbi, 2 nomi, 3 aggettivi). 2574/2649 alternative con forma, POS e tratti richiesti (97.17%); 65 non generate, 8 solo altra categoria, 2 stessa categoria ma tratti non corrispondenti. 806/844 identità con tutti gli slot interpretati corrispondenti; non equivale a paradigma interamente verificato. 41 identità omonimiche analizzate non disambiguate, 36 identità non omonimiche segnalate.
+| Categoria | Identità analizzabili/totali | Alternative compatibili/totali |
+|---|---:|---:|
+| Sostantivi |368/370|726/735|
+| Verbi |299/311|1411/1434|
+| Aggettivi |177/180|437/480|
+Estensione: 48 aggettivi a una/due terminazioni aggiunti; 34 componenti participiali dei perfetti perifrastici tutti riscontrati, non verifica del sintagma intero. I 75 mancati riscontri restano invariati. Parser conservativo, alcuni slot saltati, nessuna validazione di quantità vocalica, genere nominale o voce verbale; confronti su chiave normalizzata e categoria, non su ID lessicale upstream. Non confondere questo benchmark con richiamo lemmatizzazione su corpus.
+## Diagnosi
+Fra le segnalazioni: perfetti in -ii (petii, audii, abii, adii, redii, desii, coii, subii, inii, exii, transii, perii, praeterii), comparativi/superlativi (melior, optimus, maior, minor ecc.), plurali lessicalizzati (castra, arma, moenia, hiberna), metutum, extuli/elatum sotto extollo, fugito, exstiti. Mancato riscontro non prova errore. Il controllo di plures usa erroneamente slot singolari e necessita adattamento al rinvio comparativo e al plurale; non alterare la voce su questa base. Distinguere forme legittime assenti dal generatore, errori reali, ambiguità e limiti del parser. Prossimo: risolvere i 36 casi mediante fonti puntuali e collegamenti del consolidamento v1; aggiungere controlli per genere, voce e forme irregolari, senza promozione automatica. Solo metriche e flag delle bozze originali in log, nessuna esportazione lessicale upstream. Nessuna modifica alle 2038 accezioni, nessuna validazione indipendente, nessun rilascio o modifica app.
