@@ -4,6 +4,8 @@ on:
     branches: ['experiment/l08-morphology-comparison']
     paths:
       - 'pipeline/run_lemlat_client.py'
+      - 'pipeline/run_lemlat_engine.py'
+      - 'pipeline/test_run_lemlat_engine.py'
       - '.github/workflows/lemlat-client.yml'
 permissions:
   contents: read
