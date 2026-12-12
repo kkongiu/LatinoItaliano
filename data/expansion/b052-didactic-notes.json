@@ -1,0 +1,122 @@
+[
+  {
+    "id": "l07-a-025",
+    "order": 1,
+    "expected_gloss": "comandare, ordinare",
+    "note": "Distinguere impero + dativo del destinatario e ut/ne + congiuntivo da iubeo + accusativo e infinito.",
+    "latin": "Dux militibus imperat ut proficiscantur.",
+    "italian": "Il comandante ordina ai soldati di partire.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-a-024",
+    "order": 1,
+    "expected_gloss": "ordinare, comandare",
+    "note": "La persona cui si ordina è normalmente in accusativo con l'infinito; non trasferire automaticamente la costruzione di impero.",
+    "latin": "Dux milites proficisci iubet.",
+    "italian": "Il comandante ordina ai soldati di partire.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-a-017",
+    "order": 1,
+    "expected_gloss": "credere, ritenere",
+    "note": "Il contenuto della credenza può essere un'accusativa con infinito; distinguere il dativo della persona cui si crede.",
+    "latin": "Militem venire credo.",
+    "italian": "Credo che il soldato venga.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-c-031",
+    "order": 1,
+    "expected_gloss": "persuadere, convincere",
+    "note": "Il destinatario della persuasione è al dativo; ut/ne e congiuntivo esprimono l'azione a cui si persuade.",
+    "latin": "Militi persuadeo ut maneat.",
+    "italian": "Convinco il soldato a restare.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-b-029",
+    "order": 1,
+    "expected_gloss": "temere, avere paura",
+    "note": "Con i verbi di timore, ne introduce l'evento temuto; ut o ne non quello che si teme non avvenga.",
+    "latin": "Timeo ne hostes veniant.",
+    "italian": "Temo che arrivino i nemici.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-a-026",
+    "order": 1,
+    "expected_gloss": "impedire, vietare",
+    "note": "Distinguere l'accusativo con infinito dai costrutti con ne o quominus; la scelta dipende dalla frase.",
+    "latin": "Hostes milites transire prohibent.",
+    "italian": "I nemici impediscono ai soldati di attraversare.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-d-012",
+    "order": 1,
+    "expected_gloss": "usare, servirsi di (ablativo)",
+    "note": "Il complemento retto dal deponente utor è normalmente in ablativo.",
+    "latin": "Gladio utitur.",
+    "italian": "Si serve della spada.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-d-013",
+    "order": 1,
+    "expected_gloss": "godere di, usufruire di (ablativo)",
+    "note": "Il complemento retto da fruor è normalmente in ablativo.",
+    "latin": "Pace fruimur.",
+    "italian": "Godiamo della pace.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-d-029",
+    "order": 1,
+    "expected_gloss": "essere a capo, presiedere (dativo)",
+    "note": "Praesum regge normalmente il dativo di ciò a cui si è preposti; praefuit è perfetto indicativo.",
+    "latin": "Exercitui praefuit.",
+    "italian": "Fu a capo dell'esercito.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "l07-d-025",
+    "order": 1,
+    "expected_gloss": "giovare, essere utile (dativo)",
+    "note": "Il beneficiario di prosum è normalmente al dativo.",
+    "latin": "Consilium militibus prodest.",
+    "italian": "Il consiglio è utile ai soldati.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "draft-008",
+    "order": 3,
+    "expected_gloss": "chiedere, domandare",
+    "note": "La cosa richiesta è in accusativo; ab + ablativo può indicare la persona cui si chiede.",
+    "latin": "Auxilium a duce petit.",
+    "italian": "Chiede aiuto al comandante.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  },
+  {
+    "id": "draft-014",
+    "order": 1,
+    "expected_gloss": "potere",
+    "note": "Possum regge l'infinito complementare; il soggetto è normalmente comune.",
+    "latin": "Miles venire potest.",
+    "italian": "Il soldato può venire.",
+    "status": "pending_independent_review",
+    "origin": "original_constructed_didactic_example"
+  }
+]

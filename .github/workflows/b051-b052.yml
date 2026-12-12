@@ -1,0 +1,31 @@
+name: B051-B052 historical audit and didactic review
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - '.github/workflows/b051-b052.yml'
+      - 'pipeline/audit_b051.py'
+      - 'pipeline/build_b052.py'
+      - 'pipeline/test_build_b052.py'
+      - 'data/expansion/b052-didactic-notes.json'
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_b051.py --report build/b051.json
+  original:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_b052.py -v
+      - run: python3 pipeline/build_b052.py --db build/b052.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b052.sqlite --expect-blocked
+      - run: python3 pipeline/build_b052.py --compare
