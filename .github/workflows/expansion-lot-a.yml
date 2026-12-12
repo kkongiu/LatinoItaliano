@@ -1,0 +1,23 @@
+name: Original vocabulary expansion lot A
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/lot-a-original.jsonl'
+      - 'pipeline/build_expansion_lot_a.py'
+      - 'pipeline/test_expansion_lot_a.py'
+      - '.github/workflows/expansion-lot-a.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_expansion_lot_a.py -v
+      - run: python3 pipeline/build_expansion_lot_a.py --db build/lot-a.sqlite
+      - run: python3 pipeline/release_audit.py --db build/lot-a.sqlite --expect-blocked
+      - run: python3 pipeline/plan_expansion_1000.py --check-lot-a --report reports/local/lot-a-coverage.json
