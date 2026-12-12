@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check exact Latin phrase probes against pinned TEI entries, metrics only."""
-import json,re,tempfile
+import argparse,json,re,tempfile
 from pathlib import Path
 import xml.etree.ElementTree as ET
 from collections import defaultdict,Counter
@@ -12,8 +12,12 @@ def tokens(s):
 def contains(hay,needle):
     return bool(needle) and any(hay[i:i+len(needle)]==needle for i in range(len(hay)-len(needle)+1))
 def main():
-    delta=json.loads((ROOT/"data/pilot/editorial-delta-v2.json").read_text())
-    base=json.loads((ROOT/"data/pilot/editorial-delta-v1.json").read_text())
+    p=argparse.ArgumentParser()
+    p.add_argument("--delta",type=Path,default=ROOT/"data/pilot/editorial-delta-v2.json")
+    p.add_argument("--previous",type=Path,default=ROOT/"data/pilot/editorial-delta-v1.json")
+    args=p.parse_args()
+    delta=json.loads(args.delta.read_text())
+    base=json.loads(args.previous.read_text())
     old={e["draft_id"] for e in base["edits"]}
     probes=defaultdict(list)
     skipped=0
@@ -21,7 +25,7 @@ def main():
         if e["draft_id"] in old:continue
         for c in e["constructions"]:
             s=c["latin"]
-            if "+" in s or "..." in s:skipped+=1;continue
+            if "+" in s or "..." in s or "/" in s:skipped+=1;continue
             probes[key(e["lemma"])].append((e["draft_id"],s,tokens(s)))
     targets={key(json.loads(l)["lemma"]) for l in (ROOT/"data/pilot/draft-v0.jsonl").read_text().splitlines() if l.strip()}
     hits=set();entries=Counter();citations=Counter();seen=set()
