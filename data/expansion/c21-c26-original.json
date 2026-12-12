@@ -389,5 +389,57 @@
       "surface": "ossa",
       "id": "l07-c-034"
     }
+  ],
+  "context_probes": [
+    {
+      "lemma": "os",
+      "context": "lingua in ore movetur",
+      "id": "l07-c-033"
+    },
+    {
+      "lemma": "os",
+      "context": "os fractum dolet",
+      "id": "l07-c-034"
+    },
+    {
+      "lemma": "populus",
+      "context": "senatus et populus",
+      "id": "l07-a-053"
+    },
+    {
+      "lemma": "populus",
+      "context": "arbor iuxta viam stat",
+      "id": "l07-a-102"
+    },
+    {
+      "lemma": "occido",
+      "context": "luna occidit",
+      "id": "l07-b-013"
+    },
+    {
+      "lemma": "occido",
+      "context": "militem occidit",
+      "id": "l07-b-014"
+    },
+    {
+      "lemma": "os",
+      "context": "os vulneratum est",
+      "id": "l07-c-034"
+    },
+    {
+      "lemma": "populus",
+      "context": "populus in foro congregatur",
+      "id": "l07-a-053"
+    },
+    {
+      "lemma": "occido",
+      "context": "occidit ad vesperum",
+      "id": "l07-b-013"
+    },
+    {
+      "lemma": "occido",
+      "context": "occidit praedonem",
+      "id": "l07-b-014"
+    }
   ]
 }

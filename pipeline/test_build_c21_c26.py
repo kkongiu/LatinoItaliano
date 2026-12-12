@@ -9,6 +9,8 @@ class Tests(unittest.TestCase):
             self.assertTrue(all(x["retrieved"] for x in r["fixes"]))
             self.assertTrue(all(x["retrieved"] for x in r["morphology_probes"]))
             self.assertEqual(r["verified_senses"],0)
+            self.assertEqual(len(r["context_probes"]),10)
+            self.assertTrue(all(x["all_retained"] for x in r["context_probes"]))
             with self.assertRaises(FileExistsError):build(p)
     def test_context_retains_candidates(self):
         c=[{"draft_id":"a","order":1},{"draft_id":"b","order":1}]

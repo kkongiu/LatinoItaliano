@@ -79,6 +79,9 @@ class DictionaryScreen extends StatefulWidget{
 }
 class _DictionaryScreenState extends State<DictionaryScreen>{
   final controller=TextEditingController();
+  final contextController=TextEditingController();
+  int contextSerial=0;
+  List<Map<String,Object?>> contextHints=[];
   List<SearchHit> hits=[];
   SearchHit? selected;
   List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[];
@@ -108,7 +111,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     final data=await widget.repo.suggestions(h.id,profile);
     if(mounted&&selected?.id==h.id&&widget.profile==profile)setState(()=>suggestions=data);
   }
-  @override void dispose(){debounce?.cancel();controller.dispose();detailsScroll.dispose();super.dispose();}
+  @override void dispose(){debounce?.cancel();controller.dispose();contextController.dispose();detailsScroll.dispose();super.dispose();}
   void changed(String _){debounce?.cancel();querySerial++;debounce=Timer(const Duration(milliseconds:160),search);}
   Future<void> search() async {
     debounce?.cancel();
@@ -125,7 +128,8 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    ++contextSerial;contextController.clear();
+    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];contextHints=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
       final notes=await widget.repo.annotations(h.id);
@@ -137,6 +141,12 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
+  }
+  Future<void> updateContext(String value) async {
+    final h=selected;if(h==null)return;
+    final seq=++contextSerial;
+    final rows=await widget.repo.contextSuggestions(h.id,value);
+    if(mounted&&seq==contextSerial&&selected?.id==h.id)setState(()=>contextHints=rows);
   }
   Future<void> toggle() async{
     final h=selected;if(h==null)return;
@@ -237,6 +247,11 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
         OutlinedButton(onPressed:focusIndex>0?()=>setState(()=>focusIndex--):null,child:const Text('Precedente')),
         Text((focusIndex+1).toString()+' di '+all.length.toString()),
         OutlinedButton(onPressed:focusIndex<all.length-1?()=>setState(()=>focusIndex++):null,child:const Text('Successiva')),
+      ]),
+      ExpansionTile(title:const Text('Contesto facoltativo (sperimentale)'),children:[
+        TextField(controller:contextController,onChanged:updateContext,decoration:const InputDecoration(labelText:'Parole latine del contesto')),
+        const Text('Indizi lessicali, non traduzione automatica. Tutte le accezioni restano disponibili.'),
+        for(final hint in contextHints)ListTile(contentPadding:EdgeInsets.zero,title:Text(hint['text'] as String)),
       ]),
       if(annotations.isNotEmpty)...[
         const Text('Note redazionali (bozza)',style:TextStyle(fontWeight:FontWeight.bold)),

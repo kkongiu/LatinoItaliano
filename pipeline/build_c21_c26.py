@@ -63,8 +63,8 @@ def generate(spec,ts):
 def rank_context(candidates,rules,context):
     import re
     ws={key(x) for x in re.findall(r"[^\W\d_]+",context)}
-    scores={(r["id"],r["order"]):len(ws&set(r["cues"])) for r in rules}
-    return sorted(candidates,key=lambda t:(-scores.get((t["draft_id"],t["order"]),0),t["draft_id"],t["order"]))
+    scores={(r["id"],r["order"]):len(ws&{key(c) for c in r["cues"]}) for r in rules}
+    return sorted(candidates,key=lambda t:-scores.get((t["draft_id"],t["order"]),0))
 def build(output):
     if output.exists():raise FileExistsError(output)
     output.parent.mkdir(parents=True,exist_ok=True)
@@ -117,13 +117,18 @@ def build(output):
             probes=spec["morphology_probes"]
             results=[{"surface":p["surface"],"id":p["id"],"retrieved":p["id"] in retrieve(p["surface"])} for p in probes]
             fixes=[{"surface":s,"id":i,"retrieved":i in retrieve(s)} for s,i in (("partes","l07-a-069"),("fortissimi","draft-071"),("portu","l07-f-042"))]
+            context_results=[]
+            for probe in spec["context_probes"]:
+                c=[t for t in ts.values() if t["search_key"]==key(probe["lemma"])]
+                ranked=rank_context(c,spec["ranking_rules"],probe["context"])
+                context_results.append({"lemma":probe["lemma"],"context":probe["context"],"expected":probe["id"],"first":ranked[0]["draft_id"],"matched":ranked[0]["draft_id"]==probe["id"],"all_retained":len(ranked)==len(c)})
             assert tasks(db)==ts and not db.execute("SELECT count(*) FROM source_document").fetchone()[0]
             assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok" and not db.execute("PRAGMA foreign_key_check").fetchall()
             count=lambda t:db.execute("SELECT count(*) FROM "+t).fetchone()[0]
             report={"keys":len({t["search_key"] for t in ts.values()}),"identities":len(ids),"senses":len(ts),"forms":count("form"),
                 "new_form_analyses":len(forms),"paradigms":len(spec["paradigms"]),"legacy_entry_ids_preserved":len(oldids),
                 "review_notes":count("demo_editorial_note"),"locution_associations":count("demo_locution"),
-                "context_cues":count("demo_context_cue"),"fixes":fixes,"morphology_probes":results,
+                "context_cues":count("demo_context_cue"),"fixes":fixes,"morphology_probes":results,"context_probes":context_results,
                 "verified_senses":0,"status":"DEMONSTRATION_ONLY"}
             db.commit()
         assert not audit(base)["release_ready"]
