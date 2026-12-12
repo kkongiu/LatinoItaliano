@@ -1,0 +1,24 @@
+name: Editorial v3 pilot completeness
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_editorial_v1.py'
+      - 'pipeline/test_editorial_v3.py'
+      - 'pipeline/check_editorial_v2_probes.py'
+      - 'data/pilot/editorial-delta-v3.json'
+      - '.github/workflows/editorial-v3.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p 'test_editorial_v*.py' -v
+      - run: python3 pipeline/build_editorial_v1.py --delta data/pilot/editorial-delta-v3.json --db build/editorial-v3.sqlite
+      - run: python3 pipeline/release_audit.py --db build/editorial-v3.sqlite --expect-blocked
+      - run: python3 pipeline/check_editorial_v2_probes.py --delta data/pilot/editorial-delta-v3.json --previous data/pilot/editorial-delta-v2.json
