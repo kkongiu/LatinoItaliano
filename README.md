@@ -10,7 +10,7 @@ Repository pubblico, progetto educativo gratuito e non commerciale (source-avail
 
 ## Visione
 
-Il Castiglioni–Mariotti (IL) è il riferimento qualitativo, non una fonte da riprodurre o estrarre. Il progetto mira a costruire un lessico originale e documentato utilizzando fonti legittimamente riutilizzabili, con una struttura delle accezioni utile a chi traduce.
+Il progetto mira a costruire un lessico originale e documentato utilizzando fonti legittimamente riutilizzabili, con una struttura delle accezioni utile a chi traduce.
 
 ## Requisiti
 
