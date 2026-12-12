@@ -3,7 +3,7 @@
 Sostituisce la roadmap preliminare L01–L07. La issue #1 resta il punto di partenza L01; i suoi compiti di acquisizione e misurazione confluiscono in L02–L03. Nessuna milestone dichiarata completata.
 
 ## Vincoli
-Tablet Android e iPad; Flutter/Dart, SQLite locale, pipeline Python; primo avvio offline dopo installazione; nessun account o servizio necessario; niente traduzione automatica delle versioni. Castiglioni–Mariotti come riferimento qualitativo, non fonte da copiare. Accessibilità DSA/ADHD integrata fin dall'inizio. Nessuna modalità verifica restrittiva, PIN, blocco di app o disabilitazione forzata delle funzioni; eventuale vista essenziale liberamente reversibile, tutti gli strumenti disponibili. Le regole di uso scolastico restano alla scuola.
+Tablet Android e iPad; Flutter/Dart, SQLite locale, pipeline Python; primo avvio offline dopo installazione; nessun account o servizio necessario; niente traduzione automatica delle versioni. Accessibilità DSA/ADHD integrata fin dall'inizio. Nessuna modalità verifica restrittiva, PIN, blocco di app o disabilitazione forzata delle funzioni; eventuale vista essenziale liberamente reversibile, tutti gli strumenti disponibili. Le regole di uso scolastico restano alla scuola.
 
 | ID | Lavoro | Criterio di completamento |
 |---|---|---|
