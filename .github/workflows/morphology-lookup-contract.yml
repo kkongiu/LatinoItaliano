@@ -1,0 +1,19 @@
+name: Offline morphology lookup contract
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/morphology_lookup_contract.py'
+      - 'pipeline/test_morphology_lookup_contract.py'
+      - '.github/workflows/morphology-lookup-contract.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_morphology_lookup_contract.py -v
