@@ -1,0 +1,19 @@
+name: Pilot sense evidence review
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/review_pilot_senses.py'
+      - 'data/audit/pilot-sense-review.json'
+      - '.github/workflows/pilot-sense-evidence.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/review_pilot_senses.py --report reports/local/pilot-sense-evidence.json
