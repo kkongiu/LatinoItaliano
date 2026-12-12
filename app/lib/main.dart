@@ -1,7 +1,5 @@
 import 'dart:async';
-import 'dart:io';
-import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:sqflite/sqflite.dart' as sqflite;
+import 'storage_native.dart' if (dart.library.js_interop) 'storage_web.dart' as storage;
 import 'package:flutter/material.dart';
 import 'repository.dart';
 import 'search.dart';
@@ -9,19 +7,8 @@ import 'learning_tools.dart';
 
 Future<void> main(List<String> args) async {
   WidgetsFlutterBinding.ensureInitialized();
-  if (Platform.isLinux) {
-    sqfliteFfiInit();
-    sqflite.databaseFactory=databaseFactoryFfi;
-    final home=Platform.environment['HOME'];
-    final xdg=Platform.environment['XDG_DATA_HOME'];
-    if (home==null && (xdg==null || xdg.isEmpty)) {
-      throw StateError('HOME/XDG_DATA_HOME missing');
-    }
-    final root=(xdg!=null&&xdg.isNotEmpty?xdg:home!+'/.local/share')+'/latinoitaliano';
-    await Directory(root).create(recursive:true);
-    await databaseFactoryFfi.setDatabasesPath(root);
-  }
-  if (args.contains('--smoke-test')) {
+  await storage.initialize();
+  if (args.contains('--smoke-test')||storage.browserSmoke) {
     final repo=await DictionaryRepository.open();
     try {
       final results=await repo.search('praefuit');
@@ -30,9 +17,12 @@ Future<void> main(List<String> args) async {
       if(!(await repo.locutions(entry.id)).any((n)=>n['latin']=='Dux militibus imperat ut proficiscantur.')) throw StateError('Example missing');
       await repo.save('smoke','ok');
       if((await repo.settings())['smoke']!='ok') throw StateError('Preferences failed');
-      stdout.writeln('LINUX_SMOKE_OK');
+      final g=(await repo.search('gero')).firstWhere((h)=>h.lemma=='gero');
+      if(!(await repo.classicalExamples(g.id)).any((e)=>e['author']=='Cesare'))throw StateError('Classical example missing');
+      if((await repo.search('familia')).isEmpty)throw StateError('Expanded vocabulary missing');
+      if(storage.browserSmoke) debugPrint('PWA_SMOKE_OK');
     } finally {await repo.prefs.close();await repo.db.close();}
-    exit(0);
+    if(!storage.browserSmoke)storage.finishNativeSmoke();
   }
   runApp(const LatinoApp());
 }
@@ -317,7 +307,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
       return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
-        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1593 lemmi · bozze non validate'))),
+        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 3807 lemmi · bozze non validate'))),
         if(settingsOpen)Flexible(flex:2,child:SingleChildScrollView(child:settings())),
         if(!wide&&showDetail)Align(alignment:Alignment.centerLeft,child:TextButton.icon(onPressed:()=>setState(()=>showDetail=false),icon:const Icon(Icons.arrow_back),label:const Text('Torna alla ricerca'))),
         Expanded(flex:3,child:wide?Row(children:[

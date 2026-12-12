@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#315c73">
+  <meta name="description" content="Vocabolario latino-italiano offline, prototipo didattico non validato.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <title>LatinoItaliano</title>
+  <style>body{margin:0;background:#f6f7f8;font-family:system-ui,sans-serif}#offline-status{position:fixed;z-index:10000;bottom:env(safe-area-inset-bottom,0px);left:0;right:0;background:#315c73;color:white;padding:8px 14px;font-size:13px;text-align:center;pointer-events:none}#offline-status[hidden]{display:none}</style>
+</head>
+<body>
+  <div id="offline-status" role="status">Preparazione dei contenuti offline…</div>
+  <script>
+    const status=document.getElementById('offline-status');
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('offline-sw.js',{scope:'./'}).then(async registration=>{
+        await navigator.serviceWorker.ready;
+        status.textContent='Vocabolario salvato per uso offline';
+        status.dataset.ready='true';
+        setTimeout(()=>status.hidden=true,4500);
+        const update=()=>{if(registration.waiting&&navigator.serviceWorker.controller){status.hidden=false;status.textContent='Aggiornamento disponibile: chiudi tutte le finestre e riapri LatinoItaliano.';}};
+        registration.addEventListener('updatefound',()=>registration.installing?.addEventListener('statechange',update));
+        update();
+      }).catch(()=>{status.textContent='Salvataggio offline non riuscito. Riprova con una connessione attiva.';});
+    } else {status.textContent='Offline non supportato da questo browser.';}
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body></html>

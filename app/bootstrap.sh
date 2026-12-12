@@ -13,4 +13,7 @@ rm -f "$dest/test/widget_test.dart"
 mkdir -p "$dest/test" "$dest/assets"
 cp -R app/test/. "$dest/test/"
 python3 pipeline/build_b067.py --db "$dest/assets/learning-demo.sqlite"
+if [ -d "$dest/web" ]; then
+  cp -R app/web/. "$dest/web/"
+fi
 echo "Local prototype created at $dest; source data explicitly DEMONSTRATION_ONLY"

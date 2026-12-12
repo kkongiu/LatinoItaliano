@@ -60,7 +60,7 @@ void main(){
     expect((await repo.allForms(h.id)).any((f)=>f['surface']=='ferunt'),isTrue);
   });
   test('expanded original demo and three morphology fixes',() async{
-    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1593);
+    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],3807);
     for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
     }

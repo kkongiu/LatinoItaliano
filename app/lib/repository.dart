@@ -1,5 +1,4 @@
-import 'dart:io';
-import 'package:flutter/services.dart';
+import 'storage_native.dart' if (dart.library.js_interop) 'storage_web.dart' as storage;
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 import 'search.dart';
@@ -10,14 +9,7 @@ class DictionaryRepository {
   DictionaryRepository(this.db,this.prefs);
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
-    await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-b067.sqlite');
-    if(!await File(path).exists()) {
-      final bytes=await rootBundle.load('assets/learning-demo.sqlite');
-      final tmp=File('$path.tmp');
-      await tmp.writeAsBytes(bytes.buffer.asUint8List(bytes.offsetInBytes,bytes.lengthInBytes),flush:true);
-      await tmp.rename(path);
-    }
+    final path=await storage.prepareDictionary(root,'latinoitaliano-b068.sqlite');
     final db=await openDatabase(path,readOnly:true);
     final meta=await db.query('build_metadata',where:'key=?',whereArgs:['release_status']);
     if(meta.isEmpty || meta.first['value']!='DEMONSTRATION_ONLY') {

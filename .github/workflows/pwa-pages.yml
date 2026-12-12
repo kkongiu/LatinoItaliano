@@ -1,0 +1,87 @@
+name: PWA offline - GitHub Pages
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'app/**'
+      - 'pipeline/**'
+      - 'data/expansion/**'
+      - '.github/workflows/pwa-pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: latinoitaliano-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - name: Build same Flutter app for the web
+        working-directory: build/flutter_app
+        run: |
+          flutter pub get
+          flutter test
+          dart run sqflite_common_ffi_web:setup
+          flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
+      - name: Package offline assets and mandatory notices
+        run: |
+          mkdir -p build/site/LatinoItaliano
+          cp -a build/flutter_app/build/web/. build/site/LatinoItaliano/
+          cp LICENSE DATA_LICENSES.md THIRD_PARTY_NOTICES.md LICENSES/CC-BY-NC-SA-4.0.txt build/site/LatinoItaliano/
+          python3 app/finalize_pwa.py build/site/LatinoItaliano
+          touch build/site/LatinoItaliano/.nojekyll
+          python3 - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          with sqlite3.connect(Path('build/site/LatinoItaliano/assets/assets/learning-demo.sqlite').resolve().as_uri()+'?mode=ro',uri=True) as db:
+              assert db.execute('SELECT count(*) FROM source_document').fetchone()==(0,)
+              assert db.execute('SELECT value FROM build_metadata WHERE key=?',('release_status',)).fetchone()==('DEMONSTRATION_ONLY',)
+              assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
+              assert db.execute('SELECT count(DISTINCT search_key) FROM entry').fetchone()==(3807,)
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Browser and offline restart tests
+        run: |
+          mkdir -p build/browser-tests
+          cp app/pwa-smoke.cjs build/browser-tests/
+          cd build/browser-tests
+          npm install --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+          python3 -m http.server 8765 --directory ../site > /tmp/latino-pwa-http.log 2>&1 &
+          node pwa-smoke.cjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site/LatinoItaliano
+      - uses: actions/upload-artifact@v4
+        with:
+          name: latinoitaliano-pwa-testing
+          path: build/site/LatinoItaliano
+          retention-days: 7
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Publish tested prototype
+        id: deployment
+        uses: actions/deploy-pages@v4
