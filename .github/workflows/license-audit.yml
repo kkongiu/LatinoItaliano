@@ -1,0 +1,29 @@
+name: Data license metadata gate
+on:
+  push:
+    paths:
+      - 'pipeline/license_audit.py'
+      - 'pipeline/test_license_audit.py'
+      - 'data/licenses/**'
+      - 'LICENSE'
+      - 'LICENSES/**'
+      - '.github/workflows/license-audit.yml'
+  pull_request:
+    paths:
+      - 'pipeline/license_audit.py'
+      - 'pipeline/test_license_audit.py'
+      - 'data/licenses/**'
+      - 'LICENSE'
+      - 'LICENSES/**'
+      - '.github/workflows/license-audit.yml'
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_license_audit.py -v
