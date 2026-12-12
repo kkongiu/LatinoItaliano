@@ -1,0 +1,33 @@
+name: B074.1 Marian translation pilot
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/b074_pilot.py'
+      - '.github/workflows/b074-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install rdflib==7.1.4 transformers==4.51.3 sentencepiece==0.2.0 sacremoses==0.1.1 huggingface-hub==0.30.2
+      - run: python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python pipeline/b073_evidence.py --out build/b073
+      - run: python pipeline/b074_translation.py --source build/b073/ls.sqlite --output build/b073/translation.sqlite --report build/b073/b074-report.json
+      - run: huggingface-cli download Helsinki-NLP/opus-mt-en-it --local-dir build/model --include '*.json' '*.spm' '*.bin' '*.txt'
+      - run: python pipeline/b074_pilot.py --db build/b073/translation.sqlite --model build/model --limit 1000 --report build/b073/pilot-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b074-pilot-aggregate-report
+          path: build/b073/pilot-report.json
+          if-no-files-found: error
+          retention-days: 14
