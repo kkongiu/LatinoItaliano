@@ -17,4 +17,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s pipeline -p test_whitaker_features.py -v
-      - run: python3 pipeline/benchmark_whitaker_features.py
+      - run: python3 pipeline/benchmark_whitaker_features.py --adapter v1
+      - run: python3 pipeline/benchmark_whitaker_features.py --adapter v2
