@@ -20,6 +20,13 @@ void main(){
   });
   tearDown(() async {await prefs.close();});
   tearDownAll(() async {await dictionary.close();});
+  test('biennio: frequent pronouns and sum forms retain alternatives',() async{
+    for(final item in {'cuius':'qui','eius':'is','id':'is','esset':'sum','esse':'sum','amaret':'amo'}.entries){
+      expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
+    }
+    final h=(await repo.search('cuius')).where((h)=>h.lemma=='qui'&&h.tier==1);
+    expect(h.length,2);
+  });
   test('expanded morphology and paradigm listing',() async{
     for(final item in {'aquarum':'aqua','ferunt':'fero','potuerunt':'possum','capiunt':'capio'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);

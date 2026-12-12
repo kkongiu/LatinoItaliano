@@ -1,0 +1,132 @@
+[
+  {
+    "surface": "cuius",
+    "id": "draft-075",
+    "code": "PRO;M;GEN;SG"
+  },
+  {
+    "surface": "quae",
+    "id": "draft-075",
+    "code": "PRO;F;NOM;SG"
+  },
+  {
+    "surface": "eius",
+    "id": "draft-081",
+    "code": "PRO;N;GEN;SG"
+  },
+  {
+    "surface": "id",
+    "id": "draft-081",
+    "code": "PRO;N;ACC;SG"
+  },
+  {
+    "surface": "hoc",
+    "id": "draft-078",
+    "code": "PRO;N;ABL;SG"
+  },
+  {
+    "surface": "quibus",
+    "id": "draft-075",
+    "code": "PRO;F;DAT;PL"
+  },
+  {
+    "surface": "esse",
+    "id": "draft-013",
+    "code": "V;INF;PRES;ACT"
+  },
+  {
+    "surface": "esset",
+    "id": "draft-013",
+    "code": "V;SUB;IMPF;ACT;3;SG"
+  },
+  {
+    "surface": "erat",
+    "id": "draft-013",
+    "code": "V;IND;IMPF;ACT;3;SG"
+  },
+  {
+    "surface": "sit",
+    "id": "draft-013",
+    "code": "V;SUB;PRES;ACT;3;SG"
+  },
+  {
+    "surface": "futurum",
+    "id": "draft-013",
+    "code": "V;PART;FUT;ACT;N;NOM;SG"
+  },
+  {
+    "surface": "omnium",
+    "id": "draft-064",
+    "code": "ADJ;POS;M;GEN;PL"
+  },
+  {
+    "surface": "me",
+    "id": "draft-084",
+    "code": "PRO;PERSONAL;ACC;SG"
+  },
+  {
+    "surface": "sibi",
+    "id": "draft-086",
+    "code": "PRO;PERSONAL;DAT;SG"
+  },
+  {
+    "surface": "amaret",
+    "id": "l07-a-001",
+    "code": "V;SUB;IMPF;ACT;3;SG"
+  },
+  {
+    "surface": "amabamus",
+    "id": "l07-a-001",
+    "code": "V;IND;IMPF;ACT;1;PL"
+  },
+  {
+    "surface": "amaverat",
+    "id": "l07-a-001",
+    "code": "V;IND;PLUP;ACT;3;SG"
+  },
+  {
+    "surface": "amatur",
+    "id": "l07-a-001",
+    "code": "V;IND;PRES;PASS;3;SG"
+  },
+  {
+    "surface": "legant",
+    "id": "l07-a-016",
+    "code": "V;SUB;PRES;ACT;3;PL"
+  },
+  {
+    "surface": "legant",
+    "id": "l07-a-101",
+    "code": "V;IND;PRES;ACT;3;PL"
+  },
+  {
+    "surface": "leguntur",
+    "id": "l07-a-016",
+    "code": "V;IND;PRES;PASS;3;PL"
+  },
+  {
+    "surface": "militem",
+    "id": "draft-038",
+    "code": "N;ACC;SG"
+  },
+  {
+    "surface": "hominum",
+    "id": "l07-a-055",
+    "code": "N;GEN;PL"
+  },
+  {
+    "surface": "civitatis",
+    "id": "draft-041",
+    "code": "N;GEN;SG"
+  },
+  {
+    "surface": "animalia",
+    "id": "l07-f-077",
+    "code": "N;NOM;PL"
+  },
+  {
+    "surface": "posset",
+    "id": "draft-014",
+    "code": "V;SUB;IMPF;ACT;3;SG"
+  }
+]

@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-c32.sqlite');
+    final path=p.join(root,'learning-demo-b03.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');

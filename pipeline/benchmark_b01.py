@@ -13,8 +13,8 @@ SPEC=ROOT/"data/audit/b01-biennio-proxy.json"
 PREFIX="https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/"
 def git_blob(data):
     return hashlib.sha1(b"blob "+str(len(data)).encode()+b"\x00"+data).hexdigest()
-def samples(folder):
-    spec=json.loads(SPEC.read_text());out={};meta={}
+def samples(folder,spec_path=SPEC):
+    spec=json.loads(spec_path.read_text());out={};meta={}
     for s in spec["sources"]:
         p=folder/(s["id"]+".xml");url=PREFIX+s["path"]
         fetch(url,p)

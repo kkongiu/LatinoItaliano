@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "status": "new_classical_proxy_not_school_gold",
+  "window": 250,
+  "sources": [
+    {
+      "id": "nepote-02",
+      "path": "phi0588/abo002/phi0588.abo002.perseus-lat2.xml",
+      "git_blob_sha1": "ed67369e2fdba8a7ec371d9870469b291d270c76",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-03",
+      "path": "phi0588/abo003/phi0588.abo003.perseus-lat2.xml",
+      "git_blob_sha1": "c4feb0cf9c0fdb6323448f4b2de3bb6c7e880004",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-04",
+      "path": "phi0588/abo004/phi0588.abo004.perseus-lat2.xml",
+      "git_blob_sha1": "b01852f8b21b7a3259e008f7a5f9e87865775609",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-05",
+      "path": "phi0588/abo005/phi0588.abo005.perseus-lat2.xml",
+      "git_blob_sha1": "3221c95435557eff3ba7664eb1643c0b251e5154",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-06",
+      "path": "phi0588/abo006/phi0588.abo006.perseus-lat2.xml",
+      "git_blob_sha1": "89abacfe21e0ee999cb0fd60ee0790efa69563f1",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-07",
+      "path": "phi0588/abo007/phi0588.abo007.perseus-lat2.xml",
+      "git_blob_sha1": "88b6a84b77ab816c8487983ce1dfa1c98d6d8be5",
+      "offsets": [
+        0
+      ]
+    }
+  ]
+}
