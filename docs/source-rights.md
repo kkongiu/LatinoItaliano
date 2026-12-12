@@ -11,3 +11,6 @@ Queste verifiche documentali permettono lo sviluppo di importatori; non sono par
 | Castiglioni–Mariotti | riferimento qualitativo | Nessuna estrazione o riproduzione del database proprietario. |
 
 Il rilascio del vocabolario finale resta subordinato a revisione filologica e verifica delle attribuzioni dei singoli contenuti. In particolare, non è ancora stabilito quale parte delle definizioni italiane sarà originale o derivata.
+
+## Politica approvata il 12 dicembre 2026
+La scelta di licenza non è più aperta per i contributi originali: [DATA_LICENSES.md](../DATA_LICENSES.md) e [legal-compliance.md](legal-compliance.md) prevalgono sulle proposte precedenti. Nessuna approvazione automatica dei dati. Registro snapshot [source-registry.json](../data/licenses/source-registry.json); tutte le fonti sono pending inizialmente. Separare BY-SA e BY-NC-SA, preservare attribuzioni e licenze specifiche; non imporre NC sui materiali BY-SA. LEMLAT resta separato; LatinWordNet dati e codice hanno condizioni distinte. Verificare anche la specifica provenienza di MultiWordNet e dei formari Zenodo.

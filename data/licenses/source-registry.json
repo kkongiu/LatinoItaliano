@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "key": "perseus-ls",
+      "license": "CC-BY-SA-4.0",
+      "lane": "sa",
+      "url": "https://github.com/PerseusDL/lexica",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "kaikki-it",
+      "license": "CC-BY-SA-4.0",
+      "lane": "sa",
+      "url": "https://kaikki.org/itwiktionary/Latino/index.html",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "latinwordnet",
+      "license": "CC-BY-SA-4.0",
+      "lane": "sa",
+      "url": "https://github.com/gfranzini/latinwordnet",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "multiwordnet-it",
+      "license": "CC-BY-3.0",
+      "lane": "by",
+      "url": "https://nlplab.fbk.eu/tools-and-resources/lexical-resources-and-corpora/multiwordnet",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "lemlat",
+      "license": "CC-BY-NC-SA-4.0",
+      "lane": "nc-sa",
+      "url": "https://github.com/CIRCSE/LEMLAT3",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "whitaker-data",
+      "license": "LicenseRef-Whitaker",
+      "lane": "permissive",
+      "url": "https://github.com/mk270/whitakers-words",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "calonghi-1896",
+      "license": "LicenseRef-Pending",
+      "lane": "historical",
+      "url": "https://archive.org/details/dizionariolatino02geor",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "calonghi-1898",
+      "license": "LicenseRef-Pending",
+      "lane": "historical",
+      "url": "https://archive.org/details/dizionariolatino00calouoft",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "calonghi-rivoire",
+      "license": "LicenseRef-Pending",
+      "lane": "historical",
+      "url": "https://archive.org/details/dizionarioitalia00calo",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "vallauri",
+      "license": "LicenseRef-Pending",
+      "lane": "historical",
+      "url": "https://www.mori.bz.it/vallauri.html",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "forcellini",
+      "license": "LicenseRef-Pending",
+      "lane": "historical",
+      "url": "https://latin-dict.github.io/dictionaries/Forcellini.html",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "zenodo-forms",
+      "license": "LicenseRef-Pending",
+      "lane": "sa",
+      "url": "https://zenodo.org/",
+      "status": "pending",
+      "approved_snapshots": []
+    },
+    {
+      "key": "original-editorial",
+      "license": "CC-BY-NC-SA-4.0",
+      "lane": "nc-sa",
+      "url": "https://github.com/kkongiu/LatinoItaliano",
+      "status": "pending",
+      "approved_snapshots": []
+    }
+  ],
+  "note": "Pending means no release approval, even for original editorial snapshots; exact evidence and review required."
+}

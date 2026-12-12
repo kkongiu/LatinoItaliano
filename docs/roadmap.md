@@ -34,3 +34,6 @@ Vedi [profili didattici](educational-profiles.md). Integrare in L04 metadati did
 
 ## Gate e parallelismo
 L01–L03 prima della scelta delle fonti. L04–L06 prima dell'estensione L07. L11 e prototipo accessibile L12–L13 possono partire dopo L04 con fixture chiaramente dimostrative, in parallelo al lessico. L08–L10 e L07 possono avanzare per lotti. Nessuna release definitiva prima della validazione linguistica, dei test di accessibilità, offline e di distribuzione. Ogni milestone: commit, test eseguiti e risultati effettivi, limiti, eventuali blocker, issue aggiornata. Non inventare metriche o risultati di test.
+
+## Priorità e licenze — 12 dicembre 2026
+Completare database L01–L07 e funzioni base L08–L19, con L20 v1.0 prima della rete neurale (eventuale v1.1). N01–N11 sospese. Estendere L10 a corpus bilingue interno di brani classici con provenienza e traduzioni legittime, senza traduzione automatica nell'app. Politica multilicenza in [legal-compliance.md](legal-compliance.md), [DATA_LICENSES.md](../DATA_LICENSES.md): separazione giuridica e tecnica, gate prima di confezionare i dati, niente monetizzazione; diritti di terzi non modificati.

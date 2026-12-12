@@ -4,6 +4,10 @@ Vocabolario digitale latino–italiano indipendente, destinato allo studio licea
 
 Avvio: 11 dicembre 2026 (Europe/Rome).
 
+## Licenza e finalità (12 dicembre 2026)
+
+Repository pubblico, progetto educativo gratuito e non commerciale (source-available, non licenza OSI open source). Il software originale è concesso sotto [PolyForm Noncommercial 1.0.0](LICENSE); i contenuti originali sotto CC BY-NC-SA 4.0 nei limiti dei diritti detenuti. I materiali di terzi conservano le proprie licenze, incluse eventuali facoltà commerciali; i dati storici di pubblico dominio non vengono relicenziati. Vedi [politica dati](DATA_LICENSES.md), [attribuzioni](THIRD_PARTY_NOTICES.md) e [conformità](docs/legal-compliance.md). Nessun dump o DB di staging è autorizzato alla redistribuzione. Niente pubblicità, abbonamenti o monetizzazione.
+
 ## Visione
 
 Il Castiglioni–Mariotti (IL) è il riferimento qualitativo, non una fonte da riprodurre o estrarre. Il progetto mira a costruire un lessico originale e documentato utilizzando fonti legittimamente riutilizzabili, con una struttura delle accezioni utile a chi traduce.
