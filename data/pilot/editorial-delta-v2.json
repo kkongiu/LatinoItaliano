@@ -1,0 +1,956 @@
+{
+  "version": 2,
+  "base": "data/pilot/draft-v0.jsonl",
+  "status": "proposed_pending_independent_review",
+  "sources": {
+    "syntax": {
+      "url": "https://grammars.alpheios.net/allen-greenough/subordinate-clauses.htm",
+      "work": "Allen & Greenough (1903), New Latin Grammar, §§531, 537, 545–549"
+    },
+    "dative": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/dative",
+      "work": "Allen & Greenough, §§373, 382"
+    },
+    "reflex": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/reflexive-pronouns",
+      "work": "Allen & Greenough, §§299–300"
+    },
+    "indef": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/indefinite-pronouns",
+      "work": "Allen & Greenough, §310"
+    },
+    "prep": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/uses-prepositions",
+      "work": "Allen & Greenough, §221"
+    },
+    "abl": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/ablative",
+      "work": "Allen & Greenough, ablative uses"
+    },
+    "domus": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/relations-space",
+      "work": "Allen & Greenough, §427"
+    },
+    "nolo": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/imperative",
+      "work": "Allen & Greenough, §450"
+    },
+    "fio": {
+      "url": "https://dcc.dickinson.edu/el/grammar/latin/irregular-verbs-f%C4%AB%C5%8D",
+      "work": "Allen & Greenough, irregular verb fio"
+    },
+    "video": {
+      "url": "https://alatius.com/ls/index.php?l=video",
+      "work": "Lewis & Short (1879), video, passive use"
+    },
+    "vis": {
+      "url": "https://dcc.dickinson.edu/latin-core-list1",
+      "work": "Dickinson College Commentaries, vis, paradigm"
+    },
+    "fides": {
+      "url": "https://www.alatius.com/ls/index.php?l=fidesque",
+      "work": "Lewis & Short (1879), fides, musical homonym"
+    },
+    "consilium": {
+      "url": "https://alatius.com/ls/index.php?l=consilium",
+      "work": "Lewis & Short (1879), consilium, consilium capere"
+    },
+    "pron": {
+      "url": "https://dcc.dickinson.edu/it/grammar/latin/relative-interrogative-and-indefinite-pronouns",
+      "work": "Allen & Greenough, relative/interrogative/indefinite pronouns"
+    },
+    "person": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/reflexive-pronouns",
+      "work": "Allen & Greenough, reflexive pronouns"
+    },
+    "pos": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/possessive-pronouns",
+      "work": "Allen & Greenough, possessive pronouns"
+    },
+    "ls-check": {
+      "url": "https://github.com/PerseusDL/lexica",
+      "work": "Lewis & Short (1879), consultazione del lemma corrispondente; locator da verificare nello snapshot",
+      "status": "candidate_reference"
+    }
+  },
+  "edits": [
+    {
+      "draft_id": "draft-005",
+      "lemma": "cum",
+      "source_refs": [
+        "prep",
+        "abl"
+      ],
+      "reason": "Distinguere compagnia da modo; il mezzo semplice si esprime normalmente con ablativo senza cum.",
+      "replacements": [
+        {
+          "order": 2,
+          "expected": "con il mezzo o modo indicato dal contesto",
+          "gloss": "con, secondo un certo modo o atteggiamento"
+        }
+      ],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "cum amico",
+          "italian": "con un amico",
+          "explanation": "Complemento di compagnia con ablativo."
+        },
+        {
+          "latin": "cum cura",
+          "italian": "con cura",
+          "explanation": "Indica il modo in cui si svolge l'azione."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-006",
+      "lemma": "cum",
+      "source_refs": [
+        "syntax"
+      ],
+      "reason": "Non classificare la congiunzione dal solo modo verbale.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "cum + indicativo",
+          "italian": "quando",
+          "explanation": "Può collocare un fatto nel tempo; il contesto determina la relazione."
+        },
+        {
+          "latin": "cum + congiuntivo",
+          "italian": "quando, poiché, sebbene",
+          "explanation": "Può introdurre circostanza narrativa, causa o concessione; con una concessiva è frequente tamen nella reggente."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-007",
+      "lemma": "ut",
+      "source_refs": [
+        "syntax"
+      ],
+      "reason": "Esplicitare la differenza tra finali e consecutive e le negazioni.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "ut + congiuntivo (finale)",
+          "italian": "affinché, per",
+          "explanation": "Esprime lo scopo; la negazione usuale è ne."
+        },
+        {
+          "latin": "ut + congiuntivo (consecutiva)",
+          "italian": "cosicché, tanto da",
+          "explanation": "Esprime una conseguenza; la negazione usuale è ut non."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-008",
+      "lemma": "peto",
+      "source_refs": [],
+      "reason": "Proposte dal precedente fascicolo per evitare di implicare il risultato; controllo semantico indipendente ancora richiesto.",
+      "replacements": [
+        {
+          "order": 1,
+          "expected": "dirigersi verso, raggiungere",
+          "gloss": "dirigersi verso, tendere a una meta"
+        },
+        {
+          "order": 2,
+          "expected": "assalire, mirare a",
+          "gloss": "assalire, attaccare; mirare a un bersaglio"
+        },
+        {
+          "order": 4,
+          "expected": "cercare di ottenere",
+          "gloss": "cercare di ottenere, procurarsi"
+        }
+      ],
+      "append": [],
+      "constructions": []
+    },
+    {
+      "draft_id": "draft-009",
+      "lemma": "virtus",
+      "source_refs": [],
+      "reason": "Proposta di accezione religiosa nel precedente fascicolo, da verificare indipendentemente.",
+      "replacements": [],
+      "append": [
+        "Virtù personificata, divinità romana"
+      ],
+      "constructions": []
+    },
+    {
+      "draft_id": "draft-011",
+      "lemma": "ius",
+      "source_refs": [],
+      "reason": "Distinguere diritto e giustizia, potere e sede del giudizio; mantenere i due ius separati.",
+      "replacements": [
+        {
+          "order": 4,
+          "expected": "giurisdizione",
+          "gloss": "giurisdizione, potere di giudicare"
+        }
+      ],
+      "append": [
+        "sede del giudizio, tribunale (in determinate locuzioni)"
+      ],
+      "constructions": [
+        {
+          "latin": "iure",
+          "italian": "a buon diritto",
+          "explanation": "Ablativo impiegato con valore avverbiale."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-013",
+      "lemma": "sum",
+      "source_refs": [
+        "dative"
+      ],
+      "reason": "Aggiungere costrutti frequenti di esse.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "mihi liber est",
+          "italian": "ho un libro",
+          "explanation": "Il possessore è al dativo; il bene posseduto è il soggetto."
+        },
+        {
+          "latin": "auxilio esse",
+          "italian": "essere di aiuto",
+          "explanation": "Dativo che indica la funzione o lo scopo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-020",
+      "lemma": "nolo",
+      "source_refs": [
+        "nolo"
+      ],
+      "reason": "Esplicitare il valore proibitivo dell'imperativo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "noli / nolite + infinito",
+          "italian": "non fare / non fate",
+          "explanation": "Costruzione frequente per esprimere un divieto."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-022",
+      "lemma": "fio",
+      "source_refs": [
+        "fio"
+      ],
+      "reason": "Collegare fio al passivo di facio senza confondere i significati autonomi.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "fio / factus sum",
+          "italian": "sono fatto, divento / sono stato fatto, sono diventato",
+          "explanation": "Il verbo ha anche valore passivo rispetto a facio."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-023",
+      "lemma": "facio",
+      "source_refs": [
+        "fio"
+      ],
+      "reason": "Rinvio reciproco tra facio e fio.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "facio → fio",
+          "italian": "fare → essere fatto",
+          "explanation": "Nel paradigma di facio non composto, fio fornisce il passivo del sistema del presente; factus sum il perfetto passivo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-030",
+      "lemma": "video",
+      "source_refs": [
+        "video"
+      ],
+      "reason": "Aggiungere un uso frequente del passivo.",
+      "replacements": [],
+      "append": [
+        "sembrare, apparire (nelle forme passive, videor)"
+      ],
+      "constructions": [
+        {
+          "latin": "videor + infinito",
+          "italian": "sembro",
+          "explanation": "Il soggetto latino può coincidere con quello dell'infinito."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-042",
+      "lemma": "domus",
+      "source_refs": [
+        "domus"
+      ],
+      "reason": "Registrare le forme locali, senza confondere locativo e genitivo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "domi",
+          "italian": "a casa",
+          "explanation": "Forma locativa."
+        },
+        {
+          "latin": "domum",
+          "italian": "verso casa, a casa",
+          "explanation": "Accusativo di moto a luogo."
+        },
+        {
+          "latin": "domo",
+          "italian": "da casa",
+          "explanation": "Ablativo di provenienza."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-046",
+      "lemma": "vis",
+      "source_refs": [
+        "vis"
+      ],
+      "reason": "Esporre forme singolari comuni e plurale; non inventare forme regolari.",
+      "replacements": [],
+      "append": [],
+      "paradigm": {
+        "expected": "vis; plurale vires, virium",
+        "value": "vis; acc. vim, abl. vi; pl. vires, virium"
+      },
+      "constructions": []
+    },
+    {
+      "draft_id": "draft-075",
+      "lemma": "qui",
+      "source_refs": [
+        "pron"
+      ],
+      "reason": "Evitare di assegnare il caso dal solo antecedente.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "qui, quae, quod",
+          "italian": "che, il quale",
+          "explanation": "Genere e numero dipendono dall'antecedente; il caso dipende dalla funzione nella relativa."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-077",
+      "lemma": "quis",
+      "source_refs": [
+        "indef",
+        "pron"
+      ],
+      "reason": "Precisare i contesti frequenti del pronome indefinito.",
+      "replacements": [
+        {
+          "order": 3,
+          "expected": "qualcuno, dopo certe particelle",
+          "gloss": "qualcuno, qualcosa (valore indefinito)"
+        }
+      ],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "si / nisi / ne / num + quis",
+          "italian": "qualcuno, qualcosa (valore indefinito; resa dipendente dalla frase)",
+          "explanation": "In queste combinazioni quis può essere indefinito; non assegnare automaticamente un valore interrogativo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-081",
+      "lemma": "is",
+      "source_refs": [
+        "reflex",
+        "pos"
+      ],
+      "reason": "Distinguere is dal possessivo riflessivo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "eius, eorum, earum",
+          "italian": "di lui, di lei, di loro",
+          "explanation": "Genitivo del dimostrativo; può indicare un possessore diverso dal soggetto."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-083",
+      "lemma": "suus",
+      "source_refs": [
+        "reflex"
+      ],
+      "reason": "Correggere la formulazione troppo generica e spiegare il riferimento.",
+      "replacements": [
+        {
+          "order": 2,
+          "expected": "dei soggetti cui si riferisce",
+          "gloss": "proprio del soggetto o della persona cui rinvia la costruzione riflessiva"
+        }
+      ],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "suus / eius",
+          "italian": "proprio / di lui o di lei",
+          "explanation": "Distinguere il possessivo riflessivo dal genitivo di is; il rinvio può dipendere anche da una subordinata."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-086",
+      "lemma": "se",
+      "source_refs": [
+        "reflex"
+      ],
+      "reason": "Esplicitare l'assenza del nominativo e l'identità delle forme nei due numeri.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "sui, sibi, se",
+          "italian": "di sé, a sé, sé",
+          "explanation": "Pronome riflessivo di terza persona senza nominativo; forme uguali al singolare e al plurale."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-087",
+      "lemma": "in",
+      "source_refs": [
+        "prep"
+      ],
+      "reason": "Separare i valori secondo il caso retto, preservando la polisemia.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "in + accusativo",
+          "italian": "verso, dentro, contro",
+          "explanation": "Moto verso un luogo o direzione anche figurata."
+        },
+        {
+          "latin": "in + ablativo",
+          "italian": "in, su, presso",
+          "explanation": "Stato in luogo o condizione; non implica di per sé movimento verso una meta."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-104",
+      "lemma": "consilium",
+      "source_refs": [
+        "consilium"
+      ],
+      "reason": "Registrare una locuzione importante senza traduzione letterale.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "consilium capere",
+          "italian": "prendere una decisione, elaborare un piano",
+          "explanation": "Il significato dipende dall'intera locuzione."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-001",
+      "lemma": "res",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Distinguere i valori istituzionali e militari delle locuzioni.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "res publica",
+          "italian": "repubblica, stato, affari pubblici",
+          "explanation": "Il valore dipende dall'epoca e dal contesto; non sempre indica la forma repubblicana."
+        },
+        {
+          "latin": "res militaris",
+          "italian": "attività militare, arte militare",
+          "explanation": "Locuzione settoriale, non traduzione letterale di res."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-002",
+      "lemma": "ago",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare due locuzioni scolastiche molto frequenti.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "gratias agere",
+          "italian": "ringraziare",
+          "explanation": "Costruzione con gratias all'accusativo; persona ringraziata al dativo."
+        },
+        {
+          "latin": "vitam agere",
+          "italian": "condurre la vita, vivere",
+          "explanation": "Il verbo indica lo svolgimento della vita."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-003",
+      "lemma": "fero",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Aggiungere uso passivo e locuzione con auxilium.",
+      "replacements": [],
+      "append": [
+        "essere detto, essere tramandato (forme passive)"
+      ],
+      "constructions": [
+        {
+          "latin": "auxilium ferre",
+          "italian": "portare aiuto, soccorrere",
+          "explanation": "Persona soccorsa normalmente al dativo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-004",
+      "lemma": "ratio",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare l'uso di ratio nelle locuzioni.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "rationem habere",
+          "italian": "tenere conto, avere riguardo",
+          "explanation": "Con il genitivo si specifica ciò di cui si tiene conto."
+        },
+        {
+          "latin": "rationem reddere",
+          "italian": "rendere conto, dare spiegazione",
+          "explanation": "Distinguere rendiconto materiale e spiegazione."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-010",
+      "lemma": "mos",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Rendere riconoscibile un costrutto comparativo di modo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "more maiorum",
+          "italian": "secondo il costume degli antenati",
+          "explanation": "Ablativo di modo con genitivo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-014",
+      "lemma": "possum",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Mostrare la costruzione con infinito.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "possum + infinito",
+          "italian": "posso, sono in grado di",
+          "explanation": "L'infinito esprime ciò che il soggetto può fare."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-015",
+      "lemma": "do",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Rendere esplicite due locuzioni frequenti.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "operam dare",
+          "italian": "dedicarsi, impegnarsi",
+          "explanation": "La persona o attività cui ci si dedica può essere espressa al dativo."
+        },
+        {
+          "latin": "poenas dare",
+          "italian": "pagare il fio, essere punito",
+          "explanation": "Non equivale a imporre una pena a qualcuno."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-016",
+      "lemma": "eo",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Distinguere la locuzione col supino.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "ire + supino in -um",
+          "italian": "andare a fare qualcosa",
+          "explanation": "Il supino può indicare il fine dopo un verbo di movimento."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-018",
+      "lemma": "volo",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Spiegare il volere con infinito e oggetto.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "volo + infinito",
+          "italian": "voglio fare",
+          "explanation": "Il soggetto di volo compie normalmente anche l'azione dell'infinito."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-021",
+      "lemma": "malo",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Spiegare confronto fra azioni preferite.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "malo ... quam ...",
+          "italian": "preferisco ... piuttosto che ...",
+          "explanation": "Confronta due alternative; la costruzione dipende dal periodo."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-024",
+      "lemma": "dico",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Aggiungere il costrutto dichiarativo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "dico + accusativo e infinito",
+          "italian": "dico che ...",
+          "explanation": "L'accusativo può essere il soggetto dell'infinito."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-026",
+      "lemma": "duco",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare i due usi con predicativo e locuzione matrimoniale.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "uxorem ducere",
+          "italian": "prendere moglie, sposare",
+          "explanation": "Uso riferito al matrimonio."
+        },
+        {
+          "latin": "ducere + doppio accusativo",
+          "italian": "ritenere qualcuno o qualcosa ...",
+          "explanation": "Il secondo accusativo può avere funzione predicativa."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-027",
+      "lemma": "capio",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Registrare due locuzioni non letterali.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "consilium capere",
+          "italian": "prendere una decisione",
+          "explanation": "Consultare anche consilium."
+        },
+        {
+          "latin": "initium capere",
+          "italian": "prendere inizio, cominciare",
+          "explanation": "Il sostantivo initium è parte della locuzione."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-028",
+      "lemma": "mitto",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Distinguere scioglimento o congedo dal semplice invio.",
+      "replacements": [],
+      "append": [
+        "congedare, dimettere"
+      ],
+      "constructions": [
+        {
+          "latin": "legatos mittere",
+          "italian": "inviare ambasciatori",
+          "explanation": "L'accusativo indica le persone inviate."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-031",
+      "lemma": "audio",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Distinguere informazione diretta o riportata.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "audio + accusativo e infinito",
+          "italian": "sento dire che ...",
+          "explanation": "Può introdurre il contenuto di una notizia."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-032",
+      "lemma": "habeo",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare il valore valutativo.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "pro amico habere",
+          "italian": "considerare come amico",
+          "explanation": "Pro con ablativo esprime la qualità attribuita."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-033",
+      "lemma": "teneo",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare uso figurato nella memoria.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "memoria tenere",
+          "italian": "ricordare, tenere a mente",
+          "explanation": "Locuzione figurata."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-034",
+      "lemma": "pono",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Registrare il significato militare.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "castra ponere",
+          "italian": "porre il campo, accamparsi",
+          "explanation": "Non indica un generico collocare oggetti."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-035",
+      "lemma": "accipio",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare il significato di subire una cosa sfavorevole.",
+      "replacements": [],
+      "append": [
+        "subire (un danno, un torto)"
+      ],
+      "constructions": [
+        {
+          "latin": "iniuriam accipere",
+          "italian": "subire un torto",
+          "explanation": "Il contesto determina la resa italiana."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-055",
+      "lemma": "nomen",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare la locuzione relativa all'arruolamento o registrazione.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "nomen dare",
+          "italian": "dare il proprio nome, iscriversi",
+          "explanation": "In contesti militari può indicare l'arruolamento."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-098",
+      "lemma": "imperium",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Distinguere comando e sfera dell'autorità politica.",
+      "replacements": [],
+      "append": [
+        "territorio sottoposto a un potere, dominio territoriale"
+      ],
+      "constructions": [
+        {
+          "latin": "imperium exercere",
+          "italian": "esercitare il comando",
+          "explanation": "Non presuppone necessariamente un imperatore."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-105",
+      "lemma": "fides",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare le locuzioni della fiducia e lealtà.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "fidem servare",
+          "italian": "mantenere la parola data",
+          "explanation": "Valore etico e relazionale."
+        },
+        {
+          "latin": "in fidem accipere",
+          "italian": "accogliere sotto la propria protezione",
+          "explanation": "Valore dipendente dal contesto politico o personale."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-107",
+      "lemma": "animus",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Registrare una locuzione verbale comune.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "animum advertere",
+          "italian": "prestare attenzione",
+          "explanation": "Da distinguere da animadvertere, verbo composto."
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-110",
+      "lemma": "labor",
+      "source_refs": [
+        "ls-check"
+      ],
+      "reason": "Esplicitare la fatica sopportata.",
+      "replacements": [],
+      "append": [],
+      "constructions": [
+        {
+          "latin": "laborem suscipere",
+          "italian": "assumersi una fatica, un impegno",
+          "explanation": "Non confondere il sostantivo con il verbo deponente labor."
+        }
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "draft-113",
+      "lemma": "fides",
+      "pos": "sostantivo femminile",
+      "paradigm": "fides, fidis; anche pl. fides, fidium",
+      "senses": [
+        {
+          "order": 1,
+          "gloss": "corda di strumento musicale; lira, cetra",
+          "status": "draft"
+        }
+      ],
+      "origin": "original_editorial_draft",
+      "review_status": "draft",
+      "verified_source_locators": [],
+      "source_refs": [
+        "fides"
+      ],
+      "reason": "Omonimo musicale autonomo rispetto a fides, fidei."
+    }
+  ],
+  "notes": "Original Italian editorial proposals and illustrative constructions, not source quotations. References are for checking facts; no source text or cross-license derivative dataset is imported. Empty source_refs refer to previous proposed review, not independent evidence. Constructed examples are not classical citations. Edizione cumulativa v2: nuove proposte originali, riferimenti di confronto ancora da controllare a livello puntuale; le locuzioni sono illustrative, non citazioni."
+}
