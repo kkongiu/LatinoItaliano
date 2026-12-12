@@ -35,7 +35,7 @@ def main():
                 "-e","MARIADB_ROOT_PASSWORD="+rootpw,"-e","MARIADB_DATABASE=lemlat_db",
                 "-e","MARIADB_USER=lemlat","-e","MARIADB_PASSWORD="+password,"mariadb:10.11")
             for _ in range(90):
-                r=subprocess.run(["docker","exec",name,"mariadb-admin","-uroot","-p"+rootpw,"ping"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+                r=subprocess.run(["docker","exec",name,"mariadb","-h127.0.0.1","-ulemlat","-p"+password,"lemlat_db","-e","SELECT 1"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
                 if r.returncode==0:break
                 time.sleep(1)
             else:raise RuntimeError("database startup timeout")
@@ -46,8 +46,8 @@ def main():
             if r.returncode:
                 # Avoid logging dump rows or secrets; keep SQL error code only.
                 import re
-                errors=re.findall(r"ERROR \d+ \([A-Z0-9]+\) at line \d+",r.stderr.decode("utf-8","replace"))
-                print(json.dumps({"import_errors":errors[:8]}),flush=True)
+                errors=re.findall(r"ERROR \d+ \([A-Z0-9]+\)(?: at line \d+)?",r.stderr.decode("utf-8","replace"))
+                print(json.dumps({"import_errors":errors[:8],"import_returncode":r.returncode,"stderr_bytes":len(r.stderr)}),flush=True)
                 raise RuntimeError("isolated dump import failed")
             port=cmd("docker","port",name,"3306/tcp").decode().strip().split(":")[-1]
             def install_with_config(tmp):
