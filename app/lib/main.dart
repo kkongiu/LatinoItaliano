@@ -1,10 +1,41 @@
 import 'dart:async';
+import 'dart:io';
+import 'package:sqflite_common_ffi/sqflite_ffi.dart';
+import 'package:sqflite/sqflite.dart' as sqflite;
 import 'package:flutter/material.dart';
 import 'repository.dart';
 import 'search.dart';
 import 'learning_tools.dart';
 
-void main(){WidgetsFlutterBinding.ensureInitialized();runApp(const LatinoApp());}
+Future<void> main(List<String> args) async {
+  WidgetsFlutterBinding.ensureInitialized();
+  if (Platform.isLinux) {
+    sqfliteFfiInit();
+    sqflite.databaseFactory=databaseFactoryFfi;
+    final home=Platform.environment['HOME'];
+    final xdg=Platform.environment['XDG_DATA_HOME'];
+    if (home==null && (xdg==null || xdg.isEmpty)) {
+      throw StateError('HOME/XDG_DATA_HOME missing');
+    }
+    final root=(xdg!=null&&xdg.isNotEmpty?xdg:home!+'/.local/share')+'/latinoitaliano';
+    await Directory(root).create(recursive:true);
+    await databaseFactoryFfi.setDatabasesPath(root);
+  }
+  if (args.contains('--smoke-test')) {
+    final repo=await DictionaryRepository.open();
+    try {
+      final results=await repo.search('praefuit');
+      if(!results.any((h)=>h.lemma=='praesum'&&h.tier<=1)) throw StateError('Lookup failed');
+      final entry=(await repo.search('impero')).firstWhere((h)=>h.tier==0);
+      if(!(await repo.locutions(entry.id)).any((n)=>n['latin']=='Dux militibus imperat ut proficiscantur.')) throw StateError('Example missing');
+      await repo.save('smoke','ok');
+      if((await repo.settings())['smoke']!='ok') throw StateError('Preferences failed');
+      stdout.writeln('LINUX_SMOKE_OK');
+    } finally {await repo.prefs.close();await repo.db.close();}
+    exit(0);
+  }
+  runApp(const LatinoApp());
+}
 
 class LatinoApp extends StatefulWidget {
   const LatinoApp({super.key});

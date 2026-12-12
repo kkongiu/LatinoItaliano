@@ -6,7 +6,7 @@ if [ -e "$dest" ]; then
   echo "Remove or move build/flutter_app before rebuilding" >&2
   exit 1
 fi
-flutter create --platforms=android,ios --project-name latino_italiano --org org.latinoitaliano "$dest"
+flutter create --platforms="${PLATFORMS:-android,ios}" --project-name latino_italiano --org org.latinoitaliano "$dest"
 cp app/pubspec.yaml "$dest/pubspec.yaml"
 cp -R app/lib/. "$dest/lib/"
 rm -f "$dest/test/widget_test.dart"

@@ -28,3 +28,6 @@ Bootstrap crea i progetti nativi sotto build/ e copia codice e database SQLite d
 
 ## Limiti
 Primo CI Android/iPad simulator dimostra compilazione, non installazione offline, performance o conformità di accessibilità. Nessun test su dispositivi fisici o utenti. Nessuna sintesi vocale ancora implementata; verificare voci effettivamente locali su entrambi i sistemi. Il database è DEMONSTRATION_ONLY e viene respinto dal gate di release editoriale. Non usare durante verifiche scolastiche come vocabolario definitivo. Nessuna traduzione automatica delle versioni.
+
+## Linux x86-64 testing
+Install Flutter 3.50.3 and build prerequisites: clang, cmake, ninja-build, pkg-config, libgtk-3-dev, libsqlite3-dev, liblzma-dev, Python 3. Run `bash app/build_linux_testing.sh` from repository root; the resulting `build/LatinoItaliano-linux-x86_64-testing.tar.gz` is a local testing bundle. Extract, then launch `./latino_italiano` inside linux-package. CI compiles and runs a headless smoke test but does not publish an artifact on the public repository. Existing build/flutter_app must be moved aside. No external lexical sources shipped. GTK/runtime compatibility with distributions older than the build host is not guaranteed.

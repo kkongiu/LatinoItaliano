@@ -1,0 +1,35 @@
+name: Linux x86-64 testing build
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'app/**'
+      - '.github/workflows/linux-testing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev libsqlite3-dev xvfb xauth liblzma-dev
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: bash app/build_linux_testing.sh
+      - name: Smoke test native release with isolated XDG data
+        run: |
+          export XDG_DATA_HOME="$(mktemp -d)"
+          xvfb-run -a timeout 40s build/linux-package/latino_italiano --smoke-test
+          test -f "$XDG_DATA_HOME/latinoitaliano/learning-prefs-v1.sqlite"
+      - name: Check packaged archive
+        run: |
+          tar -tzf build/LatinoItaliano-linux-x86_64-testing.tar.gz | head -40
+          ls -lh build/LatinoItaliano-linux-x86_64-testing.tar.gz
+          sha256sum build/LatinoItaliano-linux-x86_64-testing.tar.gz
