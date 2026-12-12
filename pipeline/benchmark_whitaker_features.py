@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Measure per-feature and joint recall from Whitaker analyses with explicit mappings.
 Do not infer tense/aspect equivalence or assign features to other analyses."""
-import json,re,tempfile
+import argparse,json,re,tempfile
 from collections import Counter,defaultdict
 from pathlib import Path
 from audit_tei_ocr import fetch,metadata
@@ -29,6 +29,23 @@ def map_features(infl):
             elif name=="PPL":result["VerbForm"]="Part"
     if infl.wordType.name=="VPAR":result["VerbForm"]="Part"
     return result
+
+def esse_index(records):
+    # The upstream module explicitly represents inflections of esse.
+    # Only use a unique verbal inflection that matches its source row exactly.
+    return {(norm(r["orth"]),tuple(r["form"])) for r in records if r.get("pos")=="V"}
+
+def improved_head(lexeme,infl,finder,esse):
+    base=head_candidate(lexeme,finder)
+    if base:return base
+    if lexeme.wordType.name=="ADV" and lexeme.roots and re.fullmatch("[a-z]+",norm(lexeme.roots[0])):
+        return norm(lexeme.roots[0])
+    if lexeme.id==0 and lexeme.wordType.name=="V" and infl.wordType.name=="V" and not infl.affix:
+        keys=("Tense","Voice","Mood","Person","Number")
+        if all(k in infl.features for k in keys):
+            signature=(norm(infl.stem),tuple(infl.features[k].name for k in keys))
+            if signature in esse:return "sum"
+    return None
 
 def gold_rows(path):
     for line in path.read_text(encoding="utf-8").splitlines():
@@ -64,6 +81,7 @@ def evaluate(rows,analyses):
         "unmapped_gold_feature_slots":dict(excluded),"by_pos":{k:dict(v) for k,v in by_pos.items()}}
 
 def main():
+    p=argparse.ArgumentParser();p.add_argument("--adapter",choices=("v1","v2"),default="v1");args=p.parse_args()
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);parser,finder,source=install(folder)
         gold={};snapshots={}
@@ -71,6 +89,8 @@ def main():
             url=f"https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-{tb}/r2.17/la_{short}-ud-test.conllu"
             path=folder/(short+".conllu");fetch(url,path)
             gold[tb]=list(gold_rows(path));snapshots[tb]=metadata(path)
+        from whitakers_words.data.esse import esse
+        sum_index=esse_index(esse)
         words={f for rows in gold.values() for f,_,_,_ in rows if re.fullmatch("[a-z]+",f) and len(f)<=100}
         index=defaultdict(list);errors=Counter();recognized=0
         for word in sorted(words):
@@ -79,11 +99,10 @@ def main():
                 errors[type(e).__name__]+=1;continue
             recognized+=bool(analyses)
             for a in analyses:
-                lemma=head_candidate(a.lexeme,finder)
-                if not lemma:continue
                 for inf in a.inflections:
-                    index[word].append((lemma,map_features(inf)))
-        print(json.dumps({"source":source,"snapshots":snapshots,"types":len(words),"recognized_types":recognized,"parse_errors":dict(errors),
+                    lemma=(improved_head(a.lexeme,inf,finder,sum_index) if args.adapter=="v2" else head_candidate(a.lexeme,finder))
+                    if lemma:index[word].append((lemma,map_features(inf)))
+        print(json.dumps({"adapter":args.adapter,"source":source,"snapshots":snapshots,"types":len(words),"recognized_types":recognized,"parse_errors":dict(errors),
             "evaluation":{tb:evaluate(rows,index) for tb,rows in gold.items()},
-            "limitations":"Per-feature recall requires correct normalized lemma; joint recall requires one single analysis supporting all selected gold slots. No POS equivalence required, no rank or precision metric. Tense/aspect and other unmapped features omitted. Unmapped values of selected fields are not silently excluded. No unique-lemma recovery. UDante is a new domain, not proven independent of source lexica. All tokens in denominator when applicable; only aggregate output."},ensure_ascii=False),flush=True)
+            "limitations":"Per-feature recall requires correct normalized lemma; joint recall requires one single analysis supporting all selected gold slots. No POS equivalence required, no rank or precision metric. Tense/aspect and other unmapped features omitted. Unmapped values of selected fields are not silently excluded. V1 has no unique-lemma recovery; V2 only recognizes source-confirmed sum inflections and base adverbs. UDante is a new domain, not proven independent of source lexica. All tokens in denominator when applicable; only aggregate output."},ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
