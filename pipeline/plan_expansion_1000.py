@@ -36,7 +36,7 @@ def proxy(ws,selected,heads,links):
         if candidates and candidates<=selected:c["all_candidates_in_inventory"]+=n
     return dict(c)
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--check-lot-a",action="store_true");args=p.parse_args()
     pilot={norm(json.loads(l)["lemma"]) for l in (ROOT/"data/pilot/draft-v0.jsonl").read_text().splitlines() if l.strip()}
     assert len(pilot)==100
     with tempfile.TemporaryDirectory() as d:
@@ -68,6 +68,20 @@ def main():
           "adjacent_sample_proxy":{a:{"pilot":proxy(ws,pilot,heads,links),"expanded":proxy(ws,inventory,heads,links)} for a,ws in holdouts.items()},
           "source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen)},"editions":editions,
           "validated_new_lemmas":0,"status":"candidate inventory only; no source payload exported; L06 and rights gates remain"}
+        if args.check_lot_a:
+            from build_expansion_lot_a import load_lot
+            from audit_kaikki import classify
+            lot={norm(r["lemma"]) for r in load_lot()}
+            ka_keys=set()
+            for line in ka.open(encoding="utf-8"):
+                if not line.strip():continue
+                row=json.loads(line)
+                if row.get("lang_code")=="la" and norm(row.get("word","")) in lot and any(classify(s)=="gloss_candidate" for s in row.get("senses",[])):
+                    ka_keys.add(norm(row["word"]))
+            report["lot_a"]={"keys":len(lot),"in_inventory":len(lot&inventory),"in_ls":len(lot&heads),
+                "with_kaikki_gloss_candidates":len(ka_keys),"selection_proxy":{a:proxy(ws,pilot|lot,heads,links) for a,ws in samples.items()},
+                "adjacent_sample_proxy":{a:proxy(ws,pilot|lot,heads,links) for a,ws in holdouts.items()},
+                "status":"lemma-level candidates only, no source gloss imported or validated"}
     args.report.parent.mkdir(parents=True,exist_ok=True)
     args.report.write_text(json.dumps(report,indent=2)+"\n")
     print(json.dumps(report,ensure_ascii=False))
