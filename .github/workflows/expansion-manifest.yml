@@ -6,6 +6,7 @@ on:
       - 'data/expansion/**'
       - 'pipeline/build_expansion_manifest.py'
       - 'pipeline/expansion_review_queue.py'
+      - 'pipeline/plan_expansion_1000.py'
       - 'pipeline/test_expansion_manifest.py'
       - '.github/workflows/expansion-manifest.yml'
 permissions:
@@ -22,3 +23,4 @@ jobs:
       - run: python3 pipeline/build_expansion_manifest.py --db build/expansion.sqlite
       - run: python3 pipeline/release_audit.py --db build/expansion.sqlite --expect-blocked
       - run: python3 pipeline/expansion_review_queue.py
+      - run: python3 pipeline/plan_expansion_1000.py --check-manifest --report reports/local/manifest-coverage.json
