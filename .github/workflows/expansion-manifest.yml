@@ -1,0 +1,24 @@
+name: Manifest-driven editorial expansion
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/**'
+      - 'pipeline/build_expansion_manifest.py'
+      - 'pipeline/expansion_review_queue.py'
+      - 'pipeline/test_expansion_manifest.py'
+      - '.github/workflows/expansion-manifest.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_expansion_manifest.py -v
+      - run: python3 pipeline/build_expansion_manifest.py --db build/expansion.sqlite
+      - run: python3 pipeline/release_audit.py --db build/expansion.sqlite --expect-blocked
+      - run: python3 pipeline/expansion_review_queue.py
