@@ -12,7 +12,7 @@ cp -R app/lib/. "$dest/lib/"
 rm -f "$dest/test/widget_test.dart"
 mkdir -p "$dest/test" "$dest/assets"
 cp -R app/test/. "$dest/test/"
-python3 pipeline/build_b067.py --db "$dest/assets/learning-demo.sqlite"
+python3 pipeline/build_b070.py --db "$dest/assets/learning-demo.sqlite"
 if [ -d "$dest/web" ]; then
   cp -R app/web/. "$dest/web/"
 fi

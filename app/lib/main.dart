@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'repository.dart';
 import 'search.dart';
 import 'learning_tools.dart';
+import 'statistics_screen.dart';
 
 Future<void> main(List<String> args) async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -27,6 +28,9 @@ Future<void> main(List<String> args) async {
       final g=(await repo.search('gero')).firstWhere((h)=>h.lemma=='gero');
       if(!(await repo.classicalExamples(g.id)).any((e)=>e['author']=='Cesare'))throw StateError('Classical example missing');
       if((await repo.search('familia')).isEmpty)throw StateError('Expanded vocabulary missing');
+      final stats=await repo.statistics();
+      if(stats['lemmi']!<4503||stats['accezioni']!<5998||stats['analisi']!<106265||stats['autori']!=15)throw StateError('Dictionary statistics mismatch');
+      if(storage.browserSmoke) debugPrint('PWA_SMOKE_STATS_OK: '+stats.toString());
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_OK');
     } finally {await repo.prefs.close();await repo.db.close();}
     if(storage.browserSmoke)return;
@@ -309,6 +313,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   @override Widget build(BuildContext context){
     return Scaffold(appBar:AppBar(title:const Text('LatinoItaliano'),actions:[
+      IconButton(tooltip:'Statistiche del vocabolario',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>StatisticsScreen(load:widget.repo.statistics))),icon:const Icon(Icons.bar_chart)),
       IconButton(tooltip:'Schede di grammatica',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>GrammarScreen(repo:widget.repo))),icon:const Icon(Icons.menu_book)),
       IconButton(tooltip:'Ripasso facoltativo',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>ReviewScreen(repo:widget.repo))),icon:const Icon(Icons.style)),
       IconButton(tooltip:'Impostazioni di lettura e profilo',onPressed:()=>setState(()=>settingsOpen=!settingsOpen),icon:const Icon(Icons.tune)),

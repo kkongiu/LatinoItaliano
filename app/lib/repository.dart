@@ -9,7 +9,7 @@ class DictionaryRepository {
   DictionaryRepository(this.db,this.prefs);
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
-    final path=await storage.prepareDictionary(root,'latinoitaliano-b068.sqlite');
+    final path=await storage.prepareDictionary(root,'latinoitaliano-b070.sqlite');
     final db=await openDatabase(path,readOnly:true);
     final meta=await db.query('build_metadata',where:'key=?',whereArgs:['release_status']);
     if(meta.isEmpty || meta.first['value']!='DEMONSTRATION_ONLY') {
@@ -139,6 +139,23 @@ class DictionaryRepository {
   }
   Future<List<Map<String,Object?>>> allForms(int id) => db.rawQuery('''SELECT surface,analysis_it,analysis_code
       FROM form WHERE entry_id=? ORDER BY surface,analysis_code''',[id]);
+  /// Counts refer to the installed, immutable dictionary, not a remote service.
+  Future<Map<String,int>> statistics() async {
+    final row=(await db.rawQuery('''
+      SELECT
+        (SELECT count(DISTINCT search_key) FROM entry) AS lemmi,
+        (SELECT count(*) FROM entry) AS voci,
+        (SELECT count(DISTINCT s.id) FROM sense s JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it') AS accezioni,
+        (SELECT count(*) FROM form) AS analisi,
+        (SELECT count(DISTINCT search_key) FROM form) AS forme,
+        (SELECT count(*) FROM classical_example) AS autori,
+        (SELECT count(*) FROM example_draft) AS esempi,
+        (SELECT count(*) FROM demo_locution) AS locuzioni,
+        (SELECT count(*) FROM demo_editorial_note) AS note,
+        (SELECT count(*) FROM grammar_topic) AS grammatica
+    ''')).single;
+    return row.map((k,v)=>MapEntry(k,(v as num).toInt()));
+  }
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
   Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
       SELECT f.surface,f.analysis_it,g.label_it,g.explanation_it FROM form f

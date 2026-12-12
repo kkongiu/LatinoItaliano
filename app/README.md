@@ -53,3 +53,7 @@ Offline restart fix: browser SQLite runs in the page to avoid shared worker relo
 Offline restart implementation: the SQLite WASM engine is embedded in a generated local JavaScript asset. The immutable dictionary is loaded in memory from the cached database at startup; settings, bookmarks and review state persist as a small localStorage JSON snapshot. No personal data is sent to any server. Browser storage may be cleared by the user or platform. Cross-tab concurrent editing is not supported. The offline restart test checks that preferences persist as well as dictionary lookups.
 
 Offline test: both browser engines now restart after the local HTTP server is stopped and direct HTTP access is proven unavailable. Chromium additionally uses the synthetic offline switch; WebKit uses real origin unavailability to avoid its navigation-level simulated network error. Physical iPad airplane-mode testing remains required.
+
+## Statistiche locali
+
+Dalla barra superiore, l'icona a grafico apre la pagina Statistiche del vocabolario. Tutti i conteggi sono query del database installato: lemmi normalizzati, voci con omonimi, accezioni italiane, analisi, forme distinte, esempi d'autore, esempi didattici, locuzioni, note, schede grammaticali e accezioni medie per lemma. Funziona offline e non usa telemetria. Il bootstrap usa il builder B070 che conserva gli identificativi della base B068.

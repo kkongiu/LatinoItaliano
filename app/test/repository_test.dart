@@ -27,6 +27,18 @@ void main(){
     final h=(await repo.search('cuius')).where((h)=>h.lemma=='qui'&&h.tier==1);
     expect(h.length,2);
   });
+  test('statistics count installed dictionary and distinguish forms from analyses',() async{
+    final stats=await repo.statistics();
+    expect(stats['lemmi'],greaterThanOrEqualTo(4503));
+    expect(stats['voci'],greaterThanOrEqualTo(stats['lemmi']!));
+    expect(stats['accezioni'],greaterThanOrEqualTo(5998));
+    expect(stats['analisi'],greaterThanOrEqualTo(106265));
+    expect(stats['forme'],lessThanOrEqualTo(stats['analisi']!));
+    expect(stats['autori'],15);
+    expect(stats['locuzioni'],greaterThan(0));
+    expect(stats['grammatica'],greaterThan(0));
+    expect(stats['lemmi'],(await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).single['n']);
+  });
   test('B067 author excerpts associated with the relevant sense',() async{
     final h=(await repo.search('gero')).firstWhere((h)=>h.lemma=='gero');
     final e=await repo.classicalExamples(h.id);
@@ -60,7 +72,7 @@ void main(){
     expect((await repo.allForms(h.id)).any((f)=>f['surface']=='ferunt'),isTrue);
   });
   test('expanded original demo and three morphology fixes',() async{
-    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],3807);
+    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],greaterThanOrEqualTo(4503));
     for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
     }
