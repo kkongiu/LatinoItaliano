@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "seed": 20261212,
+  "direction": "la-it",
+  "sources": {
+    "dizionariolatino00calouoft": {
+      "sha256": "97682f3eda92c788867219a53978537886132f59839930ab34c3a53f40176838",
+      "objects": 1466,
+      "windows": [
+        {
+          "case_id": "dizionariolatino00calouoft-third-1",
+          "pages": [
+            {
+              "scan": 131,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n131/mode/1up",
+              "ocr_line_count": 145
+            },
+            {
+              "scan": 132,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n132/mode/1up",
+              "ocr_line_count": 144
+            }
+          ],
+          "eligible_windows_in_third": 451,
+          "review_state": "pending",
+          "entries": []
+        },
+        {
+          "case_id": "dizionariolatino00calouoft-third-2",
+          "pages": [
+            {
+              "scan": 658,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n658/mode/1up",
+              "ocr_line_count": 141
+            },
+            {
+              "scan": 659,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n659/mode/1up",
+              "ocr_line_count": 142
+            }
+          ],
+          "eligible_windows_in_third": 442,
+          "review_state": "pending",
+          "entries": []
+        },
+        {
+          "case_id": "dizionariolatino00calouoft-third-3",
+          "pages": [
+            {
+              "scan": 1057,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n1057/mode/1up",
+              "ocr_line_count": 141
+            },
+            {
+              "scan": 1058,
+              "facsimile": "https://archive.org/details/dizionariolatino00calouoft/page/n1058/mode/1up",
+              "ocr_line_count": 143
+            }
+          ],
+          "eligible_windows_in_third": 433,
+          "review_state": "pending",
+          "entries": []
+        }
+      ]
+    },
+    "dizionariolatino02geor": {
+      "sha256": "ef30d208bcedf3c3e139beb333ef890a9f33ff46c3e235d0ba3d9365601544af",
+      "objects": 1464,
+      "windows": [
+        {
+          "case_id": "dizionariolatino02geor-third-1",
+          "pages": [
+            {
+              "scan": 92,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n92/mode/1up",
+              "ocr_line_count": 144
+            },
+            {
+              "scan": 93,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n93/mode/1up",
+              "ocr_line_count": 142
+            }
+          ],
+          "eligible_windows_in_third": 449,
+          "review_state": "pending",
+          "entries": []
+        },
+        {
+          "case_id": "dizionariolatino02geor-third-2",
+          "pages": [
+            {
+              "scan": 605,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n605/mode/1up",
+              "ocr_line_count": 125
+            },
+            {
+              "scan": 606,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n606/mode/1up",
+              "ocr_line_count": 142
+            }
+          ],
+          "eligible_windows_in_third": 441,
+          "review_state": "pending",
+          "entries": []
+        },
+        {
+          "case_id": "dizionariolatino02geor-third-3",
+          "pages": [
+            {
+              "scan": 1195,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n1195/mode/1up",
+              "ocr_line_count": 142
+            },
+            {
+              "scan": 1196,
+              "facsimile": "https://archive.org/details/dizionariolatino02geor/page/n1196/mode/1up",
+              "ocr_line_count": 143
+            }
+          ],
+          "eligible_windows_in_third": 432,
+          "review_state": "pending",
+          "entries": []
+        }
+      ]
+    }
+  }
+}
