@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "biennio-b043-001",
+    "lemma": "atheniensis",
+    "pos": "aggettivo e sostantivo",
+    "paradigm": "Atheniensis, Atheniense",
+    "glosses": [
+      "ateniese, di Atene",
+      "abitante di Atene"
+    ],
+    "stem": "atheniens",
+    "kind": "adj3",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-002",
+    "lemma": "lacedaemonius",
+    "pos": "aggettivo e sostantivo",
+    "paradigm": "Lacedaemonius, Lacedaemonia, Lacedaemonium",
+    "glosses": [
+      "spartano, di Sparta",
+      "abitante di Sparta"
+    ],
+    "stem": "lacedaemoni",
+    "kind": "adj",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-003",
+    "lemma": "graecus",
+    "pos": "aggettivo e sostantivo",
+    "paradigm": "Graecus, Graeca, Graecum",
+    "glosses": [
+      "greco, della Grecia",
+      "greco (persona)"
+    ],
+    "stem": "graec",
+    "kind": "adj",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-004",
+    "lemma": "quia",
+    "pos": "congiunzione",
+    "paradigm": "quia",
+    "glosses": [
+      "perché, poiché (causale)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-005",
+    "lemma": "annalis",
+    "pos": "aggettivo",
+    "paradigm": "annalis, annale",
+    "glosses": [
+      "annuale, relativo all'anno"
+    ],
+    "stem": "annal",
+    "kind": "adj3",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-006",
+    "lemma": "quadrigarius",
+    "pos": "sostantivo maschile",
+    "paradigm": "quadrigarius, quadrigarii",
+    "glosses": [
+      "auriga di una quadriga"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-007",
+    "lemma": "soror",
+    "pos": "sostantivo femminile",
+    "paradigm": "soror, sororis",
+    "glosses": [
+      "sorella"
+    ],
+    "stem": "soror",
+    "kind": "third_f",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-008",
+    "lemma": "sacerdotium",
+    "pos": "sostantivo neutro",
+    "paradigm": "sacerdotium, sacerdotii",
+    "glosses": [
+      "sacerdozio, carica sacerdotale"
+    ],
+    "stem": "sacerdoti",
+    "kind": "second_n",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-009",
+    "lemma": "virgo",
+    "pos": "sostantivo femminile",
+    "paradigm": "virgo, virginis",
+    "glosses": [
+      "fanciulla, giovane donna",
+      "vergine"
+    ],
+    "stem": "virgin",
+    "kind": "third_f",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-010",
+    "lemma": "civis",
+    "pos": "sostantivo maschile o femminile",
+    "paradigm": "civis, civis",
+    "glosses": [
+      "cittadino, cittadina",
+      "concittadino"
+    ],
+    "stem": "civ",
+    "kind": "third_i_f",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-011",
+    "lemma": "celeriter",
+    "pos": "avverbio",
+    "paradigm": "celeriter",
+    "glosses": [
+      "velocemente, rapidamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-012",
+    "lemma": "circiter",
+    "pos": "avverbio e preposizione",
+    "paradigm": "circiter",
+    "glosses": [
+      "circa, all'incirca",
+      "intorno a (con accusativo)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-013",
+    "lemma": "domi",
+    "pos": "avverbio",
+    "paradigm": "domi",
+    "glosses": [
+      "a casa, in patria"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-014",
+    "lemma": "obviam",
+    "pos": "avverbio",
+    "paradigm": "obviam",
+    "glosses": [
+      "incontro, in direzione opposta"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-015",
+    "lemma": "obtrectatio",
+    "pos": "sostantivo femminile",
+    "paradigm": "obtrectatio, obtrectationis",
+    "glosses": [
+      "denigrazione, ostilità invidiosa"
+    ],
+    "stem": "obtrectation",
+    "kind": "third_f",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-016",
+    "lemma": "secius",
+    "pos": "avverbio",
+    "paradigm": "secius",
+    "glosses": [
+      "altrimenti, diversamente",
+      "meno, peggio (secondo il contesto)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-017",
+    "lemma": "ducenti",
+    "pos": "aggettivo numerale",
+    "paradigm": "ducenti, ducentae, ducenta",
+    "glosses": [
+      "duecento"
+    ],
+    "stem": "ducent",
+    "kind": "adjpl",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-018",
+    "lemma": "postquam",
+    "pos": "congiunzione",
+    "paradigm": "postquam",
+    "glosses": [
+      "dopo che, quando ormai"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-019",
+    "lemma": "quare",
+    "pos": "avverbio e congiunzione",
+    "paradigm": "quare",
+    "glosses": [
+      "per quale ragione, perché?",
+      "perciò, per la qual cosa"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-020",
+    "lemma": "quippe",
+    "pos": "avverbio",
+    "paradigm": "quippe",
+    "glosses": [
+      "naturalmente, certamente",
+      "infatti, com'è ovvio"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-021",
+    "lemma": "praesertim",
+    "pos": "avverbio",
+    "paradigm": "praesertim",
+    "glosses": [
+      "specialmente, soprattutto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-022",
+    "lemma": "tandem",
+    "pos": "avverbio",
+    "paradigm": "tandem",
+    "glosses": [
+      "finalmente, alla fine",
+      "mai, dunque (rafforza una domanda)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-023",
+    "lemma": "nusquam",
+    "pos": "avverbio",
+    "paradigm": "nusquam",
+    "glosses": [
+      "in nessun luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-024",
+    "lemma": "adhuc",
+    "pos": "avverbio",
+    "paradigm": "adhuc",
+    "glosses": [
+      "fino a ora, finora",
+      "ancora"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-025",
+    "lemma": "repente",
+    "pos": "avverbio",
+    "paradigm": "repente",
+    "glosses": [
+      "all'improvviso, improvvisamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-026",
+    "lemma": "mox",
+    "pos": "avverbio",
+    "paradigm": "mox",
+    "glosses": [
+      "ben presto, subito dopo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-027",
+    "lemma": "fere",
+    "pos": "avverbio",
+    "paradigm": "fere",
+    "glosses": [
+      "quasi, all'incirca",
+      "generalmente, per lo più"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-028",
+    "lemma": "saltem",
+    "pos": "avverbio",
+    "paradigm": "saltem",
+    "glosses": [
+      "almeno, se non altro"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-029",
+    "lemma": "vix",
+    "pos": "avverbio",
+    "paradigm": "vix",
+    "glosses": [
+      "a stento, difficilmente",
+      "appena"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-030",
+    "lemma": "necdum",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "necdum",
+    "glosses": [
+      "e non ancora"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-031",
+    "lemma": "nequaquam",
+    "pos": "avverbio",
+    "paradigm": "nequaquam",
+    "glosses": [
+      "in nessun modo, affatto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-032",
+    "lemma": "profecto",
+    "pos": "avverbio",
+    "paradigm": "profecto",
+    "glosses": [
+      "certamente, senza dubbio"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-033",
+    "lemma": "scilicet",
+    "pos": "avverbio",
+    "paradigm": "scilicet",
+    "glosses": [
+      "naturalmente, evidentemente",
+      "cioè, s'intende"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-034",
+    "lemma": "equidem",
+    "pos": "avverbio",
+    "paradigm": "equidem",
+    "glosses": [
+      "certamente, per parte mia"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-035",
+    "lemma": "hinc",
+    "pos": "avverbio",
+    "paradigm": "hinc",
+    "glosses": [
+      "di qui, da questo luogo",
+      "da ciò, quindi"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-036",
+    "lemma": "illinc",
+    "pos": "avverbio",
+    "paradigm": "illinc",
+    "glosses": [
+      "di là, da quel luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-037",
+    "lemma": "quocumque",
+    "pos": "avverbio",
+    "paradigm": "quocumque",
+    "glosses": [
+      "dovunque, verso qualunque luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-038",
+    "lemma": "quoties",
+    "pos": "avverbio",
+    "paradigm": "quoties",
+    "glosses": [
+      "quante volte?",
+      "ogni volta che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-039",
+    "lemma": "quantum",
+    "pos": "avverbio",
+    "paradigm": "quantum",
+    "glosses": [
+      "quanto, in quale misura"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-040",
+    "lemma": "minime",
+    "pos": "avverbio",
+    "paradigm": "minime",
+    "glosses": [
+      "pochissimo, minimamente",
+      "niente affatto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-041",
+    "lemma": "utinam",
+    "pos": "avverbio",
+    "paradigm": "utinam",
+    "glosses": [
+      "oh, se! magari! (esprime desiderio)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-042",
+    "lemma": "velut",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "velut",
+    "glosses": [
+      "come, per esempio",
+      "come se"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-043",
+    "lemma": "veluti",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "veluti",
+    "glosses": [
+      "come, per esempio",
+      "come se"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-044",
+    "lemma": "ideo",
+    "pos": "avverbio",
+    "paradigm": "ideo",
+    "glosses": [
+      "per questo, perciò"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-045",
+    "lemma": "idcirco",
+    "pos": "avverbio",
+    "paradigm": "idcirco",
+    "glosses": [
+      "per questa ragione, perciò"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-046",
+    "lemma": "propterea",
+    "pos": "avverbio",
+    "paradigm": "propterea",
+    "glosses": [
+      "per questo motivo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-047",
+    "lemma": "immo",
+    "pos": "avverbio",
+    "paradigm": "immo",
+    "glosses": [
+      "anzi, al contrario"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-048",
+    "lemma": "aliunde",
+    "pos": "avverbio",
+    "paradigm": "aliunde",
+    "glosses": [
+      "da un altro luogo, da altrove"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-049",
+    "lemma": "alio",
+    "pos": "avverbio",
+    "paradigm": "alio",
+    "glosses": [
+      "altrove, verso un altro luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-050",
+    "lemma": "alibi",
+    "pos": "avverbio",
+    "paradigm": "alibi",
+    "glosses": [
+      "altrove, in un altro luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-051",
+    "lemma": "aliter",
+    "pos": "avverbio",
+    "paradigm": "aliter",
+    "glosses": [
+      "altrimenti, in modo diverso"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-052",
+    "lemma": "aliquantum",
+    "pos": "avverbio e sostantivo neutro",
+    "paradigm": "aliquantum",
+    "glosses": [
+      "un poco, una certa quantità"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-053",
+    "lemma": "aliquanto",
+    "pos": "avverbio",
+    "paradigm": "aliquanto",
+    "glosses": [
+      "alquanto, di una certa misura"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-054",
+    "lemma": "aliquamdiu",
+    "pos": "avverbio",
+    "paradigm": "aliquamdiu",
+    "glosses": [
+      "per qualche tempo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-055",
+    "lemma": "pridie",
+    "pos": "avverbio",
+    "paradigm": "pridie",
+    "glosses": [
+      "il giorno prima, alla vigilia"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-056",
+    "lemma": "postridie",
+    "pos": "avverbio",
+    "paradigm": "postridie",
+    "glosses": [
+      "il giorno dopo, l'indomani"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-057",
+    "lemma": "diutius",
+    "pos": "avverbio comparativo",
+    "paradigm": "diutius",
+    "glosses": [
+      "più a lungo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-058",
+    "lemma": "brevi",
+    "pos": "avverbio",
+    "paradigm": "brevi",
+    "glosses": [
+      "in breve tempo, presto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-059",
+    "lemma": "protinus",
+    "pos": "avverbio",
+    "paradigm": "protinus",
+    "glosses": [
+      "subito, senza indugio",
+      "in avanti, di seguito"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-060",
+    "lemma": "ilico",
+    "pos": "avverbio",
+    "paradigm": "ilico",
+    "glosses": [
+      "lì sul posto, immediatamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-061",
+    "lemma": "confestim",
+    "pos": "avverbio",
+    "paradigm": "confestim",
+    "glosses": [
+      "subito, all'istante"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-062",
+    "lemma": "identidem",
+    "pos": "avverbio",
+    "paradigm": "identidem",
+    "glosses": [
+      "ripetutamente, di tanto in tanto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-063",
+    "lemma": "saepius",
+    "pos": "avverbio comparativo",
+    "paradigm": "saepius",
+    "glosses": [
+      "più spesso"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-064",
+    "lemma": "rarissime",
+    "pos": "avverbio superlativo",
+    "paradigm": "rarissime",
+    "glosses": [
+      "molto raramente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-065",
+    "lemma": "raro",
+    "pos": "avverbio",
+    "paradigm": "raro",
+    "glosses": [
+      "raramente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-066",
+    "lemma": "frequenter",
+    "pos": "avverbio",
+    "paradigm": "frequenter",
+    "glosses": [
+      "frequentemente, assiduamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-067",
+    "lemma": "diligenter",
+    "pos": "avverbio",
+    "paradigm": "diligenter",
+    "glosses": [
+      "accuratamente, con diligenza"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-068",
+    "lemma": "prudenter",
+    "pos": "avverbio",
+    "paradigm": "prudenter",
+    "glosses": [
+      "prudentemente, con giudizio"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-069",
+    "lemma": "sapienter",
+    "pos": "avverbio",
+    "paradigm": "sapienter",
+    "glosses": [
+      "saggiamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-070",
+    "lemma": "libenter",
+    "pos": "avverbio",
+    "paradigm": "libenter",
+    "glosses": [
+      "volentieri, di buon grado"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-071",
+    "lemma": "invitus",
+    "pos": "aggettivo",
+    "paradigm": "invitus, invita, invitum",
+    "glosses": [
+      "riluttante, controvoglia"
+    ],
+    "stem": "invit",
+    "kind": "adj",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-072",
+    "lemma": "lubenter",
+    "pos": "avverbio",
+    "paradigm": "lubenter",
+    "glosses": [
+      "volentieri (variante di libenter)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-073",
+    "lemma": "frustra",
+    "pos": "avverbio",
+    "paradigm": "frustra",
+    "glosses": [
+      "invano, inutilmente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-074",
+    "lemma": "incassum",
+    "pos": "avverbio",
+    "paradigm": "incassum",
+    "glosses": [
+      "invano, senza risultato"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-075",
+    "lemma": "temere",
+    "pos": "avverbio",
+    "paradigm": "temere",
+    "glosses": [
+      "a caso, sconsideratamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-076",
+    "lemma": "casu",
+    "pos": "avverbio",
+    "paradigm": "casu",
+    "glosses": [
+      "per caso, accidentalmente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-077",
+    "lemma": "gratis",
+    "pos": "avverbio",
+    "paradigm": "gratis",
+    "glosses": [
+      "gratuitamente, senza compenso"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-078",
+    "lemma": "ultro",
+    "pos": "avverbio",
+    "paradigm": "ultro",
+    "glosses": [
+      "spontaneamente, di propria iniziativa",
+      "inoltre, oltre"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-079",
+    "lemma": "sponte",
+    "pos": "avverbio",
+    "paradigm": "sponte",
+    "glosses": [
+      "spontaneamente, di propria volontà"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-080",
+    "lemma": "vicissim",
+    "pos": "avverbio",
+    "paradigm": "vicissim",
+    "glosses": [
+      "a vicenda, a propria volta"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-081",
+    "lemma": "insuper",
+    "pos": "avverbio",
+    "paradigm": "insuper",
+    "glosses": [
+      "inoltre, per giunta",
+      "sopra"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-082",
+    "lemma": "denuo",
+    "pos": "avverbio",
+    "paradigm": "denuo",
+    "glosses": [
+      "di nuovo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-083",
+    "lemma": "pariter",
+    "pos": "avverbio",
+    "paradigm": "pariter",
+    "glosses": [
+      "ugualmente, allo stesso modo",
+      "insieme"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-084",
+    "lemma": "insimul",
+    "pos": "avverbio",
+    "paradigm": "insimul",
+    "glosses": [
+      "insieme, contemporaneamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-085",
+    "lemma": "potissimum",
+    "pos": "avverbio",
+    "paradigm": "potissimum",
+    "glosses": [
+      "soprattutto, in modo particolare"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-086",
+    "lemma": "praecipue",
+    "pos": "avverbio",
+    "paradigm": "praecipue",
+    "glosses": [
+      "principalmente, in particolare"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-087",
+    "lemma": "praeterquam",
+    "pos": "congiunzione",
+    "paradigm": "praeterquam",
+    "glosses": [
+      "eccetto che, oltre al fatto che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-088",
+    "lemma": "tantummodo",
+    "pos": "avverbio",
+    "paradigm": "tantummodo",
+    "glosses": [
+      "soltanto, solamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-089",
+    "lemma": "dumtaxat",
+    "pos": "avverbio",
+    "paradigm": "dumtaxat",
+    "glosses": [
+      "soltanto, entro questo limite"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-090",
+    "lemma": "quatenus",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "quatenus",
+    "glosses": [
+      "fino a che punto",
+      "in quanto, nella misura in cui"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-091",
+    "lemma": "quousque",
+    "pos": "avverbio",
+    "paradigm": "quousque",
+    "glosses": [
+      "fino a quando? fino a dove?"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-092",
+    "lemma": "quoad",
+    "pos": "congiunzione",
+    "paradigm": "quoad",
+    "glosses": [
+      "fino a che, finché",
+      "per quanto riguarda"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-093",
+    "lemma": "quamdiu",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "quamdiu",
+    "glosses": [
+      "per quanto tempo?",
+      "finché, per tutto il tempo che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-094",
+    "lemma": "antequam",
+    "pos": "congiunzione",
+    "paradigm": "antequam",
+    "glosses": [
+      "prima che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-095",
+    "lemma": "priusquam",
+    "pos": "congiunzione",
+    "paradigm": "priusquam",
+    "glosses": [
+      "prima che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-096",
+    "lemma": "cumprimis",
+    "pos": "avverbio",
+    "paradigm": "cumprimis",
+    "glosses": [
+      "soprattutto, in primo luogo"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-097",
+    "lemma": "siquidem",
+    "pos": "congiunzione",
+    "paradigm": "siquidem",
+    "glosses": [
+      "se davvero",
+      "poiché, dal momento che"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-098",
+    "lemma": "nempe",
+    "pos": "avverbio",
+    "paradigm": "nempe",
+    "glosses": [
+      "certamente, naturalmente",
+      "cioè, appunto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-099",
+    "lemma": "videlicet",
+    "pos": "avverbio",
+    "paradigm": "videlicet",
+    "glosses": [
+      "evidentemente, com'è chiaro",
+      "cioè, vale a dire"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b043-100",
+    "lemma": "nimirum",
+    "pos": "avverbio",
+    "paradigm": "nimirum",
+    "glosses": [
+      "senza dubbio, certamente"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  }
+]

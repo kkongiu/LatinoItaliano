@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-b03.sqlite');
+    final path=p.join(root,'learning-demo-b043.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');
@@ -48,9 +48,9 @@ class DictionaryRepository {
     }
     else {await prefs.insert('bookmark',{'entry_id':id});}
   }
-  SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const []}) =>
+  SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const [],bool segmented=false}) =>
     SearchHit(id:r['id'] as int,lemma:r['lemma'] as String,pos:r['pos'] as String,
-      paradigm:r['paradigm'] as String? ?? '',tier:tier,distance:distance,analyses:analyses);
+      paradigm:r['paradigm'] as String? ?? '',tier:tier,distance:distance,analyses:analyses,segmented:segmented);
   Future<List<SearchHit>> search(String input,{bool reverse=false,bool savedOnly=false}) async {
     final k=latinKey(input);
     if(savedOnly) {
@@ -79,6 +79,22 @@ class DictionaryRepository {
     final exactIds=direct.map((r)=>r['id'] as int).toSet();
     final result=ids.entries.map((x)=>hit(x.value,exactIds.contains(x.key)?0:1,
       analyses:analyses[x.key]??[])).toList();
+    if(result.isEmpty){
+      for(final part in encliticCandidates(k).entries){
+        final rows=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
+          WHERE f.search_key=? UNION ALL SELECT e.*, NULL AS analysis_it FROM entry e WHERE e.search_key=?''',[part.key,part.key]);
+        for(final row in rows){
+          final id=row['id'] as int;
+          ids[id]=row;
+          final a=analyses.putIfAbsent(id,()=>[]);
+          final label='Possibile scomposizione: '+part.key+' + '+part.value;
+          if(!a.contains(label))a.add(label);
+          final desc=row['analysis_it'] as String?;
+          if(desc!=null&&!a.contains(desc))a.add(desc);
+        }
+      }
+      result.addAll(ids.entries.map((x)=>hit(x.value,1,analyses:analyses[x.key]??[],segmented:true)));
+    }
     final prefix=await db.query('entry',where:'search_key>=? AND search_key<? AND search_key<>?',
       whereArgs:[k,k+'\uFFFF',k],limit:100);
     for(final r in prefix){if(!ids.containsKey(r['id'])){ids[r['id'] as int]=r;result.add(hit(r,2));}}

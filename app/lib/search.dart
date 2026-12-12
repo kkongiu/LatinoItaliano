@@ -26,8 +26,9 @@ class SearchHit {
   final int id,tier,distance;
   final String lemma,pos,paradigm;
   final List<String> analyses;
+  final bool segmented;
   const SearchHit({required this.id,required this.lemma,required this.pos,required this.paradigm,
-    required this.tier,this.distance=0,this.analyses=const []});
+    required this.tier,this.distance=0,this.analyses=const [],this.segmented=false});
 }
 List<SearchHit> rankHits(Iterable<SearchHit> hits){
   final out=hits.toList();
@@ -38,4 +39,12 @@ List<SearchHit> rankHits(Iterable<SearchHit> hits){
     return a.id.compareTo(b.id);
   });
   return out;
+}
+
+const protectedEnclitics={'atque','neque','namque','itaque','quoque','quisque','uterque','ubique','undique','usque','denique','absque','quicumque','qualiscumque','quacumque','ubicumque','utcumque','quandocumque','quaecumque','quodcumque','quique','aliquisque','quinque','torque','siue','neue','salue','caue','aue','bene','male','paene','sine','pane','mane'};
+Map<String,String> encliticCandidates(String word){
+  final k=latinKey(word);
+  if(protectedEnclitics.contains(k))return {};
+  const suffixes={'que':'-que: e','ue':'-ve: o','ne':'-ne: particella interrogativa'};
+  return {for(final s in suffixes.entries)if(k.endsWith(s.key)&&k.length-s.key.length>=2)k.substring(0,k.length-s.key.length):s.value};
 }

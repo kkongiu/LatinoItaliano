@@ -27,6 +27,14 @@ void main(){
     final h=(await repo.search('cuius')).where((h)=>h.lemma=='qui'&&h.tier==1);
     expect(h.length,2);
   });
+  test('B043 vocabulary and explicitly labelled enclitic suggestions',() async{
+    expect((await repo.search('Miltiadem')).any((h)=>h.lemma=='Miltiades'&&h.tier==1&&!h.segmented),isTrue);
+    expect((await repo.search('idque')).any((h)=>h.lemma=='is'&&h.segmented),isTrue);
+    expect((await repo.search('namque')).any((h)=>h.lemma=='namque'&&h.tier==0&&!h.segmented),isTrue);
+    expect((await repo.search('namque')).any((h)=>h.segmented),isFalse);
+    expect((await repo.search('feceramus')).any((h)=>h.lemma=='facio'&&h.tier==1&&!h.segmented),isTrue);
+    expect((await repo.search('civium')).any((h)=>h.lemma=='civis'&&h.tier==1),isTrue);
+  });
   test('expanded morphology and paradigm listing',() async{
     for(final item in {'aquarum':'aqua','ferunt':'fero','potuerunt':'possum','capiunt':'capio'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
@@ -35,7 +43,7 @@ void main(){
     expect((await repo.allForms(h.id)).any((f)=>f['surface']=='ferunt'),isTrue);
   });
   test('expanded original demo and three morphology fixes',() async{
-    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1000);
+    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1130);
     for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
     }

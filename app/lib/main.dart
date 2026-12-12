@@ -198,7 +198,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       if(error!=null)Padding(padding:const EdgeInsets.all(12),child:Text(error!)),
       if(!busy&&hits.isEmpty)Padding(padding:const EdgeInsets.all(16),child:Text(controller.text.isEmpty&&!savedOnly?'Prova: puellarum, rosae, vis, tulit, cum o puela.':'Nessun risultato nel campione dimostrativo.')),
       Expanded(child:ListView.builder(itemCount:hits.length,itemBuilder:(context,i){
-        final h=hits[i];final label=savedOnly?'Salvato':reverse?'Significato italiano':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
+        final h=hits[i];final label=savedOnly?'Salvato':reverse?'Significato italiano':h.segmented?'Possibile enclitica':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
         return ListTile(selected:selected?.id==h.id,title:Text(h.lemma,style:const TextStyle(fontWeight:FontWeight.w600)),
           subtitle:Text(h.pos+' · '+h.paradigm+'\n'+label+(h.analyses.isEmpty?'':' · '+h.analyses.length.toString()+' analisi')),
           isThreeLine:true,onTap:()=>open(h));
@@ -276,7 +276,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
       return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
-        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1.000 lemmi · bozze non validate'))),
+        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1130 lemmi · bozze non validate'))),
         if(settingsOpen)Flexible(flex:2,child:SingleChildScrollView(child:settings())),
         if(!wide&&showDetail)Align(alignment:Alignment.centerLeft,child:TextButton.icon(onPressed:()=>setState(()=>showDetail=false),icon:const Icon(Icons.arrow_back),label:const Text('Torna alla ricerca'))),
         Expanded(flex:3,child:wide?Row(children:[
