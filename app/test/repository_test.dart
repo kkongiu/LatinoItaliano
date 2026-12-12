@@ -27,6 +27,13 @@ void main(){
     final h=(await repo.search('cuius')).where((h)=>h.lemma=='qui'&&h.tier==1);
     expect(h.length,2);
   });
+  test('B052 notes are linked to the correct sense and examples are labelled',() async{
+    final h=(await repo.search('praefuit')).firstWhere((h)=>h.lemma=='praesum'&&h.tier==1);
+    final notes=await repo.locutions(h.id);
+    expect(notes.any((n)=>n['latin']=='Exercitui praefuit.'&&n['note'].toString().contains('da validare')),isTrue);
+    final impero=(await repo.search('impero')).firstWhere((h)=>h.lemma=='impero'&&h.tier==0);
+    expect((await repo.locutions(impero.id)).any((n)=>n['latin']=='Dux militibus imperat ut proficiscantur.'),isTrue);
+  });
   test('B043 vocabulary and explicitly labelled enclitic suggestions',() async{
     expect((await repo.search('Miltiadem')).any((h)=>h.lemma=='Miltiades'&&h.tier==1&&!h.segmented),isTrue);
     expect((await repo.search('idque')).any((h)=>h.lemma=='is'&&h.segmented),isTrue);
