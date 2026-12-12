@@ -14,7 +14,7 @@ BASE=ROOT/"data/pilot/draft-v0.jsonl"
 def require(condition,message):
     if not condition:raise ValueError(message)
 def apply(output,delta):
-    require(delta["version"]==1 and delta["base"]=="data/pilot/draft-v0.jsonl","wrong base")
+    require(delta["version"] in (1,2) and delta["base"]=="data/pilot/draft-v0.jsonl","wrong base")
     require(delta["status"]=="proposed_pending_independent_review","not a draft")
     base={r["id"]:r for r in map(json.loads,BASE.read_text(encoding="utf-8").splitlines())}
     seen=set()
@@ -53,7 +53,7 @@ def apply(output,delta):
               CREATE TABLE editorial_construction_review(construction_id INTEGER PRIMARY KEY REFERENCES construction(id),
               status TEXT NOT NULL CHECK(status='pending_independent_review'), illustrative INTEGER NOT NULL CHECK(illustrative=1));""")
             db.execute("UPDATE build_metadata SET value='EDITORIAL_STAGING_ONLY' WHERE key='release_status'")
-            db.execute("INSERT INTO build_metadata VALUES('editorial_version','v1-proposed')")
+            db.execute("INSERT INTO build_metadata VALUES('editorial_version',?)",(f'v{delta["version"]}-proposed',))
             db.execute("INSERT INTO editorial_sense_queue SELECT id,'awaiting_review' FROM sense")
             def proposal(eid,e):
                 refs={s:delta["sources"][s] for s in e["source_refs"]}
@@ -107,8 +107,8 @@ def apply(output,delta):
         output.unlink(missing_ok=True)
         raise
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--db",type=Path);args=p.parse_args()
-    delta=json.loads(DELTA.read_text(encoding="utf-8"))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--db",type=Path);p.add_argument("--delta",type=Path,default=DELTA);args=p.parse_args()
+    delta=json.loads(args.delta.read_text(encoding="utf-8"))
     if args.db:result=apply(args.db,delta)
     else:
         with tempfile.TemporaryDirectory() as d:result=apply(Path(d)/"editorial-v1.sqlite",delta)
