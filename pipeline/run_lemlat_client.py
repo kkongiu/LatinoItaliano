@@ -30,6 +30,18 @@ def build_client(folder):
     if cmd("git","-C",str(src),"rev-parse","HEAD").decode().strip()!=REV:
         raise ValueError("unexpected upstream revision")
     ws=src/"lemlat_workspace"
+    # Compatibility patch applied only to the disposable upstream checkout.
+    # Upstream tabLES_dtn.c uses sprintf(dest,"%s ...",dest,...) which is undefined.
+    # Preserve the initial SELECT in a separate immutable buffer.
+    q=ws/"LemLatDB/LemLatDB/tabLES_dtn.c"
+    s=q.read_text()
+    old="char selectRec[MAX_Q_LEN*2];"
+    if s.count(old)!=1 or s.count("selectRec, LESSARIO,")!=3 or s.count("switch (q_mode)")!=1:
+        raise ValueError("unexpected upstream query builder")
+    s=s.replace(old,old+"\n\tchar selectPrefix[MAX_Q_LEN*2];")
+    s=s.replace("switch (q_mode)","strcpy(selectPrefix,selectRec);\n\tswitch (q_mode)",1)
+    s=s.replace("selectRec, LESSARIO,","selectPrefix, LESSARIO,")
+    q.write_text(s)
     target=folder/"compiled";target.mkdir()
     exe=target/"lemlat_client"
     parts=["mysqlUtil","LemLatDB","LemLatLIB","LemLat_client"]
