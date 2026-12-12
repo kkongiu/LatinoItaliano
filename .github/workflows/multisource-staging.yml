@@ -1,0 +1,20 @@
+name: Multisource lexical staging
+on:
+  push:
+    branches: ['experiment/l06-multisource-staging']
+    paths:
+      - 'pipeline/stage_lexical_sources.py'
+      - 'pipeline/test_stage_lexical_sources.py'
+      - '.github/workflows/multisource-staging.yml'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_stage_lexical_sources.py -v
+      - run: python3 pipeline/stage_lexical_sources.py --report reports/local/multisource-staging.json
