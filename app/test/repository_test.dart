@@ -27,6 +27,11 @@ void main(){
     final h=(await repo.search('cuius')).where((h)=>h.lemma=='qui'&&h.tier==1);
     expect(h.length,2);
   });
+  test('B062 original lemma and paradigm additions',() async{
+    for(final item in {'gessit':'gero','defecerat':'deficio','adepti':'adipiscor','patriam':'patria','tyranni':'tyrannus','ducem':'dux'}.entries){
+      expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
+    }
+  });
   test('B052 notes are linked to the correct sense and examples are labelled',() async{
     final h=(await repo.search('praefuit')).firstWhere((h)=>h.lemma=='praesum'&&h.tier==1);
     final notes=await repo.locutions(h.id);
@@ -50,7 +55,7 @@ void main(){
     expect((await repo.allForms(h.id)).any((f)=>f['surface']=='ferunt'),isTrue);
   });
   test('expanded original demo and three morphology fixes',() async{
-    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1130);
+    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1155);
     for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
       expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
     }
