@@ -1,0 +1,14 @@
+# L06 — Database di revisione editoriale
+12 dicembre 2026, 08:01 CET.
+
+## Implementazione e verifiche
+Ramo isolato experiment/l06-editorial-database, derivato dal ramo Dot; nessun merge o modifica ai contenuti dell'app.
+
+- build_editorial_review.py: SQLite separato, 100 lemmi, 111 identità, 331 sensi in coda, 3 fonti storiche, 23 ancore (22 latino-italiano e una inversa), 8 intervalli completi candidati, 12 identità di bozza con corrispondenze. Mapping esplicito: ius 1 del Calonghi = draft-012 (brodo), ius 2 = draft-011 (diritto). Otto collegamenti espliciti, 12 per chiave univoca, 4 per chiave ambigua. Sei riscontri bibliografici e due di reggenza ereditati dall'audit; non ricontrollati contro OCR in questo run. CI https://github.com/kkongiu/LatinoItaliano/actions/runs/48944434319 .
+- index_editorial_candidates.py: indice separato, privo dei testi sorgente, dei locator TEI e JSONL per tutti i lemmi pilota. Primo CI fermato dal cambio checksum Kaikki (https://github.com/kkongiu/LatinoItaliano/actions/runs/48944533169). Secondo CI https://github.com/kkongiu/LatinoItaliano/actions/runs/48944617849: LS invariato, Kaikki riesaminato integralmente e locator rigenerati per il nuovo snapshot. Non riusare i vecchi locator con lo snapshot nuovo. Kaikki 85.313.554 byte, SHA256 1f2c6ebea4aa569057a5d2ff53906d74c3d47eeeae10f31021acfa2fff9d713d, 90.339 record latini, 87.534 forme distinte, 162.537 sensi/analisi, 10.868 candidati di glossa su 5.278 forme distinte. Fonte dinamica; non garantita acquisizione identica futura.
+- Copertura candidato per lemma: LS 100/100, Kaikki 88/100. Locator: 3.074 gruppi di prosa semantica, 1.072 grammaticali, 14.572 citazioni, 1.938 traduzioni candidate di citazioni, 535 glosse italiane candidate. Totale 21.191 riferimenti, non definizioni validate.
+- Coda dei 331 sensi: 14 con intervalli esplicitamente associati da confrontare; 39 da localizzare integralmente e disambiguare; 278 da confrontare con candidati lessicali. Nessun senso italiano validato. Integrità SQLite ok, nessuna FK errata, tabelle di provenienza verificata e status reviewed rimangono vuoti. Solo metriche pubblicate; database temporaneo di staging, nessuna redistribuzione di OCR, testi o glosse sorgente.
+
+## Prossimo passo
+Revisione puntuale dei 14 sensi prioritari di ius (due identità), peto e virtus: confrontare integralmente le scansioni, separare accezioni, reggenze e citazioni; verificare riferimenti nelle opere. Registrare decisione e locator per ciascun senso, correggere eventuali omissioni e predisporre controllo indipendente. Poi completare gli altri 317 sensi, prima dell'estensione a 1000 lemmi. L06 non superato.
+Roadmap aggiornata: rete neurale rinviata a eventuale 1.1 dopo prodotto base validato. Dot aggiornato nelle istruzioni operative; nessun nuovo training.
