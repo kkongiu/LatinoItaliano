@@ -36,7 +36,7 @@ def build_client(folder):
     q=ws/"LemLatDB/LemLatDB/tabLES_dtn.c"
     s=q.read_text()
     old="char selectRec[MAX_Q_LEN*2];"
-    if s.count(old)!=1 or s.count("selectRec, LESSARIO,")!=3 or s.count("switch (q_mode)")!=1:
+    if s.count(old)!=1 or s.count("selectRec, LESSARIO,")!=4 or s.count("switch (q_mode)")!=1:
         raise ValueError("unexpected upstream query builder")
     s=s.replace(old,old+"\n\tchar selectPrefix[MAX_Q_LEN*2];")
     s=s.replace("switch (q_mode)","strcpy(selectPrefix,selectRec);\n\tswitch (q_mode)",1)
