@@ -1,0 +1,393 @@
+{
+  "paradigms": [
+    [
+      "l07-a-069",
+      "pars",
+      "part",
+      "third_i_f"
+    ],
+    [
+      "draft-071",
+      "fortis",
+      "fort",
+      "adj3"
+    ],
+    [
+      "l07-f-042",
+      "portus",
+      "port",
+      "fourth_m"
+    ],
+    [
+      "draft-043",
+      "manus",
+      "man",
+      "fourth_f"
+    ],
+    [
+      "draft-097",
+      "senatus",
+      "senat",
+      "fourth_m"
+    ],
+    [
+      "draft-102",
+      "exercitus",
+      "exercit",
+      "fourth_m"
+    ],
+    [
+      "l07-f-075",
+      "fructus",
+      "fruct",
+      "fourth_m"
+    ],
+    [
+      "draft-040",
+      "rex",
+      "reg",
+      "third_m"
+    ],
+    [
+      "draft-009",
+      "virtus",
+      "virtut",
+      "third_f"
+    ],
+    [
+      "l07-a-041",
+      "nox",
+      "noct",
+      "third_i_f"
+    ],
+    [
+      "l07-a-045",
+      "urbs",
+      "urb",
+      "third_i_f"
+    ],
+    [
+      "draft-048",
+      "corpus",
+      "corpor",
+      "third_n"
+    ],
+    [
+      "draft-049",
+      "tempus",
+      "tempor",
+      "third_n"
+    ],
+    [
+      "draft-050",
+      "tempus",
+      "tempor",
+      "third_n"
+    ],
+    [
+      "draft-051",
+      "mare",
+      "mar",
+      "third_i_n"
+    ],
+    [
+      "l07-c-033",
+      "os",
+      "or",
+      "third_n"
+    ],
+    [
+      "l07-c-034",
+      "os",
+      "oss",
+      "third_n"
+    ]
+  ],
+  "reviews": [
+    {
+      "id": "l07-a-080",
+      "order": 2,
+      "expected_gloss": "profondo",
+      "decision": "split_candidate",
+      "note": "Distinguere l'aggettivo profondo dal neutro sostantivato altum, mare aperto. Non usare l'esempio virgiliano come prova del solo aggettivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-069",
+      "order": 1,
+      "expected_gloss": "parte, porzione",
+      "decision": "retain_candidate",
+      "note": "Partes può essere accusativo o nominativo plurale; il contesto determina la funzione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-071",
+      "order": 2,
+      "expected_gloss": "coraggioso",
+      "decision": "retain_candidate",
+      "note": "Il superlativo fortissimus può esprimere grado assoluto o relativo; non aggiungere automaticamente un comparativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-042",
+      "order": 1,
+      "expected_gloss": "porto, approdo",
+      "decision": "retain_candidate",
+      "note": "Portu è ablativo singolare; in portu esprime stato in luogo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-033",
+      "order": 1,
+      "expected_gloss": "bocca, apertura",
+      "decision": "retain_candidate",
+      "note": "Distinguere dall'omonimo os ossis con genitivo e contesto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-034",
+      "order": 1,
+      "expected_gloss": "osso",
+      "decision": "retain_candidate",
+      "note": "Distinguere dall'omonimo os oris; non confondere ossa con osa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-053",
+      "order": 1,
+      "expected_gloss": "popolo, comunità politica",
+      "decision": "retain_candidate",
+      "note": "Maschile; non fondere con il nome femminile dell'albero.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-102",
+      "order": 1,
+      "expected_gloss": "pioppo",
+      "decision": "retain_candidate",
+      "note": "Femminile; l'accordo dell'aggettivo può essere indicativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-013",
+      "order": 1,
+      "expected_gloss": "cadere, tramontare",
+      "decision": "retain_candidate",
+      "note": "Verbo intransitivo, ad esempio col sole come soggetto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-014",
+      "order": 1,
+      "expected_gloss": "uccidere, abbattere",
+      "decision": "retain_candidate",
+      "note": "Verbo transitivo; distinguere il diverso supino.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-084",
+      "order": 1,
+      "expected_gloss": "bestiame, gregge",
+      "decision": "retain_candidate",
+      "note": "Neutro collettivo; non assegnare automaticamente ogni forma a questa identità.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-085",
+      "order": 1,
+      "expected_gloss": "capo di bestiame, animale domestico",
+      "decision": "retain_candidate",
+      "note": "Femminile, valore individuale; possibili sovrapposizioni semantiche da verificare.",
+      "status": "pending_independent_review"
+    }
+  ],
+  "ranking_rules": [
+    {
+      "id": "l07-c-033",
+      "order": 1,
+      "cues": [
+        "aperire",
+        "aperuit",
+        "loquitur",
+        "lingua"
+      ]
+    },
+    {
+      "id": "l07-c-034",
+      "order": 1,
+      "cues": [
+        "frangere",
+        "fregit",
+        "fractum",
+        "fracta"
+      ]
+    },
+    {
+      "id": "l07-a-053",
+      "order": 1,
+      "cues": [
+        "romanus",
+        "romani",
+        "ciues",
+        "senatus"
+      ]
+    },
+    {
+      "id": "l07-a-102",
+      "order": 1,
+      "cues": [
+        "alta",
+        "arbor",
+        "frondes"
+      ]
+    },
+    {
+      "id": "l07-b-013",
+      "order": 1,
+      "cues": [
+        "sol",
+        "luna",
+        "sidus"
+      ]
+    },
+    {
+      "id": "l07-b-014",
+      "order": 1,
+      "cues": [
+        "hostem",
+        "militem",
+        "gladio"
+      ]
+    }
+  ],
+  "morphology_probes": [
+    {
+      "surface": "partis",
+      "id": "l07-a-069"
+    },
+    {
+      "surface": "partibus",
+      "id": "l07-a-069"
+    },
+    {
+      "surface": "partem",
+      "id": "l07-a-069"
+    },
+    {
+      "surface": "fortiores",
+      "id": "draft-071"
+    },
+    {
+      "surface": "fortissimo",
+      "id": "draft-071"
+    },
+    {
+      "surface": "fortissimae",
+      "id": "draft-071"
+    },
+    {
+      "surface": "portuum",
+      "id": "l07-f-042"
+    },
+    {
+      "surface": "portibus",
+      "id": "l07-f-042"
+    },
+    {
+      "surface": "portum",
+      "id": "l07-f-042"
+    },
+    {
+      "surface": "manuum",
+      "id": "draft-043"
+    },
+    {
+      "surface": "manibus",
+      "id": "draft-043"
+    },
+    {
+      "surface": "senatu",
+      "id": "draft-097"
+    },
+    {
+      "surface": "senatuum",
+      "id": "draft-097"
+    },
+    {
+      "surface": "exercitibus",
+      "id": "draft-102"
+    },
+    {
+      "surface": "fructuum",
+      "id": "l07-f-075"
+    },
+    {
+      "surface": "regibus",
+      "id": "draft-040"
+    },
+    {
+      "surface": "regem",
+      "id": "draft-040"
+    },
+    {
+      "surface": "virtutibus",
+      "id": "draft-009"
+    },
+    {
+      "surface": "virtutem",
+      "id": "draft-009"
+    },
+    {
+      "surface": "noctium",
+      "id": "l07-a-041"
+    },
+    {
+      "surface": "noctibus",
+      "id": "l07-a-041"
+    },
+    {
+      "surface": "urbium",
+      "id": "l07-a-045"
+    },
+    {
+      "surface": "urbem",
+      "id": "l07-a-045"
+    },
+    {
+      "surface": "corporibus",
+      "id": "draft-048"
+    },
+    {
+      "surface": "corporis",
+      "id": "draft-048"
+    },
+    {
+      "surface": "temporibus",
+      "id": "draft-049"
+    },
+    {
+      "surface": "temporibus",
+      "id": "draft-050"
+    },
+    {
+      "surface": "maria",
+      "id": "draft-051"
+    },
+    {
+      "surface": "marium",
+      "id": "draft-051"
+    },
+    {
+      "surface": "oris",
+      "id": "l07-c-033"
+    },
+    {
+      "surface": "ossibus",
+      "id": "l07-c-034"
+    },
+    {
+      "surface": "ossa",
+      "id": "l07-c-034"
+    }
+  ]
+}

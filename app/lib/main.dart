@@ -81,7 +81,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   final controller=TextEditingController();
   List<SearchHit> hits=[];
   SearchHit? selected;
-  List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[];
+  List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[];
   bool reverse=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
   bool showDetail=false,settingsOpen=false;
   String? error;
@@ -125,13 +125,15 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
+      final notes=await widget.repo.annotations(h.id);
+      final phrases=await widget.repo.locutions(h.id);
       final grammar=await widget.repo.formDetails(h.id,controller.text);
       final isSaved=await widget.repo.isSaved(h.id);
       if(!mounted||seq!=detailSerial)return;
-      setState((){senses=data;formDetails=grammar;saved=isSaved;detailBusy=false;});
+      setState((){senses=data;annotations=notes;locutions=phrases;formDetails=grammar;saved=isSaved;detailBusy=false;});
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
@@ -236,6 +238,14 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
         Text((focusIndex+1).toString()+' di '+all.length.toString()),
         OutlinedButton(onPressed:focusIndex<all.length-1?()=>setState(()=>focusIndex++):null,child:const Text('Successiva')),
       ]),
+      if(annotations.isNotEmpty)...[
+        const Text('Note redazionali (bozza)',style:TextStyle(fontWeight:FontWeight.bold)),
+        for(final n in annotations)Text('${n['sort_order']}. ${n['note']}',style:reading),
+      ],
+      if(locutions.isNotEmpty)...[
+        const Text('Locuzioni (bozza)',style:TextStyle(fontWeight:FontWeight.bold)),
+        for(final l in locutions)ListTile(contentPadding:EdgeInsets.zero,title:Text(l['latin'] as String),subtitle:Text(l['italian'] as String)),
+      ],
       const SizedBox(height:16),const Text('Contenuti dimostrativi non validati: non utilizzare come vocabolario definitivo.'),
     ]));
   }
@@ -247,7 +257,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     ]),body:SafeArea(child:LayoutBuilder(builder:(context,c){
       final wide=c.maxWidth>=850;
       return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
-        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 100 lemmi · bozze non validate'))),
+        Material(color:Theme.of(context).colorScheme.secondaryContainer,child:const Padding(padding:EdgeInsets.all(8),child:Text('PROTOTIPO OFFLINE · 1.000 lemmi · bozze non validate'))),
         if(settingsOpen)Flexible(flex:2,child:SingleChildScrollView(child:settings())),
         if(!wide&&showDetail)Align(alignment:Alignment.centerLeft,child:TextButton.icon(onPressed:()=>setState(()=>showDetail=false),icon:const Icon(Icons.arrow_back),label:const Text('Torna alla ricerca'))),
         Expanded(flex:3,child:wide?Row(children:[

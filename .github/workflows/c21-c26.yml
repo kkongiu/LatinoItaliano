@@ -1,0 +1,41 @@
+name: C21-C26 offline original demo
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'app/**'
+      - 'pipeline/build_c21_c26.py'
+      - 'pipeline/test_build_c21_c26.py'
+      - 'data/expansion/c21-c26-original.json'
+      - '.github/workflows/c21-c26.yml'
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_c21_c26.py -v
+      - run: python3 pipeline/build_c21_c26.py --db build/c26.sqlite
+      - run: python3 pipeline/release_audit.py --db build/c26.sqlite --expect-blocked
+  flutter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: bash app/bootstrap.sh
+      - working-directory: build/flutter_app
+        run: flutter pub get
+      - working-directory: build/flutter_app
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - working-directory: build/flutter_app
+        run: flutter test

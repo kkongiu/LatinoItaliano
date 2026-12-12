@@ -20,6 +20,17 @@ void main(){
   });
   tearDown(() async {await prefs.close();});
   tearDownAll(() async {await dictionary.close();});
+  test('expanded original demo and three morphology fixes',() async{
+    expect((await dictionary.rawQuery('SELECT count(DISTINCT search_key) AS n FROM entry')).first['n'],1000);
+    for(final item in {'partes':'pars','fortissimi':'fortis','portu':'portus'}.entries){
+      expect((await repo.search(item.key)).any((h)=>h.lemma==item.value&&h.tier<=1),isTrue);
+    }
+    final h=(await repo.search('os')).firstWhere((h)=>h.tier==0&&h.paradigm.contains('oris'));
+    expect(await repo.annotations(h.id),isNotEmpty);
+    expect(await repo.contextSuggestions(h.id,'os aperire'),isNotEmpty);
+    expect(await repo.contextSuggestions(h.id,'ignotum'),isEmpty);
+    expect(await repo.senses(h.id),isNotEmpty);
+  });
   test('actual database: all four analyses of rosae survive',() async{
     final hits=await repo.search('rosae');
     expect(hits.first.lemma,'rosa');

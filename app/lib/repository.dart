@@ -11,7 +11,7 @@ class DictionaryRepository {
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
     await Directory(root).create(recursive:true);
-    final path=p.join(root,'learning-demo-v1.sqlite');
+    final path=p.join(root,'learning-demo-c26.sqlite');
     if(!await File(path).exists()) {
       final bytes=await rootBundle.load('assets/learning-demo.sqlite');
       final tmp=File('$path.tmp');
@@ -105,6 +105,25 @@ class DictionaryRepository {
       WHERE s.entry_id=? AND p.profile_id=? AND t.lang='it'
       ORDER BY p.priority DESC,s.sort_order''',[id,profile]);
 
+  Future<List<Map<String,Object?>>> annotations(int id) => db.rawQuery('''SELECT s.sort_order,n.note,n.decision
+      FROM demo_editorial_note n JOIN sense s ON s.id=n.sense_id WHERE s.entry_id=? ORDER BY s.sort_order''',[id]);
+  Future<List<Map<String,Object?>>> locutions(int id) => db.rawQuery('''SELECT s.sort_order,l.latin,l.italian,l.note
+      FROM demo_locution l JOIN sense s ON s.id=l.sense_id WHERE s.entry_id=? ORDER BY s.sort_order,l.latin''',[id]);
+  Future<List<Map<String,Object?>>> contextSuggestions(int id,String context) async {
+    final words=RegExp(r'[A-Za-zÀ-ž]+').allMatches(context).map((m)=>latinKey(m.group(0)!)).toSet();
+    if(words.isEmpty)return [];
+    final rows=await db.rawQuery('''SELECT s.id,s.sort_order,t.text,c.cue FROM demo_context_cue c
+      JOIN sense s ON s.id=c.sense_id JOIN sense_text t ON t.sense_id=s.id
+      WHERE s.entry_id=? AND t.lang='it' ORDER BY s.sort_order''',[id]);
+    final scores=<int,int>{};final hits=<int,Map<String,Object?>>{};
+    for(final r in rows){if(words.contains(r['cue'])){
+      final sid=r['id'] as int;scores[sid]=(scores[sid]??0)+1;hits[sid]=r;
+    }}
+    final out=hits.values.toList();out.sort((a,b){
+      final d=scores[b['id']]!.compareTo(scores[a['id']]!);
+      return d!=0?d:(a['sort_order'] as int).compareTo(b['sort_order'] as int);
+    });return out;
+  }
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
   Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
       SELECT f.surface,f.analysis_it,g.label_it,g.explanation_it FROM form f
