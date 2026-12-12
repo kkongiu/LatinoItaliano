@@ -1,0 +1,23 @@
+name: C05-C07 editorial enrichment
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/c05-c07-proposals-v1.json'
+      - 'data/expansion/governance-proposals-v1.json'
+      - 'pipeline/build_c05_c07.py'
+      - 'pipeline/test_build_c05_c07.py'
+      - '.github/workflows/c05-c07.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_governance_proposals.py -v
+      - run: python3 -m unittest discover -s pipeline -p test_build_c05_c07.py -v
+      - run: python3 pipeline/build_c05_c07.py --db build/enrichment.sqlite
+      - run: python3 pipeline/release_audit.py --db build/enrichment.sqlite --expect-blocked

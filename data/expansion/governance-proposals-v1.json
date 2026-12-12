@@ -45,6 +45,18 @@
     "impersonal": {
       "url": "https://dcc.dickinson.edu/grammar/latin/infinitive-subject-impersonal",
       "locator": "Impersonal constructions; candidate grammar reference"
+    },
+    "aci_checked": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/other-uses-infinitive",
+      "locator": "Infinitive with subject accusative, §579; general rule checked 2026-12-12"
+    },
+    "peto_checked": {
+      "url": "https://logeion.uchicago.edu/peto",
+      "locator": "Lewis & Short, peto, request with ab and ablative; consulted 2026-12-12"
+    },
+    "volitive_checked": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/substantive-clauses-purpose",
+      "locator": "§563, command, wish, fear; general rule checked 2026-12-12"
     }
   },
   "proposals": [
@@ -646,6 +658,206 @@
       "role": "action",
       "source": "impersonal",
       "note": "Infinito dell'azione conveniente, anche con accusativo della persona.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-018",
+      "order": 1,
+      "expected_gloss": "sapere, conoscere",
+      "frame": "aci",
+      "role": "known_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per ciò che si sa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-019",
+      "order": 1,
+      "expected_gloss": "comprendere, capire",
+      "frame": "aci",
+      "role": "understood_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per il contenuto compreso.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-020",
+      "order": 2,
+      "expected_gloss": "accorgersi, comprendere",
+      "frame": "aci",
+      "role": "perceived_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per la constatazione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-020",
+      "order": 3,
+      "expected_gloss": "pensare, essere di un certo parere",
+      "frame": "aci",
+      "role": "opinion",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per l'opinione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-021",
+      "order": 1,
+      "expected_gloss": "venire a conoscere, apprendere",
+      "frame": "aci",
+      "role": "known_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per la notizia appresa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-031",
+      "order": 3,
+      "expected_gloss": "apprendere per sentito dire",
+      "frame": "aci",
+      "role": "reported_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per il contenuto udito.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-008",
+      "order": 2,
+      "expected_gloss": "riferire",
+      "frame": "aci",
+      "role": "reported_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per il fatto riferito.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-030",
+      "order": 3,
+      "expected_gloss": "comprendere",
+      "frame": "aci",
+      "role": "perceived_proposition",
+      "source": "aci_checked",
+      "note": "Accusativo e infinito per ciò che si constata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-007",
+      "order": 1,
+      "expected_gloss": "desiderare, bramare",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito per l'azione desiderata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-007",
+      "order": 1,
+      "expected_gloss": "desiderare, bramare",
+      "frame": "aci",
+      "role": "desired_event",
+      "source": "volitive_checked",
+      "note": "Accusativo e infinito possibile per evento con soggetto espresso.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-009",
+      "order": 2,
+      "expected_gloss": "pregare, supplicare",
+      "frame": "ut_clause",
+      "role": "request",
+      "source": "volitive_checked",
+      "note": "Ut/ne con congiuntivo per la richiesta.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-i-031",
+      "order": 1,
+      "expected_gloss": "scongiurare, supplicare",
+      "frame": "ut_clause",
+      "role": "request",
+      "source": "volitive_checked",
+      "note": "Ut/ne con congiuntivo per la supplica.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-i-032",
+      "order": 1,
+      "expected_gloss": "pregare, supplicare",
+      "frame": "ut_clause",
+      "role": "request",
+      "source": "volitive_checked",
+      "note": "Ut/ne con congiuntivo per la preghiera.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-i-033",
+      "order": 1,
+      "expected_gloss": "chiedere, esigere",
+      "frame": "double_acc",
+      "role": "person+thing",
+      "source": "double_acc",
+      "note": "Persona e cosa richiesta possono comparire in accusativo; verificare l'uso concreto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-i-035",
+      "order": 1,
+      "expected_gloss": "chiedere, pretendere",
+      "frame": "ut_clause",
+      "role": "request",
+      "source": "volitive_checked",
+      "note": "Ut/ne con congiuntivo per quanto si richiede.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 3,
+      "expected_gloss": "chiedere, domandare",
+      "frame": "acc",
+      "role": "requested_thing",
+      "source": "peto_checked",
+      "note": "Accusativo della cosa richiesta, persona da cui si chiede con ab e ablativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 5,
+      "expected_gloss": "aspirare a una carica",
+      "frame": "acc",
+      "role": "office",
+      "source": "peto_checked",
+      "note": "Accusativo della carica cui si aspira.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-026",
+      "order": 1,
+      "expected_gloss": "essere assente, lontano",
+      "frame": "abl",
+      "role": "point_of_separation",
+      "source": "ablative",
+      "note": "Ab e ablativo per il luogo da cui si è lontani.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-017",
+      "order": 1,
+      "expected_gloss": "ricordare, richiamare alla mente",
+      "frame": "gen",
+      "role": "remembered_thing",
+      "source": "genitive",
+      "note": "Genitivo possibile; verificare anche accusativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-017",
+      "order": 1,
+      "expected_gloss": "ricordare, richiamare alla mente",
+      "frame": "acc",
+      "role": "remembered_thing",
+      "source": "genitive",
+      "note": "Accusativo possibile, secondo il significato.",
       "status": "pending_independent_review"
     }
   ]

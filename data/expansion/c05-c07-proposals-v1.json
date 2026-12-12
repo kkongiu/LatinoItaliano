@@ -1,0 +1,723 @@
+{
+  "version": 1,
+  "status": "pending_independent_review",
+  "sources": {
+    "caesar": {
+      "author": "Cesare",
+      "work": "De bello Gallico",
+      "url": "https://thelatinlibrary.com/caesar/gallic/gall1.shtml"
+    },
+    "cicero": {
+      "author": "Cicerone",
+      "work": "In Catilinam I",
+      "url": "https://old.www.thelatinlibrary.com/cicero/cat1.shtml"
+    },
+    "vergil": {
+      "author": "Virgilio",
+      "work": "Eneide",
+      "url": "https://www.thelatinlibrary.com/virgil/virgil1.html"
+    },
+    "livy": {
+      "author": "Livio",
+      "work": "Ab urbe condita, Praefatio",
+      "url": "https://185.52.149.97www.thelatinlibrary.com/livy/liv.pr.shtml"
+    },
+    "ls_peto": {
+      "author": "Lewis & Short",
+      "work": "A Latin Dictionary, peto",
+      "url": "https://logeion.uchicago.edu/peto"
+    },
+    "ls_virtus": {
+      "author": "Lewis & Short",
+      "work": "A Latin Dictionary, virtus",
+      "url": "https://logeion.uchicago.edu/virtus"
+    },
+    "ls_ius": {
+      "author": "Lewis & Short",
+      "work": "A Latin Dictionary, ius / ius2",
+      "url": "https://logeion.uchicago.edu/ius"
+    }
+  },
+  "locutions": [
+    {
+      "id": "draft-001",
+      "order": 6,
+      "expected_gloss": "stato, realtà",
+      "latin": "res publica",
+      "italian": "Stato, comunità politica",
+      "note": "Locuzione nominale; non tradurre sempre parola per parola.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 2,
+      "expected_gloss": "fare, compiere",
+      "latin": "gratias agere",
+      "italian": "ringraziare",
+      "note": "Accusativo plurale gratias; dativo del destinatario.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 4,
+      "expected_gloss": "trascorrere il tempo",
+      "latin": "vitam agere",
+      "italian": "trascorrere la vita",
+      "note": "Accusativo della durata o della vita.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-002",
+      "order": 3,
+      "expected_gloss": "trattare, discutere",
+      "latin": "de pace agere",
+      "italian": "trattare della pace",
+      "note": "De con ablativo per l'argomento.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 5,
+      "expected_gloss": "proporre una legge",
+      "latin": "legem ferre",
+      "italian": "proporre una legge",
+      "note": "Uso politico del verbo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-003",
+      "order": 3,
+      "expected_gloss": "sopportare, tollerare",
+      "latin": "moleste ferre",
+      "italian": "sopportare a malincuore",
+      "note": "Avverbio che precisa l'atteggiamento.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 1,
+      "expected_gloss": "calcolo, conto",
+      "latin": "rationem reddere",
+      "italian": "rendere conto",
+      "note": "Espressione contabile o giustificativa.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-004",
+      "order": 5,
+      "expected_gloss": "rapporto, proporzione",
+      "latin": "pro rata parte",
+      "italian": "in proporzione",
+      "note": "Formula illustrativa; collegamento semantico al rapporto.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 3,
+      "expected_gloss": "chiedere, domandare",
+      "latin": "pacem petere",
+      "italian": "chiedere la pace",
+      "note": "Cosa chiesta in accusativo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 5,
+      "expected_gloss": "aspirare a una carica",
+      "latin": "consulatum petere",
+      "italian": "candidarsi al consolato",
+      "note": "Uso elettorale.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-010",
+      "order": 1,
+      "expected_gloss": "costume, usanza",
+      "latin": "mos maiorum",
+      "italian": "tradizione degli antenati",
+      "note": "Genitivo plurale maiorum.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-011",
+      "order": 3,
+      "expected_gloss": "facoltà, prerogativa",
+      "latin": "iure suo uti",
+      "italian": "esercitare il proprio diritto",
+      "note": "Utor con ablativo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-013",
+      "order": 3,
+      "expected_gloss": "trovarsi",
+      "latin": "domi esse",
+      "italian": "essere a casa",
+      "note": "Locativo domi.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-015",
+      "order": 1,
+      "expected_gloss": "dare, consegnare",
+      "latin": "operam dare",
+      "italian": "dedicarsi, impegnarsi",
+      "note": "Accusativo operam; dativo o altra specificazione del fine.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-015",
+      "order": 2,
+      "expected_gloss": "concedere",
+      "latin": "veniam dare",
+      "italian": "concedere il perdono",
+      "note": "Dativo del destinatario.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-023",
+      "order": 1,
+      "expected_gloss": "fare, compiere",
+      "latin": "iter facere",
+      "italian": "fare un viaggio, marciare",
+      "note": "Uso narrativo e militare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-023",
+      "order": 1,
+      "expected_gloss": "fare, compiere",
+      "latin": "bellum facere",
+      "italian": "fare guerra",
+      "note": "Locuzione militare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-026",
+      "order": 4,
+      "expected_gloss": "prendere in moglie",
+      "latin": "uxorem ducere",
+      "italian": "sposare una donna",
+      "note": "Uso matrimoniale.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-027",
+      "order": 1,
+      "expected_gloss": "prendere, afferrare",
+      "latin": "arma capere",
+      "italian": "prendere le armi",
+      "note": "Iniziare a combattere.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-028",
+      "order": 1,
+      "expected_gloss": "mandare, inviare",
+      "latin": "legatos mittere",
+      "italian": "inviare ambasciatori",
+      "note": "Espressione diplomatica.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-032",
+      "order": 3,
+      "expected_gloss": "considerare",
+      "latin": "pro certo habere",
+      "italian": "ritenere certo",
+      "note": "Pro con ablativo; giudizio.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-034",
+      "order": 1,
+      "expected_gloss": "porre, collocare",
+      "latin": "castra ponere",
+      "italian": "accamparsi",
+      "note": "Uso militare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-043",
+      "order": 1,
+      "expected_gloss": "mano",
+      "latin": "manu propria",
+      "italian": "di propria mano",
+      "note": "Ablativo di mezzo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-044",
+      "order": 2,
+      "expected_gloss": "data, termine",
+      "latin": "diem dicere",
+      "italian": "fissare un giorno",
+      "note": "Può riferirsi anche a convocazione giudiziaria; contesto necessario.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-052",
+      "order": 1,
+      "expected_gloss": "guerra",
+      "latin": "bellum gerere",
+      "italian": "condurre una guerra",
+      "note": "Espressione militare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-053",
+      "order": 2,
+      "expected_gloss": "accordo",
+      "latin": "pacem facere",
+      "italian": "concludere la pace",
+      "note": "Uso diplomatico.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-054",
+      "order": 1,
+      "expected_gloss": "viaggio",
+      "latin": "iter facere",
+      "italian": "compiere un viaggio",
+      "note": "Consultabile anche sotto facio.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-107",
+      "order": 4,
+      "expected_gloss": "intenzione",
+      "latin": "in animo habere",
+      "italian": "avere intenzione",
+      "note": "In con ablativo; spesso infinito.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-107",
+      "order": 3,
+      "expected_gloss": "coraggio",
+      "latin": "animum recipere",
+      "italian": "riprendere coraggio",
+      "note": "Uso figurato.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-105",
+      "order": 4,
+      "expected_gloss": "parola data",
+      "latin": "fidem servare",
+      "italian": "mantenere la parola",
+      "note": "Uso etico.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-043",
+      "order": 2,
+      "expected_gloss": "segnale",
+      "latin": "signum dare",
+      "italian": "dare il segnale",
+      "note": "Uso militare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-048",
+      "order": 1,
+      "expected_gloss": "aiuto, soccorso",
+      "latin": "auxilium ferre",
+      "italian": "portare soccorso",
+      "note": "Dativo possibile del beneficiario.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-051",
+      "order": 1,
+      "expected_gloss": "pericolo, rischio",
+      "latin": "in periculo esse",
+      "italian": "essere in pericolo",
+      "note": "In con ablativo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-052",
+      "order": 1,
+      "expected_gloss": "causa, motivo",
+      "latin": "honoris causa",
+      "italian": "a titolo d'onore",
+      "note": "Causa posposto al genitivo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-052",
+      "order": 1,
+      "expected_gloss": "opinione, parere",
+      "latin": "sententiam dicere",
+      "italian": "esprimere il proprio parere",
+      "note": "Uso deliberativo.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-061",
+      "order": 2,
+      "expected_gloss": "lettera, scritto, cultura (pl.)",
+      "latin": "litteras dare",
+      "italian": "inviare una lettera",
+      "note": "Plurale con valore epistolare.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-012",
+      "order": 1,
+      "expected_gloss": "usare, servirsi di (ablativo)",
+      "latin": "consilio uti",
+      "italian": "avvalersi di un consiglio",
+      "note": "Ablativo retto da utor.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-015",
+      "order": 2,
+      "expected_gloss": "essere diverso, distinguersi",
+      "latin": "inter se differre",
+      "italian": "differire fra loro",
+      "note": "Reciprocità.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-e-003",
+      "order": 2,
+      "expected_gloss": "come, che (in confronti)",
+      "latin": "idem atque",
+      "italian": "lo stesso di",
+      "note": "Comparazione.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-004",
+      "order": 2,
+      "expected_gloss": "provvedere a (dativo)",
+      "latin": "rei publicae consulere",
+      "italian": "provvedere allo Stato",
+      "note": "Dativo del beneficiario.",
+      "origin": "original_illustrative",
+      "status": "pending_independent_review"
+    }
+  ],
+  "examples": [
+    {
+      "id": "draft-064",
+      "order": 2,
+      "expected_gloss": "tutto",
+      "source": "caesar",
+      "locator": "1.1.1",
+      "latin": "Gallia est omnis divisa in partes tres",
+      "italian": "La Gallia è tutta divisa in tre parti.",
+      "surface": "omnis",
+      "note": "Qui omnis ha valore totalizzante, non distributivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-069",
+      "order": 1,
+      "expected_gloss": "parte, porzione",
+      "source": "caesar",
+      "locator": "1.1.1",
+      "latin": "Gallia est omnis divisa in partes tres",
+      "italian": "La Gallia è tutta divisa in tre parti.",
+      "surface": "partes",
+      "note": "Partes è accusativo plurale dopo in.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-024",
+      "order": 1,
+      "expected_gloss": "dividere, separare",
+      "source": "caesar",
+      "locator": "1.1.1",
+      "latin": "Gallia est omnis divisa in partes tres",
+      "italian": "La Gallia è tutta divisa in tre parti.",
+      "surface": "divisa",
+      "note": "Participio perfetto passivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-068",
+      "order": 2,
+      "expected_gloss": "lingua, idioma",
+      "source": "caesar",
+      "locator": "1.1.2",
+      "latin": "Hi omnes lingua, institutis, legibus inter se differunt",
+      "italian": "Tutti costoro differiscono tra loro per lingua, istituzioni e leggi.",
+      "surface": "lingua",
+      "note": "Ablativo di limitazione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-f-015",
+      "order": 2,
+      "expected_gloss": "essere diverso, distinguersi",
+      "source": "caesar",
+      "locator": "1.1.2",
+      "latin": "Hi omnes lingua, institutis, legibus inter se differunt",
+      "italian": "Tutti costoro differiscono tra loro per lingua, istituzioni e leggi.",
+      "surface": "differunt",
+      "note": "Terza persona plurale; inter se indica reciprocità.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-010",
+      "order": 1,
+      "expected_gloss": "costume, usanza",
+      "source": "cicero",
+      "locator": "1.2",
+      "latin": "O tempora, o mores!",
+      "italian": "O tempi, o costumi!",
+      "surface": "mores",
+      "note": "Accusativo esclamativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-049",
+      "order": 1,
+      "expected_gloss": "tempo",
+      "source": "cicero",
+      "locator": "1.2",
+      "latin": "O tempora, o mores!",
+      "italian": "O tempi, o costumi!",
+      "surface": "tempora",
+      "note": "Plurale di tempus nel senso temporale, non anatomico.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-104",
+      "order": 1,
+      "expected_gloss": "consiglio",
+      "source": "cicero",
+      "locator": "1.3",
+      "latin": "non deest rei publicae consilium neque auctoritas huius ordinis",
+      "italian": "Allo Stato non mancano il senno deliberativo né l'autorità di questo ordine.",
+      "surface": "consilium",
+      "note": "La resa precisa del senso politico resta da affinare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-028",
+      "order": 1,
+      "expected_gloss": "mancare, venir meno",
+      "source": "cicero",
+      "locator": "1.3",
+      "latin": "non deest rei publicae consilium neque auctoritas huius ordinis",
+      "italian": "Allo Stato non mancano il senno deliberativo né l'autorità di questo ordine.",
+      "surface": "deest",
+      "note": "Rei publicae è dativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-039",
+      "order": 1,
+      "expected_gloss": "armi, armamento",
+      "source": "vergil",
+      "locator": "1.1",
+      "latin": "Arma virumque cano",
+      "italian": "Canto le armi e l'uomo.",
+      "surface": "Arma",
+      "note": "Accusativo plurale; l'interpretazione metonimica guerra è alternativa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-056",
+      "order": 1,
+      "expected_gloss": "uomo adulto",
+      "source": "vergil",
+      "locator": "1.1",
+      "latin": "Arma virumque cano",
+      "italian": "Canto le armi e l'uomo.",
+      "surface": "virumque",
+      "note": "Accusativo virum con enclitica -que; si riferisce a Enea.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-018",
+      "order": 1,
+      "expected_gloss": "sapere, conoscere",
+      "source": "livy",
+      "locator": "praef. 1",
+      "latin": "nec satis scio nec, si sciam, dicere ausim",
+      "italian": "Non lo so abbastanza, né, se lo sapessi, oserei dirlo.",
+      "surface": "scio",
+      "note": "Il contenuto è anticipato da interrogativa indiretta nel contesto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-024",
+      "order": 1,
+      "expected_gloss": "dire",
+      "source": "livy",
+      "locator": "praef. 1",
+      "latin": "nec satis scio nec, si sciam, dicere ausim",
+      "italian": "Non lo so abbastanza, né, se lo sapessi, oserei dirlo.",
+      "surface": "dicere",
+      "note": "Infinito complementare di ausim.",
+      "status": "pending_independent_review"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "draft-008",
+      "order": 1,
+      "expected_gloss": "dirigersi verso, tendere a una meta",
+      "source": "ls_peto",
+      "decision": "retain_candidate",
+      "note": "Movement toward destination supported; no necessary successful arrival.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 2,
+      "expected_gloss": "assalire, attaccare; mirare a un bersaglio",
+      "source": "ls_peto",
+      "decision": "split_candidate",
+      "note": "Separate hostile assault from aiming at a target.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 3,
+      "expected_gloss": "chiedere, domandare",
+      "source": "ls_peto",
+      "decision": "retain_candidate",
+      "note": "Request construction with ab and ablative of person supported.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-008",
+      "order": 4,
+      "expected_gloss": "cercare di ottenere, procurarsi",
+      "source": "ls_peto",
+      "decision": "retain_candidate",
+      "note": "Seeking something distinct from actual acquisition.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-009",
+      "order": 1,
+      "expected_gloss": "valore, coraggio",
+      "source": "ls_virtus",
+      "decision": "retain_candidate",
+      "note": "Military courage is supported.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-009",
+      "order": 2,
+      "expected_gloss": "virtù morale",
+      "source": "ls_virtus",
+      "decision": "retain_candidate",
+      "note": "Moral excellence is supported.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-009",
+      "order": 3,
+      "expected_gloss": "merito, eccellenza",
+      "source": "ls_virtus",
+      "decision": "retain_candidate",
+      "note": "Worth/excellence supported; verify register.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-009",
+      "order": 4,
+      "expected_gloss": "capacità, qualità",
+      "source": "ls_virtus",
+      "decision": "retain_candidate",
+      "note": "Capacity supported; quality broadly stated and needs contexts.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-011",
+      "order": 1,
+      "expected_gloss": "diritto, giustizia",
+      "source": "ls_ius",
+      "decision": "split_candidate",
+      "note": "Justice and a right should be distinguished.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-011",
+      "order": 2,
+      "expected_gloss": "norma giuridica",
+      "source": "ls_ius",
+      "decision": "retain_candidate",
+      "note": "Legal sense supported, distinguish lex.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-011",
+      "order": 3,
+      "expected_gloss": "facoltà, prerogativa",
+      "source": "ls_ius",
+      "decision": "retain_candidate",
+      "note": "Right or authority supported; exact contexts needed.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-012",
+      "order": 1,
+      "expected_gloss": "brodo, sugo",
+      "source": "ls_ius",
+      "decision": "retain_candidate",
+      "note": "Food homonym explicitly distinct; not related to juridical meaning.",
+      "relation": "lexical_reference_candidate",
+      "status": "pending_independent_review"
+    }
+  ]
+}
