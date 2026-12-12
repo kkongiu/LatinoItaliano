@@ -21,11 +21,23 @@ jobs:
       - name: Download exact successful build artifact
         uses: actions/download-artifact@v4
         with:
-          name: latinoitaliano-pwa-testing
+          name: github-pages
           run-id: 49023209809
           github-token: ${{ github.token }}
           repository: kkongiu/LatinoItaliano
-          path: tested
+          path: pages-artifact
+      - name: Extract exact Pages archive including hidden files
+        run: |
+          mkdir tested
+          python3 - <<'PY'
+          import tarfile
+          from pathlib import Path
+          archive=Path('pages-artifact/artifact.tar')
+          assert archive.is_file(),list(Path('pages-artifact').iterdir())
+          with tarfile.open(archive) as t:
+              assert all(m.isfile() or m.isdir() for m in t.getmembers())
+              t.extractall('tested',filter='data')
+          PY
       - name: Check tested files before staging
         run: |
           python3 - <<'PY'
@@ -57,7 +69,8 @@ jobs:
               assert rel in allowed,rel
               if (dest/rel).exists():
                   assert rel in prior and (dest/rel).is_file(),rel
-          assert all((site/p).is_file() for p in allowed if p!='.nojekyll')
+          missing=sorted(p for p in allowed if not (site/p).is_file() and p!='.nojekyll')
+          assert not missing,missing
           PY
       - name: Commit only the verified public static assets
         run: |
