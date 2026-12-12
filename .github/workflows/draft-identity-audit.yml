@@ -1,0 +1,22 @@
+name: Editorial draft identity triage
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - '.github/workflows/draft-identity-audit.yml'
+      - 'pipeline/audit_draft_identities.py'
+      - 'pipeline/test_audit_draft_identities.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_audit_draft_identities.py -v
+      - run: python3 pipeline/build_expansion_manifest.py --db build/identity-audit.sqlite
+      - run: python3 pipeline/audit_draft_identities.py --db build/identity-audit.sqlite
+      - run: python3 pipeline/release_audit.py --db build/identity-audit.sqlite --expect-blocked
