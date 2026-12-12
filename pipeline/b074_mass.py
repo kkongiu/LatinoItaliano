@@ -28,7 +28,7 @@ def main():
     p.add_argument("--db",type=Path,required=True)
     p.add_argument("--report",type=Path,required=True)
     p.add_argument("--model",required=True)
-    p.add_argument("--limit",type=int,default=1000)
+    p.add_argument("--draft-export",type=Path,required=True)
     p.add_argument("--shard",type=int,required=True)
     p.add_argument("--shards",type=int,default=16)
     args=p.parse_args()
@@ -79,6 +79,11 @@ def main():
             db.commit()
         elapsed=time.monotonic()-start
         assert db.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
+        # Export only translated adaptations, keyed by deterministic source hash.
+        with args.draft_export.open("w",encoding="utf-8") as f:
+            for s,t in db.execute("SELECT source_text,italian FROM pilot_draft ORDER BY source_text"):
+                if int.from_bytes(hashlib.sha256(s.encode()).digest()[:8],"big")%args.shards==args.shard:
+                    f.write(json.dumps({"source_sha256":hashlib.sha256(s.encode()).hexdigest(),"italian":t,"status":"MACHINE_DRAFT"},ensure_ascii=False)+"\n")
     report={"shard":args.shard,"shards":args.shards,"assigned_occurrences":sum(f for s,f in chosen),"status":"STAGING_ONLY","units":total,"unique_strings":len(rows),
         "deduplicated_occurrences":total-len(rows),"sample_size":len(chosen),
         "counts":dict(counts),"model_load_seconds":round(load_s,2),
@@ -87,7 +92,7 @@ def main():
         "verified_translations":0,
         "limitations":["Exact-string deduplication may merge context-dependent senses; drafts are not final translations.",
         "Length and unchanged-string checks are diagnostics, not linguistic evaluation.",
-        "Candidate gloss language and role remain unverified. No source text or draft exported."]}
+        "Candidate gloss language and role remain unverified. No original source text exported; draft adaptations separately licensed."]}
     payload=json.dumps(report,indent=2)+"\n"
     args.report.write_text(payload)
     print(payload)
