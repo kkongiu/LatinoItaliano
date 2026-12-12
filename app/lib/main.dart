@@ -9,12 +9,15 @@ Future<void> main(List<String> args) async {
   WidgetsFlutterBinding.ensureInitialized();
   await storage.initialize();
   if (args.contains('--smoke-test')||storage.browserSmoke) {
+    if(storage.browserSmoke)debugPrint('PWA_SMOKE_OPEN');
     final repo=await DictionaryRepository.open();
     try {
+      if(storage.browserSmoke)debugPrint('PWA_SMOKE_LOOKUP');
       final results=await repo.search('praefuit');
       if(!results.any((h)=>h.lemma=='praesum'&&h.tier<=1)) throw StateError('Lookup failed');
       final entry=(await repo.search('impero')).firstWhere((h)=>h.tier==0);
       if(!(await repo.locutions(entry.id)).any((n)=>n['latin']=='Dux militibus imperat ut proficiscantur.')) throw StateError('Example missing');
+      if(storage.browserSmoke)debugPrint('PWA_SMOKE_PREFS');
       await repo.save('smoke','ok');
       if((await repo.settings())['smoke']!='ok') throw StateError('Preferences failed');
       final g=(await repo.search('gero')).firstWhere((h)=>h.lemma=='gero');
@@ -22,7 +25,8 @@ Future<void> main(List<String> args) async {
       if((await repo.search('familia')).isEmpty)throw StateError('Expanded vocabulary missing');
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_OK');
     } finally {await repo.prefs.close();await repo.db.close();}
-    if(!storage.browserSmoke)storage.finishNativeSmoke();
+    if(storage.browserSmoke)return;
+    storage.finishNativeSmoke();
   }
   runApp(const LatinoApp());
 }

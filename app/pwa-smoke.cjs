@@ -5,21 +5,28 @@ const assert=require('node:assert/strict');
   const browser=await type.launch({headless:true});
   try{
    const context=await browser.newContext();
-   const page=await context.newPage();
    const errors=[];
-   page.on('pageerror',e=>errors.push(String(e)));
-   const url='http://localhost:8765/LatinoItaliano/?smoke=1';
-   async function load(){
-     const ok=page.waitForEvent('console',{predicate:m=>m.text().includes('PWA_SMOKE_OK'),timeout:120000});
+   const url='http://127.0.0.1:8765/LatinoItaliano/?smoke=1';
+   async function load(phase){
+     const page=await context.newPage();
+     page.on('console',m=>console.log(name,phase,'console',m.type(),m.text().slice(0,1200)));
+     page.on('pageerror',e=>{errors.push(String(e));console.log(name,phase,'pageerror',String(e))});
+     page.on('requestfailed',q=>console.log(name,phase,'requestfailed',q.url(),q.failure()?.errorText));
+     page.on('response',q=>{if(q.status()>=400)console.log(name,phase,'HTTP',q.status(),q.url())});
+     const ok=page.waitForEvent('console',{predicate:m=>m.text().includes('PWA_SMOKE_OK'),timeout:60000});
      await page.goto(url,{waitUntil:'load'});
      await ok;
+     console.log(name,phase,'LOOKUP_OK');
+     return page;
    }
-   await load();
+   const page=await load('online');
    await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:120000});
    await page.waitForFunction(()=>document.querySelector('#offline-status')?.dataset.ready==='true',{},{timeout:120000});
+   console.log(name,'cached',await page.evaluate(async()=>{const names=await caches.keys();return Promise.all(names.map(async n=>[n,(await (await caches.open(n)).keys()).length]))}));
+   await page.close();
    await context.setOffline(true);
-   // Restart, not merely a lookup in an already running document.
-   await load();
+   const second=await load('offline-new-page');
+   await second.close();
    assert.deepEqual(errors,[]);
    console.log(name+' PWA_OFFLINE_RESTART_OK');
   }finally{await browser.close();}
