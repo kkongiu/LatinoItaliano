@@ -42,6 +42,21 @@ def build_client(folder):
     s=s.replace("switch (q_mode)","strcpy(selectPrefix,selectRec);\n\tswitch (q_mode)",1)
     s=s.replace("selectRec, LESSARIO,","selectPrefix, LESSARIO,")
     q.write_text(s)
+    # Other builders append to their own buffer using overlapping sprintf.
+    # Replace the leading self-copy with bounded append in the temporary checkout.
+    import re
+    for relative,buf,expected in [
+        ("LemLatDB/LemLatDB/tabSF.c","selectRec",8),
+        ("LemLatLIB/LemLatLIB/sillib.c","condition",4),
+    ]:
+        q=ws/relative
+        s=q.read_text()
+        pat=r'sprintf\(\s*'+buf+r'\s*,\s*"%s([^"]*)"\s*,\s*'+buf+r'\s*,'
+        def append(m):
+            return ('snprintf('+buf+'+strlen('+buf+'), sizeof('+buf+')-strlen('+buf+'),"'+m.group(1)+'",')
+        s,n=re.subn(pat,append,s)
+        if n!=expected:raise ValueError("unexpected overlapping append count: "+relative+" "+str(n))
+        q.write_text(s)
     target=folder/"compiled";target.mkdir()
     exe=target/"lemlat_client"
     parts=["mysqlUtil","LemLatDB","LemLatLIB","LemLat_client"]
