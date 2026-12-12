@@ -113,7 +113,8 @@ def run_isolated(exe,words,runner=run_engine,chunk_size=128,max_calls=512):
       "counts":dict(counts),"feature_code_widths":dict(widths)},features,failed
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");p.add_argument("--corpus-set",choices=("development","udante"),default="development");args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");p.add_argument("--compare-adapters",action="store_true");p.add_argument("--corpus-set",choices=("development","udante"),default="development");args=p.parse_args()
+    if args.compare_adapters and not args.compare_policies:p.error("--compare-adapters requires --compare-policies")
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);exe,archive=install(folder)
         controls=set(map(norm,CONTROL))
@@ -167,5 +168,17 @@ def main():
                 "partitions":{k:aggregate(v) for k,v in partitions.items()},
                 "per_corpus":{k:{a:b for a,b in v.items() if a!="by_pos"} for k,v in comparisons.items()},
                 "whitaker":wstats,"whitaker_source":source}
+            if args.compare_adapters:
+                from whitaker_adapter import analyze_versions
+                versions,_,adapter_stats=analyze_versions(parser,finder,wanted)
+                if any(versions["v1"].get(f,set())!=wi.get(f,set()) for f in wanted):
+                    raise ValueError("adapter v1 differs from published baseline")
+                versions_report={}
+                for v,index in versions.items():
+                    result={tb:compare([r for r in rows if r[0] in evaluated],heads,kaindex,genindex,index,engine,failed)
+                        for tb,rows in gold.items()}
+                    versions_report[v]={"aggregate":aggregate(result),
+                        "per_corpus":{k:{"policies":x["policies"],"by_pos":x["by_pos"]} for k,x in result.items()}}
+                report["adapter_policy_comparison"]={"stats":adapter_stats,"versions":versions_report}
         print(json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()
