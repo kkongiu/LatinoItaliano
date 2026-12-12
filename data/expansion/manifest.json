@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "status": "draft_only",
+  "lots": [
+    {
+      "id": "A",
+      "path": "data/expansion/lot-a-original.jsonl",
+      "sha256": "7b3f010826e5beafc15b45f2d4c067da812e50d4cfd8de63b80deba60bcfd07d",
+      "keys": 100,
+      "identities": 104,
+      "senses": 232,
+      "homonyms": {
+        "lego": 2,
+        "populus": 2,
+        "latus": 2,
+        "liber": 2
+      }
+    },
+    {
+      "id": "B",
+      "path": "data/expansion/lot-b-original.jsonl",
+      "sha256": "7dfab58e5567ac9120ddabad162680f76839366fb3554dde151f76930b37aa19",
+      "keys": 100,
+      "identities": 101,
+      "senses": 216,
+      "homonyms": {
+        "occido": 2
+      }
+    }
+  ]
+}
