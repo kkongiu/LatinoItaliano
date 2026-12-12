@@ -1,0 +1,194 @@
+{
+  "dizionariolatino00calouoft": {
+    "medium": {
+      "spans": [
+        {
+          "anchor": "ius:1",
+          "start_ok": true,
+          "end_detected": true,
+          "false_interior": 0,
+          "span_exact": true
+        },
+        {
+          "anchor": "ius:2",
+          "start_ok": true,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "peto",
+          "start_ok": true,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "virtus",
+          "start_ok": false,
+          "end_detected": true,
+          "false_interior": 0,
+          "span_exact": false
+        }
+      ],
+      "starts_only_holdout": {
+        "ago": true,
+        "fero": true,
+        "cum": true,
+        "mos": true,
+        "ratio": false,
+        "res": true,
+        "ut": true
+      },
+      "homonyms": {
+        "ius": {
+          "separate_starts": true,
+          "exact_spans": false
+        }
+      }
+    },
+    "high": {
+      "spans": [
+        {
+          "anchor": "ius:1",
+          "start_ok": true,
+          "end_detected": true,
+          "false_interior": 0,
+          "span_exact": true
+        },
+        {
+          "anchor": "ius:2",
+          "start_ok": true,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "peto",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "virtus",
+          "start_ok": false,
+          "end_detected": true,
+          "false_interior": 0,
+          "span_exact": false
+        }
+      ],
+      "starts_only_holdout": {
+        "ago": false,
+        "fero": false,
+        "cum": true,
+        "mos": false,
+        "ratio": false,
+        "res": true,
+        "ut": false
+      },
+      "homonyms": {
+        "ius": {
+          "separate_starts": true,
+          "exact_spans": false
+        }
+      }
+    }
+  },
+  "dizionariolatino02geor": {
+    "medium": {
+      "spans": [
+        {
+          "anchor": "ius:1",
+          "start_ok": true,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "ius:2",
+          "start_ok": false,
+          "end_detected": true,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "peto",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "virtus",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        }
+      ],
+      "starts_only_holdout": {
+        "ago": true,
+        "fero": true,
+        "cum": true,
+        "mos": true,
+        "ratio": true,
+        "res": false,
+        "ut": false
+      },
+      "homonyms": {
+        "ius": {
+          "separate_starts": false,
+          "exact_spans": false
+        }
+      }
+    },
+    "high": {
+      "spans": [
+        {
+          "anchor": "ius:1",
+          "start_ok": true,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "ius:2",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "peto",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        },
+        {
+          "anchor": "virtus",
+          "start_ok": false,
+          "end_detected": false,
+          "false_interior": 0,
+          "span_exact": false
+        }
+      ],
+      "starts_only_holdout": {
+        "ago": false,
+        "fero": false,
+        "cum": true,
+        "mos": true,
+        "ratio": true,
+        "res": false,
+        "ut": false
+      },
+      "homonyms": {
+        "ius": {
+          "separate_starts": false,
+          "exact_spans": false
+        }
+      }
+    }
+  }
+}
