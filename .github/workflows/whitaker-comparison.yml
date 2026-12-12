@@ -1,0 +1,20 @@
+name: Whitaker morphological comparison
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/run_whitaker_comparison.py'
+      - 'pipeline/test_whitaker_comparison.py'
+      - '.github/workflows/whitaker-comparison.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_whitaker_comparison.py -v
+      - run: python3 pipeline/run_whitaker_comparison.py --max-types 3000
