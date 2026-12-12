@@ -1,0 +1,20 @@
+name: LEMLAT morphological comparison
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - 'pipeline/compare_lemlat_morphology.py'
+      - 'pipeline/test_compare_lemlat_morphology.py'
+      - '.github/workflows/lemlat-comparison.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_compare_lemlat_morphology.py -v
+      - run: python3 pipeline/compare_lemlat_morphology.py --report reports/local/lemlat-comparison.json
