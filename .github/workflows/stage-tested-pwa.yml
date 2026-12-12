@@ -22,33 +22,64 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: latinoitaliano-pwa-testing
-          run-id: 49018725844
+          run-id: 49023209809
           github-token: ${{ github.token }}
           repository: kkongiu/LatinoItaliano
           path: tested
       - name: Check tested files before staging
         run: |
           python3 - <<'PY'
-          import sqlite3
+          import sqlite3,json,re
           from pathlib import Path
           site=Path('tested')
           for name in ['index.html','manifest.json','offline-sw.js','main.dart.js','sqlite-wasm-data.js','assets/assets/learning-demo.sqlite']:
               assert (site/name).is_file(),name
-          assert 'latinoitaliano-pwa-883a08b0614ccb31d67d' in (site/'offline-sw.js').read_text()
+          assert 'latinoitaliano-pwa-f56ebfae138c46437bf5' in (site/'offline-sw.js').read_text()
           assert 'Fonti candidate' not in (site/'index.html').read_text()
           with sqlite3.connect((site/'assets/assets/learning-demo.sqlite').resolve().as_uri()+'?mode=ro',uri=True) as db:
               assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
               assert db.execute('SELECT value FROM build_metadata WHERE key=?',('release_status',)).fetchone()==('DEMONSTRATION_ONLY',)
-              assert db.execute('SELECT count(DISTINCT search_key) FROM entry').fetchone()==(3807,)
+              assert db.execute('SELECT count(DISTINCT search_key) FROM entry').fetchone()==(4503,)
               assert db.execute('SELECT count(*) FROM source_document').fetchone()==(0,)
-          # Only replace the temporary index, or existing generated web files.
-          # Never remove source files or overwrite pre-existing unrelated files.
+          # Permit updates only to files declared by the old published cache
+          # or newly generated files that do not collide with repository sources.
           dest=Path('published')
+          def manifest(root):
+              m=re.search(r'^const FILES = (\[.*\]);          PY
+      - name: Commit only the verified public static assets
+        run: |
+          cp -a tested/. published/
+          touch published/.nojekyll
+          cd published
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- index.html .nojekyll
+          find ../tested -type f -print0 | while IFS= read -r -d '' f; do
+            p="${f#../tested/}"
+            git add -f -- "$p"
+          done
+          git diff --cached --stat
+          if git diff --cached --quiet; then echo "Already staged"; else
+            git commit -m "Publish validated offline PWA artifact 49023209809"
+            git push origin HEAD:dot/latinoitaliano-l09-indexed-typos
+          fi
+          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
+          echo "A normal push to the Pages source branch triggers branch publication; GITHUB_TOKEN pushes alone do not."
+,(root/'offline-sw.js').read_text(),re.M)
+              assert m is not None
+              paths=set(json.loads(m.group(1)))
+              assert all(not Path(p).is_absolute() and '..' not in Path(p).parts and '.git' not in Path(p).parts and '.github' not in Path(p).parts for p in paths)
+              return paths|{'offline-sw.js','.nojekyll'}
+          prior=manifest(dest)
+          allowed=manifest(site)
+          assert prior <= allowed, 'Unexpected removal of previous published files'
           for p in site.rglob('*'):
               if not p.is_file():continue
-              rel=p.relative_to(site)
-              if (dest/rel).exists() and rel.as_posix() not in ('index.html','.nojekyll'):
-                  assert (dest/rel).is_file() and (dest/rel).read_bytes()==p.read_bytes(),str(rel)
+              rel=p.relative_to(site).as_posix()
+              assert rel in allowed,rel
+              if (dest/rel).exists():
+                  assert rel in prior and (dest/rel).is_file(),rel
+          assert all((site/p).is_file() for p in allowed if p!='.nojekyll')
           PY
       - name: Commit only the verified public static assets
         run: |
@@ -64,7 +95,7 @@ jobs:
           done
           git diff --cached --stat
           if git diff --cached --quiet; then echo "Already staged"; else
-            git commit -m "Publish validated offline PWA artifact 49018725844"
+            git commit -m "Publish validated offline PWA artifact 49023209809"
             git push origin HEAD:dot/latinoitaliano-l09-indexed-typos
           fi
           echo "STAGED_COMMIT=$(git rev-parse HEAD)"
