@@ -1,0 +1,22 @@
+name: Editorial consolidation proposals
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/consolidation-v1.json'
+      - 'pipeline/consolidate_editorial.py'
+      - 'pipeline/test_consolidate_editorial.py'
+      - '.github/workflows/editorial-consolidation.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_consolidate_editorial.py -v
+      - run: python3 pipeline/consolidate_editorial.py --db build/consolidation.sqlite
+      - run: python3 pipeline/release_audit.py --db build/consolidation.sqlite --expect-blocked
