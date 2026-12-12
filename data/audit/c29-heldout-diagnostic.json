@@ -10,8 +10,8 @@
     {
       "id": "h2",
       "lemma": "os",
-      "context": "os fracta sunt",
-      "expected": null
+      "context": "os fractum iuxta linguam",
+      "expected": "l07-c-034"
     },
     {
       "id": "h3",
@@ -154,7 +154,7 @@
     {
       "surface": "sperum",
       "lemma": "spes",
-      "expected": false
+      "expected": true
     },
     {
       "surface": "spebus",
@@ -250,6 +250,11 @@
       "surface": "adsunt",
       "lemma": "adsum",
       "expected": true
+    },
+    {
+      "surface": "spibus",
+      "lemma": "spes",
+      "expected": false
     }
   ]
 }
