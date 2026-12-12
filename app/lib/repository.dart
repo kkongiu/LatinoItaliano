@@ -22,6 +22,7 @@ class DictionaryRepository {
     },onUpgrade:(d,oldVersion,newVersion) async {
       if(oldVersion<2)await createReviewTable(d);
     });
+    await storage.restorePreferences(prefs);
     return DictionaryRepository(db,prefs);
   }
   static Future<void> createReviewTable(Database d) => d.execute('CREATE TABLE IF NOT EXISTS review_state(entry_id INTEGER PRIMARY KEY, due_ms INTEGER NOT NULL, interval_days INTEGER NOT NULL)');
@@ -29,6 +30,7 @@ class DictionaryRepository {
     {for(final r in await prefs.query('pref')) r['k'] as String:r['v'] as String};
   Future<void> save(String k,String v) async {
     await prefs.insert('pref',{'k':k,'v':v},conflictAlgorithm:ConflictAlgorithm.replace);
+    await storage.persistPreferences(prefs);
   }
   Future<bool> isSaved(int id) async => (await prefs.query('bookmark',where:'entry_id=?',whereArgs:[id])).isNotEmpty;
   Future<void> toggleSaved(int id) async {
@@ -39,6 +41,7 @@ class DictionaryRepository {
       });
     }
     else {await prefs.insert('bookmark',{'entry_id':id});}
+    await storage.persistPreferences(prefs);
   }
   SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const [],bool segmented=false}) =>
     SearchHit(id:r['id'] as int,lemma:r['lemma'] as String,pos:r['pos'] as String,
@@ -162,5 +165,6 @@ class DictionaryRepository {
       final due=nowMs+(known?Duration(days:days):const Duration(minutes:10)).inMilliseconds;
       await txn.insert('review_state',{'entry_id':id,'due_ms':due,'interval_days':days},conflictAlgorithm:ConflictAlgorithm.replace);
     });
+    await storage.persistPreferences(prefs);
   }
 }

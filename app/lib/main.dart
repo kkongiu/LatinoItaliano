@@ -10,7 +10,10 @@ Future<void> main(List<String> args) async {
   await storage.initialize();
   if (args.contains('--smoke-test')||storage.browserSmoke) {
     if(storage.browserSmoke)debugPrint('PWA_SMOKE_OPEN');
-    final repo=await DictionaryRepository.open();
+    final repo=await DictionaryRepository.open().catchError((Object error,StackTrace stack){
+      debugPrint('PWA_OPEN_ERROR: '+error.toString()+'\n'+stack.toString());
+      throw error;
+    });
     try {
       if(storage.browserSmoke)debugPrint('PWA_SMOKE_LOOKUP');
       final results=await repo.search('praefuit');
@@ -18,6 +21,7 @@ Future<void> main(List<String> args) async {
       final entry=(await repo.search('impero')).firstWhere((h)=>h.tier==0);
       if(!(await repo.locutions(entry.id)).any((n)=>n['latin']=='Dux militibus imperat ut proficiscantur.')) throw StateError('Example missing');
       if(storage.browserSmoke)debugPrint('PWA_SMOKE_PREFS');
+      if(storage.expectSavedSmoke&&(await repo.settings())['smoke']!='ok')throw StateError('Preferences did not persist across reload');
       await repo.save('smoke','ok');
       if((await repo.settings())['smoke']!='ok') throw StateError('Preferences failed');
       final g=(await repo.search('gero')).firstWhere((h)=>h.lemma=='gero');

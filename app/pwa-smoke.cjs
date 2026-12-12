@@ -10,11 +10,11 @@ const assert=require('node:assert/strict');
    async function load(phase){
      const page=await context.newPage();
      page.on('console',m=>console.log(name,phase,'console',m.type(),m.text().slice(0,1200)));
-     page.on('pageerror',e=>{errors.push(String(e));console.log(name,phase,'pageerror',String(e))});
+     page.on('pageerror',e=>{errors.push(String(e));console.log(name,phase,'pageerror',e.stack||String(e))});
      page.on('requestfailed',q=>console.log(name,phase,'requestfailed',q.url(),q.failure()?.errorText));
      page.on('response',q=>{if(q.status()>=400)console.log(name,phase,'HTTP',q.status(),q.url())});
      const ok=page.waitForEvent('console',{predicate:m=>m.text().includes('PWA_SMOKE_OK'),timeout:60000});
-     await page.goto(url,{waitUntil:'load'});
+     await page.goto(phase==='online'?url:url+'&expectSaved=1',{waitUntil:'load'});
      await ok;
      console.log(name,phase,'LOOKUP_OK');
      return page;

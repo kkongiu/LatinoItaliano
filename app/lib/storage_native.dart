@@ -27,3 +27,7 @@ Future<String> prepareDictionary(String root,String name) async {
 }
 void finishNativeSmoke(){stdout.writeln('LINUX_SMOKE_OK');exit(0);}
 bool get browserSmoke=>false;
+
+Future<void> restorePreferences(sqflite.Database db) async {}
+Future<void> persistPreferences(sqflite.Database db) async {}
+bool get expectSavedSmoke=>false;
