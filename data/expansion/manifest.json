@@ -82,6 +82,17 @@
       "homonyms": {
         "inimicus": 2
       }
+    },
+    {
+      "id": "H",
+      "path": "data/expansion/lot-h-original.jsonl",
+      "sha256": "86954763e1d06ad8c4637d055a76c04b701a1ed28378bed91b25d20b7681fc98",
+      "keys": 100,
+      "identities": 101,
+      "senses": 171,
+      "homonyms": {
+        "frons": 2
+      }
     }
   ]
 }
