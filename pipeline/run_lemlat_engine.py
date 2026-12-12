@@ -113,7 +113,7 @@ def run_isolated(exe,words,runner=run_engine,chunk_size=128,max_calls=512):
       "counts":dict(counts),"feature_code_widths":dict(widths)},features,failed
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--max-types",type=int,default=3000);p.add_argument("--smoke-only",action="store_true");p.add_argument("--compare-policies",action="store_true");p.add_argument("--corpus-set",choices=("development","udante"),default="development");args=p.parse_args()
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);exe,archive=install(folder)
         controls=set(map(norm,CONTROL))
@@ -122,14 +122,20 @@ def main():
         sm["expected_lemma_checks"]={f:norm(l) in smoke.get(norm(f),set()) for f,l in expected.items()}
         print(json.dumps({"archive":archive,"smoke":sm},ensure_ascii=False),flush=True)
         if args.smoke_only:return
-        gold={};sources={}
+        from morphology_eval_partitions import plan,split
+        gold={};sources={};development={}
         for tb,short in [("CIRCSE","circse"),("PROIEL","proiel"),("Perseus","perseus")]:
             url=f"https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-{tb}/r2.17/la_{short}-ud-test.conllu"
             path=folder/(short+".conllu");fetch(url,path)
-            gold[tb]=read_gold(path);sources[tb]=metadata(path)
-        freq=Counter(f for rows in gold.values() for f,_,_ in rows if re.fullmatch("[a-z]+",f) and len(f)<=100)
-        wanted=set(sorted(freq,key=lambda f:(-freq[f],f))[:args.max_types])
-        engine,stats,features,failed=run_isolated(exe,wanted)
+            development[tb]=read_gold(path);sources[tb]=metadata(path)
+        dev_types={f for rows in development.values() for f,_,_ in rows}
+        if args.corpus_set=="udante":
+            url="https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/r2.17/la_udante-ud-test.conllu"
+            path=folder/"udante.conllu";fetch(url,path)
+            gold={"UDante":read_gold(path)};sources["UDante"]=metadata(path)
+        else:gold=development
+        freq,frequent,wanted,evaluated=plan(gold,args.max_types)
+        engine,stats,features,failed=run_isolated(exe,wanted,max_calls=max(512,2*len(wanted)+1))
         # Decode feature widths against original source codebook. Do not equate to UD labels.
         lemlat(folder,set())
         with sqlite3.connect(folder/"lemlat.sqlite") as db:book=codebook(db)
@@ -139,21 +145,26 @@ def main():
         assert metadata(ls)["sha256"]=="421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c"
         assert metadata(gen)["sha256"]=="98d9bfde5b19e4aa0e0d5fa76a305a94f637577184123f3d291c0c86f04f0bbc"
         heads={norm(h) for h in headwords(ls)}
-        genindex=load_subset(gen,wanted,heads);kaindex=defaultdict(set)
+        genindex=load_subset(gen,evaluated,heads);kaindex=defaultdict(set)
         for f,ks in form_index(ka).items():
             f=norm(f)
-            if f in wanted:kaindex[f].update(norm(k) for k in ks)
-        report={"engine":stats,"source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen),"ud":sources},
-          "evaluation":{tb:{"full_tokens":len(rows),"memory_failed_tokens":sum(r[0] in failed for r in rows),"selected":evaluate([r for r in rows if r[0] in wanted],{"kaikki":kaindex,"generated":genindex,"lemlat":engine},heads)["counts"]} for tb,rows in gold.items()},
-          "limitations":"Frequency-selected ASCII types, previously inspected UD test, exact normalized lemma recall only; no context ranking or feature gold mapping. Failed types remain in denominator and contribute no LEMLAT candidates. Batch isolation is a diagnostic workaround, not a memory safety fix. Engine upstream Linux not tablet. NC-SA isolated and no source payload released."}
+            if f in evaluated:kaindex[f].update(norm(k) for k in ks)
+        report={"corpus_set":args.corpus_set,"full_evaluation":args.max_types==0,"distinct_evaluated_forms":len(evaluated),"engine_unsupported_forms":len(evaluated-wanted),"engine":stats,"source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen),"ud":sources},
+          "evaluation":{tb:{"full_tokens":len(rows),"memory_failed_tokens":sum(r[0] in failed for r in rows),"selected":evaluate([r for r in rows if r[0] in evaluated],{"kaikki":kaindex,"generated":genindex,"lemlat":engine},heads)["counts"]} for tb,rows in gold.items()},
+          "limitations":"Full evaluation includes non-ASCII and unsupported types when max-types=0. UDante is an additional medieval-literary corpus; not proven independent of dictionary sources. Previously inspected development UD test; exact normalized lemma recall only; no context ranking or feature gold mapping. Failed types remain in denominator and contribute no LEMLAT candidates. Batch isolation is a diagnostic workaround, not a memory safety fix. Engine upstream Linux not tablet. NC-SA isolated and no source payload released."}
         if args.compare_policies:
             from run_whitaker_comparison import install as install_whitaker, analyze
             from compare_morphology_policies import compare,aggregate
             parser,finder,source=install_whitaker(folder)
             wi,wstats=analyze(parser,finder,wanted)
-            comparisons={tb:compare([r for r in rows if r[0] in wanted],heads,kaindex,genindex,wi,engine,failed)
+            comparisons={tb:compare([r for r in rows if r[0] in evaluated],heads,kaindex,genindex,wi,engine,failed)
               for tb,rows in gold.items()}
+            partitions={}
+            for tb,rows in gold.items():
+                for label,subset in split([r for r in rows if r[0] in evaluated],frequent,dev_types).items():
+                    partitions.setdefault(label,{})[tb]=compare(subset,heads,kaindex,genindex,wi,engine,failed)
             report["policy_comparison"]={"aggregate":aggregate(comparisons),
+                "partitions":{k:aggregate(v) for k,v in partitions.items()},
                 "per_corpus":{k:{a:b for a,b in v.items() if a!="by_pos"} for k,v in comparisons.items()},
                 "whitaker":wstats,"whitaker_source":source}
         print(json.dumps(report,ensure_ascii=False),flush=True)
