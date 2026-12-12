@@ -1,0 +1,29 @@
+name: B01 Biennio baseline
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/benchmark_b01.py'
+      - 'pipeline/test_benchmark_b01.py'
+      - 'pipeline/build_c15_c20.py'
+      - 'data/audit/b01-biennio-proxy.json'
+      - '.github/workflows/b01-biennio.yml'
+permissions:
+  contents: read
+jobs:
+  original-offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_benchmark_b01.py -v
+      - run: python3 pipeline/benchmark_b01.py --report build/b01-original.json
+  source-backed-staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/build_c15_c20.py --biennio-proxy --report build/b01-staging.json

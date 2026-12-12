@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "status": "classical_proxy_not_school_gold",
+  "sources": [
+    {
+      "id": "eutropio",
+      "path": "phi1254/phi001/phi1254.phi001.perseus-lat2.xml",
+      "git_blob_sha1": "156f6ad07c1729d3c4395fdc0c4451c0cdb2b54f",
+      "offsets": [
+        0,
+        2000,
+        4000,
+        6000
+      ]
+    },
+    {
+      "id": "nepote-01",
+      "path": "phi0588/abo001/phi0588.abo001.perseus-lat2.xml",
+      "git_blob_sha1": "cc917b2c4db3bfae4d5c3fe6b6d1800a84cc84a8",
+      "offsets": [
+        0,
+        500
+      ]
+    },
+    {
+      "id": "nepote-23",
+      "path": "phi0588/abo023/phi0588.abo023.perseus-lat2.xml",
+      "git_blob_sha1": "b5dbbc952eed91b44c28ab6f2dbaa522465875f4",
+      "offsets": [
+        0,
+        500
+      ]
+    },
+    {
+      "id": "nepote-25",
+      "path": "phi0588/abo025/phi0588.abo025.perseus-lat2.xml",
+      "git_blob_sha1": "0518664ff2cf8549ad858fc5828b29e33fd36ad5",
+      "offsets": [
+        0,
+        500
+      ]
+    }
+  ],
+  "window": 250,
+  "selection": "Fixed 250-token windows, offsets specified before measurement; distinct works from C14 training, not proof of no earlier editorial exposure.",
+  "curriculum_references": [
+    "https://www.atuttascuola.it/programma-svolto-nella-classe-seconda-liceo-scientifico/",
+    "https://www.liceogullace.edu.it/wp-content/uploads/2024/06/Latino-2Bs-2023-24.pdf",
+    "https://www.iisramadu.edu.it/wp-content/uploads/2025/11/PROGETTAZIONE-DIPARTIMENTO-DI-LETTERE-COMPLETA-DI-NUCLEI-FONDANTI-E-GLIGLIE-.pdf"
+  ],
+  "rights": "Ancient Latin text; modern digitization and edition rights to be assessed before redistribution. Temporary analysis only; no text or source database published."
+}

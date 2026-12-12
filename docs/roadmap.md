@@ -37,3 +37,6 @@ L01–L03 prima della scelta delle fonti. L04–L06 prima dell'estensione L07. L
 
 ## Priorità e licenze — 12 dicembre 2026
 Completare database L01–L07 e funzioni base L08–L19, con L20 v1.0 prima della rete neurale (eventuale v1.1). N01–N11 sospese. Estendere L10 a corpus bilingue interno di brani classici con provenienza e traduzioni legittime, senza traduzione automatica nell'app. Politica multilicenza in [legal-compliance.md](legal-compliance.md), [DATA_LICENSES.md](../DATA_LICENSES.md): separazione giuridica e tecnica, gate prima di confezionare i dati, niente monetizzazione; diritti di terzi non modificati.
+
+## Priorità Biennio — 12 dicembre 2026
+Roadmap operativa [Biennio 1.0](roadmap-biennio.md) approvata; priorità seconda scientifico, target intermedio di 5000 lemmi controllati e benchmark scolastico. Non revoca i gate e non equivale al completamento L01–L20.

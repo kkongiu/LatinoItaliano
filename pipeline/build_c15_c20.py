@@ -83,7 +83,7 @@ def context_probes(probes,original,ka,wn,selected,heads,links):
                 pairs.append({"cases":[a["id"],b["id"]],"both_glosses_available":rr[a["id"]]["gloss_overlap"] and rr[b["id"]]["gloss_overlap"],"context_disambiguation_performed":False})
     return {"counts":dict(counts),"cases":results,"contrast_pairs":pairs,"status":"editorial_probe_only_not_independent_gold"}
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--biennio-proxy",action="store_true");args=p.parse_args()
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);dbpath=folder/"original.sqlite"
         build_enrichment(dbpath,json.loads(DATA.read_text()))
@@ -107,6 +107,10 @@ def main():
             editions[name]={"edition":edition,"url":url,**metadata(path)}
         probes=json.loads(FIXTURE.read_text())
         wanted={w for ws in list(train.values())+list(holdout.values()) for w in ws}|{norm(x["surface"]) for x in probes}
+        if args.biennio_proxy:
+            from benchmark_b01 import samples,staged
+            proxy,proxy_meta=samples(folder)
+            wanted.update(w for ws in proxy.values() for w in ws)
         links=load_subset(gen,wanted,heads)
         for f,ks in form_index(ka).items():
             f=norm(f)
@@ -149,6 +153,9 @@ def main():
               "limitations":["External source records are not original editorial definitions; WordNet words are synset candidates, not verified translations.",
                 "No persistent mixed-source index, no raw data exported, rights remain pending.",
                 "Source POS labels are not verified paradigms or reggenze. Context probes are editorial, exact overlap at supplied lemma, not translation accuracy."]}
+        if args.biennio_proxy:
+            report["biennio_proxy"]={"status":"classical_proxy_not_school_gold","source_snapshots":proxy_meta,
+                "inventory_sha256":digest(sorted(selected)),"staged_5000":staged(proxy,selected,heads,links)}
         args.report.parent.mkdir(parents=True,exist_ok=True)
         args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
         print(json.dumps(report,ensure_ascii=False),flush=True)
