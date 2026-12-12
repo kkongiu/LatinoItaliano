@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Prioritize an internal 1,000-key candidate inventory; no lexical payload exported."""
+import argparse,json,tempfile
+from collections import Counter,defaultdict
+from pathlib import Path
+from fractions import Fraction
+from audit_tei_ocr import metadata,fetch,SOURCES
+from audit_kaikki import acquire
+from benchmark_lookup import WORKS,download_work,tokens,form_index
+from benchmark_extended import load_subset
+from audit_generated_forms import URL,norm
+from extract_calonghi import headwords
+from build_editorial_v1 import ROOT
+
+LS_SHA="421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c"
+GEN_SHA="98d9bfde5b19e4aa0e0d5fa76a305a94f637577184123f3d291c0c86f04f0bbc"
+def select(pilot,samples,heads,links,target=1000):
+    # Candidate support split equally among all plausible keys, not true lemma frequency.
+    scores=defaultdict(Fraction);authors=defaultdict(set)
+    for author,ws in samples.items():
+        for w,n in Counter(ws).items():
+            candidates=(links.get(w,set())|({w} if w in heads else set()))&heads
+            if not candidates:continue
+            for k in candidates:
+                scores[k]+=Fraction(n,len(candidates));authors[k].add(author)
+    ranking=sorted((k for k in scores if k not in pilot),key=lambda k:(-scores[k],-len(authors[k]),k))
+    if len(ranking)<target-len(pilot):raise ValueError("insufficient corpus-supported candidates")
+    return set(pilot)|set(ranking[:target-len(pilot)]),scores,authors
+def proxy(ws,selected,heads,links):
+    c=Counter()
+    for w,n in Counter(ws).items():
+        candidates=(links.get(w,set())|({w} if w in heads else set()))&heads
+        c["tokens"]+=n
+        if candidates&selected:c["any_candidate_in_inventory"]+=n
+        if len(candidates)>1:c["ambiguous_tokens"]+=n
+        if candidates and candidates<=selected:c["all_candidates_in_inventory"]+=n
+    return dict(c)
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);args=p.parse_args()
+    pilot={norm(json.loads(l)["lemma"]) for l in (ROOT/"data/pilot/draft-v0.jsonl").read_text().splitlines() if l.strip()}
+    assert len(pilot)==100
+    with tempfile.TemporaryDirectory() as d:
+        folder=Path(d);ls=folder/"ls.xml";ka=folder/"kaikki.jsonl";gen=folder/"generated.gz"
+        fetch(SOURCES["ls1"],ls);acquire(ka);fetch(URL,gen)
+        assert metadata(ls)["sha256"]==LS_SHA and metadata(gen)["sha256"]==GEN_SHA
+        heads={norm(k) for k in headwords(ls)}
+        samples={};holdouts={};editions={}
+        # 10k prefix for prioritization, immediately following up to 5k for diagnostic only.
+        # Adjacent passages in same works are not independent gold test data.
+        for author,(a,w) in WORKS.items():
+            path=folder/(author+".xml");edition,url=download_work(a,w,path)
+            ws=[norm(x) for x in tokens(path,15000)]
+            if len(ws)<10000:raise ValueError("short corpus")
+            samples[author]=ws[:10000];holdouts[author]=ws[10000:]
+            editions[author]={"edition":edition,"url":url,**metadata(path)}
+        wanted={w for ws in list(samples.values())+list(holdouts.values()) for w in ws}
+        links=load_subset(gen,wanted,heads)
+        for form,ks in form_index(ka).items():
+            f=norm(form)
+            if f in wanted:links[f].update(norm(k) for k in ks if norm(k) in heads)
+        inventory,scores,authors=select(pilot,samples,heads,links)
+        assert len(inventory)==1000 and pilot<=inventory
+        # The inventory is temporary: combined candidate metadata not redistributed.
+        (folder/"candidate-inventory.json").write_text(json.dumps(sorted(inventory)))
+        report={"inventory_keys":len(inventory),"pilot_keys":len(pilot),"new_candidate_keys":len(inventory-pilot),
+          "new_keys_supported_by_multiple_authors":sum(len(authors[k])>1 for k in inventory-pilot),
+          "selection_proxy":{a:{"pilot":proxy(ws,pilot,heads,links),"expanded":proxy(ws,inventory,heads,links)} for a,ws in samples.items()},
+          "adjacent_sample_proxy":{a:{"pilot":proxy(ws,pilot,heads,links),"expanded":proxy(ws,inventory,heads,links)} for a,ws in holdouts.items()},
+          "source_snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen)},"editions":editions,
+          "validated_new_lemmas":0,"status":"candidate inventory only; no source payload exported; L06 and rights gates remain"}
+    args.report.parent.mkdir(parents=True,exist_ok=True)
+    args.report.write_text(json.dumps(report,indent=2)+"\n")
+    print(json.dumps(report,ensure_ascii=False))
+if __name__=="__main__":main()
