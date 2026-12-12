@@ -48,6 +48,17 @@
       "homonyms": {
         "foedus": 2
       }
+    },
+    {
+      "id": "E",
+      "path": "data/expansion/lot-e-original.jsonl",
+      "sha256": "434d72b349d1651ae3e1a6c2c62901d4fe7936a2dec8e6c61ed8e9e2bd67d4c7",
+      "keys": 100,
+      "identities": 101,
+      "senses": 164,
+      "homonyms": {
+        "aduersus": 2
+      }
     }
   ]
 }
