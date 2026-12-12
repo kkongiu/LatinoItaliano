@@ -1,0 +1,22 @@
+name: B04 original editorial draft lot
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_b04.py'
+      - 'pipeline/test_build_b04.py'
+      - 'data/expansion/biennio-b04-original.json'
+      - '.github/workflows/b04-original.yml'
+permissions:
+  contents: read
+jobs:
+  draft-lot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_b04.py -v
+      - run: python3 pipeline/build_b04.py --db build/b04.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b04.sqlite --expect-blocked
+      - run: python3 pipeline/build_b04.py --compare

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "biennio-b04-001",
+    "lemma": "genus",
+    "pos": "sostantivo neutro",
+    "paradigm": "genus, generis",
+    "glosses": [
+      "stirpe, origine",
+      "genere, specie, categoria",
+      "modo, tipo"
+    ],
+    "stem": "gener",
+    "kind": "third_n",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-002",
+    "lemma": "item",
+    "pos": "avverbio",
+    "paradigm": "item",
+    "glosses": [
+      "allo stesso modo, ugualmente",
+      "anche, inoltre"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-003",
+    "lemma": "ibi",
+    "pos": "avverbio",
+    "paradigm": "ibi",
+    "glosses": [
+      "lì, in quel luogo",
+      "in quella circostanza"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-004",
+    "lemma": "namque",
+    "pos": "congiunzione",
+    "paradigm": "namque",
+    "glosses": [
+      "infatti, poiché (introduce una spiegazione)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-005",
+    "lemma": "inde",
+    "pos": "avverbio",
+    "paradigm": "inde",
+    "glosses": [
+      "di là, da quel luogo",
+      "di lì, da quel momento",
+      "quindi, di conseguenza"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-006",
+    "lemma": "an",
+    "pos": "congiunzione interrogativa",
+    "paradigm": "an",
+    "glosses": [
+      "o (in una interrogativa alternativa)",
+      "forse, oppure (in una interrogativa, secondo il contesto)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-007",
+    "lemma": "itaque",
+    "pos": "congiunzione",
+    "paradigm": "itaque",
+    "glosses": [
+      "perciò, pertanto"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-008",
+    "lemma": "antea",
+    "pos": "avverbio",
+    "paradigm": "antea",
+    "glosses": [
+      "prima, in precedenza"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-009",
+    "lemma": "seu",
+    "pos": "congiunzione",
+    "paradigm": "seu",
+    "glosses": [
+      "o, oppure",
+      "sia che (in correlazione con seu o sive)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-010",
+    "lemma": "sicuti",
+    "pos": "congiunzione",
+    "paradigm": "sicuti",
+    "glosses": [
+      "come, così come"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-011",
+    "lemma": "quin",
+    "pos": "congiunzione e avverbio",
+    "paradigm": "quin",
+    "glosses": [
+      "che non, che (con verbi di impedimento o dubbio negati, secondo la costruzione)",
+      "anzi, addirittura",
+      "perché non? (in interrogazioni)"
+    ],
+    "stem": null,
+    "kind": null,
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  },
+  {
+    "id": "biennio-b04-012",
+    "lemma": "imperator",
+    "pos": "sostantivo maschile",
+    "paradigm": "imperator, imperatoris",
+    "glosses": [
+      "comandante, generale",
+      "imperatore (in contesto imperiale)"
+    ],
+    "stem": "imperator",
+    "kind": "third_m",
+    "status": "pending_independent_review",
+    "origin": "original_editorial_draft"
+  }
+]
