@@ -64,6 +64,9 @@ def run_engine(exe,words,name):
     inp.write_text("\n".join(sorted(words))+"\n",encoding="ascii")
     t=time.perf_counter()
     env={k:v for k,v in os.environ.items() if k in {"PATH","LANG","LC_ALL","HOME","TMPDIR"}}
+    library_dirs=sorted({str(p.parent) for p in exe.parent.rglob("*.so*") if p.is_file()}|{str(exe.parent)})
+    env["LD_LIBRARY_PATH"]=os.pathsep.join(library_dirs)
+    env["HOME"]=str(exe.parent)
     p=subprocess.run([str(exe),"-s","3","-i",inp.name,"-x",out.name],cwd=exe.parent,
         env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=240)
     elapsed=time.perf_counter()-t
