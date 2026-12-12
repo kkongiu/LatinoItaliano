@@ -1,0 +1,18 @@
+name: Suggested lexical sources audit
+on:
+  push:
+    branches: ['experiment/l06-editorial-database']
+    paths:
+      - 'pipeline/audit_suggested_sources.py'
+      - '.github/workflows/suggested-lexical-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/audit_suggested_sources.py
