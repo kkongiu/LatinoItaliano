@@ -255,5 +255,87 @@
       "note": "Accusativo plurale, legato a venit nel verso precedente.",
       "origin": "classical_excerpt_candidate"
     }
+  ],
+  "syntax": [
+    {
+      "id": "draft-015",
+      "order": 1,
+      "expected_gloss": "dare, consegnare",
+      "latin": "dona dare",
+      "frame": "acc",
+      "role": "thing_given",
+      "note": "Oggetto all'accusativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-015",
+      "order": 2,
+      "expected_gloss": "concedere",
+      "latin": "libertatem dare",
+      "frame": "acc",
+      "role": "benefit_granted",
+      "note": "Dativo eventuale del beneficiario.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-023",
+      "order": 3,
+      "expected_gloss": "rendere",
+      "latin": "certiorem facere",
+      "frame": "acc_predicative",
+      "role": "person_and_predicative",
+      "note": "Accusativo della persona e predicativo comparativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-026",
+      "order": 3,
+      "expected_gloss": "considerare",
+      "latin": "magni ducere",
+      "frame": "gen_value",
+      "role": "estimate",
+      "note": "Genitivo di stima.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-028",
+      "order": 1,
+      "expected_gloss": "mandare, inviare",
+      "latin": "nuntium mittere",
+      "frame": "acc",
+      "role": "thing_or_person_sent",
+      "note": "Il contesto determina il valore di nuntius.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-032",
+      "order": 1,
+      "expected_gloss": "avere, possedere",
+      "latin": "pecuniam habere",
+      "frame": "acc",
+      "role": "possessed_object",
+      "note": "Oggetto all'accusativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-033",
+      "order": 1,
+      "expected_gloss": "tenere, trattenere",
+      "latin": "equum tenere",
+      "frame": "acc",
+      "role": "held_object",
+      "note": "Valore materiale.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-034",
+      "order": 2,
+      "expected_gloss": "deporre",
+      "latin": "arma ponere",
+      "frame": "acc",
+      "role": "object_put_down",
+      "note": "Uso militare.",
+      "status": "pending_independent_review"
+    }
   ]
 }

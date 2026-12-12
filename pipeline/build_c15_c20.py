@@ -70,7 +70,18 @@ def context_probes(probes,original,ka,wn,selected,heads,links):
         counts["acceptable_gloss_overlap_at_given_lemma"]+=bool(supported)
         counts["joint_lemma_and_gloss_retrieval"]+=bool(k in candidate and supported)
         results.append({"id":p["id"],"lemma_retrieved":k in candidate,"gloss_overlap":bool(supported),"candidate_count":len(candidate)})
-    return {"counts":dict(counts),"cases":results,"status":"editorial_probe_only_not_independent_gold"}
+    pairs=[]
+    groups=defaultdict(list)
+    for p in probes:groups[(norm(p["lemma"]),norm(p["surface"]))].append(p)
+    for (lemma,surface),group in groups.items():
+        for i,a in enumerate(group):
+            for b in group[i+1:]:
+                ea=set().union(*(alternatives(g) for g in a["acceptable"]))
+                eb=set().union(*(alternatives(g) for g in b["acceptable"]))
+                if ea&eb:continue
+                rr={x["id"]:x for x in results}
+                pairs.append({"cases":[a["id"],b["id"]],"both_glosses_available":rr[a["id"]]["gloss_overlap"] and rr[b["id"]]["gloss_overlap"],"context_disambiguation_performed":False})
+    return {"counts":dict(counts),"cases":results,"contrast_pairs":pairs,"status":"editorial_probe_only_not_independent_gold"}
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);args=p.parse_args()
     with tempfile.TemporaryDirectory() as d:
@@ -129,9 +140,10 @@ def main():
                    "holdout":{a:coverage(ws,selected,heads,links) for a,ws in holdout.items()}}
             selected=levels[5000]
             semantic=context_probes(probes,original,kdb,wdb,selected,heads,links)
-            gram={"original_governance_frames":80,"new_keys_with_source_pos":report_levels["5000"]["additional_keys_with_source_pos"],
+            enrichment=evaluate_c19(json.loads(C19_FILE.read_text()),ts,corpus,json.loads(DATA.read_text()))
+            gram={"original_governance_frames":80,"additional_original_syntax_proposals":enrichment["new_syntax_proposals"],"new_keys_with_source_pos":report_levels["5000"]["additional_keys_with_source_pos"],
                 "source_tags_preserved":True,"new_verified_paradigms":0,"new_verified_governance":0}
-            report={"levels":report_levels,"C18":gram,"C19":evaluate_c19(json.loads(C19_FILE.read_text()),ts,corpus,json.loads(DATA.read_text())),"C20":semantic,"priority_keys":len(priority),
+            report={"levels":report_levels,"C18":gram,"C19":enrichment,"C20":semantic,"priority_keys":len(priority),
               "priority_additional_keys_with_italian":len(available-base),"original_senses":len(ts),"new_original_senses":0,
               "verified_senses":0,"editions":editions,"source_sha256":{"ls":LS_SHA,"kaikki":KA_SHA,"generated":GEN_SHA},
               "limitations":["External source records are not original editorial definitions; WordNet words are synset candidates, not verified translations.",
