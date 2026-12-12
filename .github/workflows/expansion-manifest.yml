@@ -3,12 +3,14 @@ on:
   push:
     branches: ['experiment/l06-sense-evidence']
     paths:
-      - 'data/expansion/**'
+      - 'data/expansion/manifest.json'
+      - 'data/expansion/lot-*-original.jsonl'
+      - 'data/pilot/**'
       - 'pipeline/build_expansion_manifest.py'
       - 'pipeline/expansion_review_queue.py'
       - 'pipeline/plan_expansion_1000.py'
       - 'pipeline/test_expansion_manifest.py'
-      - '.github/workflows/expansion-manifest.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "status": "pending_independent_review",
+  "sources": {
+    "double_acc": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/double-accusatives",
+      "locator": "Allen & Greenough, double accusative; candidate grammar reference"
+    },
+    "volitive": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/substantive-clauses-purpose",
+      "locator": "Allen & Greenough, substantive clauses of purpose; candidate grammar reference"
+    },
+    "infinitive": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/infinitive",
+      "locator": "Allen & Greenough, infinitive constructions; candidate grammar reference"
+    },
+    "prevention": {
+      "url": "https://grammars.alpheios.net/allen-greenough/subordinate-clauses.htm",
+      "locator": "Clauses after verbs of hindering; candidate grammar reference"
+    },
+    "dative": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/dative-special-verbs",
+      "locator": "Allen & Greenough §367; candidate grammar reference"
+    },
+    "genitive": {
+      "url": "https://grammars.alpheios.net/allen-greenough/genitive.htm",
+      "locator": "Genitive with verbs of remembering and reminding; candidate grammar reference"
+    },
+    "ablative": {
+      "url": "https://grammars.alpheios.net/allen-greenough/ablative.htm",
+      "locator": "Ablative of separation and with dignus; candidate grammar reference"
+    },
+    "adj_case": {
+      "url": "https://grammars.alpheios.net/allen-greenough/genitive.htm",
+      "locator": "Genitive with adjectives; dative and ablative alternatives require lexical review"
+    },
+    "fear": {
+      "url": "https://grammars.alpheios.net/allen-greenough/subordinate-clauses.htm",
+      "locator": "Clauses after verbs of fearing; candidate grammar reference"
+    },
+    "question": {
+      "url": "https://grammars.alpheios.net/allen-greenough/subordinate-clauses.htm",
+      "locator": "Indirect questions; candidate grammar reference"
+    },
+    "impersonal": {
+      "url": "https://dcc.dickinson.edu/grammar/latin/infinitive-subject-impersonal",
+      "locator": "Impersonal constructions; candidate grammar reference"
+    }
+  },
+  "proposals": [
+    {
+      "id": "l07-a-010",
+      "order": 1,
+      "expected_gloss": "chiedere, interrogare",
+      "frame": "double_acc",
+      "role": "person+thing",
+      "source": "double_acc",
+      "note": "La persona interrogata e la cosa chiesta possono essere espresse con due accusativi.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-010",
+      "order": 2,
+      "expected_gloss": "pregare, richiedere",
+      "frame": "ut_clause",
+      "role": "request",
+      "source": "volitive",
+      "note": "La richiesta può essere espressa con ut e congiuntivo, oppure ne in negativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-013",
+      "order": 1,
+      "expected_gloss": "insegnare, istruire",
+      "frame": "double_acc",
+      "role": "person+thing",
+      "source": "double_acc",
+      "note": "Persona istruita e materia insegnata possono essere entrambe in accusativo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-024",
+      "order": 1,
+      "expected_gloss": "ordinare, comandare",
+      "frame": "acc_inf",
+      "role": "person+action",
+      "source": "infinitive",
+      "note": "La persona cui si ordina è di norma in accusativo con infinito dell'azione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-025",
+      "order": 1,
+      "expected_gloss": "comandare, ordinare",
+      "frame": "ut_clause",
+      "role": "command",
+      "source": "volitive",
+      "note": "Destinatario al dativo; ut o ne con congiuntivo per il contenuto dell'ordine.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-025",
+      "order": 2,
+      "expected_gloss": "esercitare autorità, dominare",
+      "frame": "dat",
+      "role": "governed_entity",
+      "source": "dative",
+      "note": "Dativo della persona o collettività soggetta al comando.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-026",
+      "order": 1,
+      "expected_gloss": "impedire, vietare",
+      "frame": "acc_inf",
+      "role": "person+action",
+      "source": "infinitive",
+      "note": "Accusativo della persona e infinito dell'azione impedita; non esclude altri costrutti.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-026",
+      "order": 1,
+      "expected_gloss": "impedire, vietare",
+      "frame": "ne_clause",
+      "role": "prevented_action",
+      "source": "prevention",
+      "note": "Ne o quominus con congiuntivo secondo la costruzione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-031",
+      "order": 1,
+      "expected_gloss": "persuadere, convincere",
+      "frame": "ut_clause",
+      "role": "requested_action",
+      "source": "volitive",
+      "note": "Dativo della persona persuasa e ut/ne con congiuntivo per indurre a fare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-031",
+      "order": 2,
+      "expected_gloss": "indurre a credere",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito possibile per la proposizione creduta; distinguere dalla persuasione ad agire.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-004",
+      "order": 1,
+      "expected_gloss": "consultare, chiedere parere",
+      "frame": "acc",
+      "role": "consulted_person",
+      "source": "dative",
+      "note": "Accusativo della persona consultata, distinto dal dativo del beneficiario.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-004",
+      "order": 2,
+      "expected_gloss": "provvedere a (dativo)",
+      "frame": "dat",
+      "role": "beneficiary",
+      "source": "dative",
+      "note": "Dativo della persona o cosa cui si provvede.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-005",
+      "order": 1,
+      "expected_gloss": "esortare, incoraggiare",
+      "frame": "ut_clause",
+      "role": "requested_action",
+      "source": "volitive",
+      "note": "Accusativo della persona esortata e ut/ne con congiuntivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-006",
+      "order": 1,
+      "expected_gloss": "avvertire, ammonire",
+      "frame": "ut_clause",
+      "role": "requested_action",
+      "source": "volitive",
+      "note": "Accusativo della persona ammonita; ut/ne con congiuntivo per un ammonimento ad agire.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-007",
+      "order": 1,
+      "expected_gloss": "richiamare alla memoria",
+      "frame": "gen",
+      "role": "remembered_thing",
+      "source": "genitive",
+      "note": "Genitivo della cosa ricordata possibile con accusativo della persona.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-025",
+      "order": 1,
+      "expected_gloss": "giovare, essere utile (dativo)",
+      "frame": "dat",
+      "role": "beneficiary",
+      "source": "dative",
+      "note": "Dativo della persona o cosa avvantaggiata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-027",
+      "order": 2,
+      "expected_gloss": "prestare aiuto",
+      "frame": "dat",
+      "role": "beneficiary",
+      "source": "dative",
+      "note": "Dativo della persona assistita.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-028",
+      "order": 1,
+      "expected_gloss": "mancare, venir meno",
+      "frame": "dat",
+      "role": "affected_entity",
+      "source": "dative",
+      "note": "Dativo della persona o cosa cui qualcosa manca.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-029",
+      "order": 1,
+      "expected_gloss": "essere a capo, presiedere (dativo)",
+      "frame": "dat",
+      "role": "governed_entity",
+      "source": "dative",
+      "note": "Dativo della collettività o attività presieduta.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-031",
+      "order": 2,
+      "expected_gloss": "partecipare, intervenire",
+      "frame": "dat",
+      "role": "event",
+      "source": "dative",
+      "note": "Dativo dell'attività o avvenimento cui si partecipa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-032",
+      "order": 1,
+      "expected_gloss": "nuocere, essere d'ostacolo",
+      "frame": "dat",
+      "role": "affected_entity",
+      "source": "dative",
+      "note": "Dativo della persona o cosa danneggiata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-015",
+      "order": 1,
+      "expected_gloss": "ricordare, ricordarsi",
+      "frame": "gen",
+      "role": "remembered_thing",
+      "source": "genitive",
+      "note": "Genitivo della persona o cosa ricordata; anche accusativo secondo l'uso.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-015",
+      "order": 1,
+      "expected_gloss": "ricordare, ricordarsi",
+      "frame": "acc",
+      "role": "remembered_thing",
+      "source": "genitive",
+      "note": "Accusativo possibile, non sostituisce ogni impiego del genitivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-016",
+      "order": 1,
+      "expected_gloss": "dimenticare, scordarsi",
+      "frame": "gen",
+      "role": "forgotten_thing",
+      "source": "genitive",
+      "note": "Genitivo possibile della cosa dimenticata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-016",
+      "order": 1,
+      "expected_gloss": "dimenticare, scordarsi",
+      "frame": "acc",
+      "role": "forgotten_thing",
+      "source": "genitive",
+      "note": "Accusativo possibile della cosa dimenticata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-079",
+      "order": 1,
+      "expected_gloss": "degno, meritevole (ablativo)",
+      "frame": "abl",
+      "role": "merit",
+      "source": "ablative",
+      "note": "Ablativo della cosa di cui si è degni.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-080",
+      "order": 1,
+      "expected_gloss": "indegno, immeritevole",
+      "frame": "abl",
+      "role": "merit",
+      "source": "ablative",
+      "note": "Ablativo della cosa di cui non si è degni.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-084",
+      "order": 1,
+      "expected_gloss": "simile, somigliante",
+      "frame": "dat",
+      "role": "comparison_target",
+      "source": "adj_case",
+      "note": "Dativo del termine cui si somiglia; esiste anche genitivo.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-084",
+      "order": 1,
+      "expected_gloss": "simile, somigliante",
+      "frame": "gen",
+      "role": "comparison_target",
+      "source": "adj_case",
+      "note": "Genitivo del termine di somiglianza secondo l'uso.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-085",
+      "order": 1,
+      "expected_gloss": "dissimile, diverso",
+      "frame": "dat",
+      "role": "comparison_target",
+      "source": "adj_case",
+      "note": "Dativo del termine di confronto; anche genitivo in determinati usi.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-075",
+      "order": 1,
+      "expected_gloss": "pieno, colmo",
+      "frame": "gen",
+      "role": "content",
+      "source": "adj_case",
+      "note": "Genitivo di ciò di cui si è pieni.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-075",
+      "order": 1,
+      "expected_gloss": "pieno, colmo",
+      "frame": "abl",
+      "role": "content",
+      "source": "adj_case",
+      "note": "Ablativo di contenuto possibile.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-076",
+      "order": 2,
+      "expected_gloss": "privo di",
+      "frame": "abl",
+      "role": "absent_thing",
+      "source": "ablative",
+      "note": "Ablativo di separazione o privazione.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-014",
+      "order": 1,
+      "expected_gloss": "potere",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito complementare con possum.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-014",
+      "order": 2,
+      "expected_gloss": "essere in grado",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito dell'azione possibile.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-018",
+      "order": 1,
+      "expected_gloss": "volere",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito quando si vuole compiere personalmente l'azione; anche altri costrutti.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-020",
+      "order": 1,
+      "expected_gloss": "non volere",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito complementare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-021",
+      "order": 1,
+      "expected_gloss": "preferire",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito dell'azione preferita.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-011",
+      "order": 1,
+      "expected_gloss": "tentare, cercare di",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito complementare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-017",
+      "order": 1,
+      "expected_gloss": "osare, avere il coraggio di",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito complementare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-018",
+      "order": 1,
+      "expected_gloss": "essere solito, avere l'abitudine di",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito dell'azione abituale.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-033",
+      "order": 1,
+      "expected_gloss": "cominciare, iniziare",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito dell'azione iniziata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-034",
+      "order": 1,
+      "expected_gloss": "cessare, smettere",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito dell'azione che cessa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-024",
+      "order": 1,
+      "expected_gloss": "dire",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per il contenuto del discorso indiretto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "draft-024",
+      "order": 2,
+      "expected_gloss": "affermare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per la proposizione affermata.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-017",
+      "order": 1,
+      "expected_gloss": "credere, ritenere",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per il contenuto della credenza.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-022",
+      "order": 1,
+      "expected_gloss": "ritenere, pensare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per il giudizio.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-a-023",
+      "order": 2,
+      "expected_gloss": "ritenere, giudicare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per il giudizio.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-d-010",
+      "order": 1,
+      "expected_gloss": "ritenere, giudicare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per il giudizio.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-021",
+      "order": 1,
+      "expected_gloss": "negare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito per ciò che si nega.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-031",
+      "order": 1,
+      "expected_gloss": "sperare",
+      "frame": "aci",
+      "role": "proposition",
+      "source": "infinitive",
+      "note": "Accusativo e infinito, spesso futuro, per l'evento sperato.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-029",
+      "order": 1,
+      "expected_gloss": "temere, avere paura",
+      "frame": "fear_clause",
+      "role": "feared_event",
+      "source": "fear",
+      "note": "Ne con congiuntivo per timore che avvenga; ut o ne non per timore che non avvenga.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-030",
+      "order": 1,
+      "expected_gloss": "temere, avere timore",
+      "frame": "fear_clause",
+      "role": "feared_event",
+      "source": "fear",
+      "note": "Ne con congiuntivo o ut/ne non secondo la polarità del timore.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-032",
+      "order": 1,
+      "expected_gloss": "dubitare, essere incerto",
+      "frame": "indirect_question",
+      "role": "uncertain_event",
+      "source": "question",
+      "note": "Interrogativa indiretta con congiuntivo; non esaurisce gli usi di dubito.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-b-032",
+      "order": 2,
+      "expected_gloss": "esitare",
+      "frame": "inf",
+      "role": "action",
+      "source": "infinitive",
+      "note": "Infinito nel senso di esitare a fare.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-c-016",
+      "order": 2,
+      "expected_gloss": "ottenere, far sì che",
+      "frame": "ut_clause",
+      "role": "result",
+      "source": "volitive",
+      "note": "Ut con congiuntivo per il risultato ottenuto.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-005",
+      "order": 1,
+      "expected_gloss": "bisogna, è necessario",
+      "frame": "inf",
+      "role": "action",
+      "source": "impersonal",
+      "note": "Infinito oppure accusativo e infinito per l'azione necessaria.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-005",
+      "order": 1,
+      "expected_gloss": "bisogna, è necessario",
+      "frame": "subj_clause",
+      "role": "action",
+      "source": "impersonal",
+      "note": "Congiuntivo senza ut possibile con oportet.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-006",
+      "order": 1,
+      "expected_gloss": "si addice, conviene",
+      "frame": "acc",
+      "role": "affected_person",
+      "source": "impersonal",
+      "note": "Accusativo della persona cui si addice qualcosa.",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "l07-g-006",
+      "order": 1,
+      "expected_gloss": "si addice, conviene",
+      "frame": "inf",
+      "role": "action",
+      "source": "impersonal",
+      "note": "Infinito dell'azione conveniente, anche con accusativo della persona.",
+      "status": "pending_independent_review"
+    }
+  ]
+}

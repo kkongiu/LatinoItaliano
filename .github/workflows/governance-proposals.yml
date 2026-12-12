@@ -1,0 +1,21 @@
+name: C04 governance proposals
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'data/expansion/governance-proposals-v1.json'
+      - 'pipeline/build_governance_proposals.py'
+      - 'pipeline/test_governance_proposals.py'
+      - '.github/workflows/governance-proposals.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_governance_proposals.py -v
+      - run: python3 pipeline/build_governance_proposals.py --db build/governance.sqlite
+      - run: python3 pipeline/release_audit.py --db build/governance.sqlite --expect-blocked
