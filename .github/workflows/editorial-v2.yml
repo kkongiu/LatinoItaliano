@@ -1,0 +1,22 @@
+name: Editorial v2 draft and source probes
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/check_editorial_v2_probes.py'
+      - 'data/pilot/editorial-delta-v2.json'
+      - '.github/workflows/editorial-v2.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_editorial_v1.py -v
+      - run: python3 pipeline/build_editorial_v1.py --delta data/pilot/editorial-delta-v2.json --db build/editorial-v2.sqlite
+      - run: python3 pipeline/release_audit.py --db build/editorial-v2.sqlite --expect-blocked
+      - run: python3 pipeline/check_editorial_v2_probes.py
