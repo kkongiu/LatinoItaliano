@@ -1,0 +1,35 @@
+name: Publish clean temporary Pages landing
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - .github/workflows/pages-landing.yml
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: latinoitaliano-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir -p build/landing
+          cp index.html build/landing/
+          touch build/landing/.nojekyll
+          ! grep -qi 'Fonti candidate' build/landing/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/landing
+      - id: deployment
+        uses: actions/deploy-pages@v4
