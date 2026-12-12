@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "scope": "development editorial review, not independent validation",
+  "identities": {
+    "ius:1": "draft-012",
+    "ius:2": "draft-011",
+    "peto": "draft-008",
+    "virtus": "draft-009"
+  },
+  "findings": [
+    {
+      "draft_id": "draft-008",
+      "order": 1,
+      "terms": [
+        "dirigersi",
+        "raggiungere",
+        "andare",
+        "recarsi"
+      ],
+      "decision": "split_candidate",
+      "note": "Distinguere movimento verso una meta dal suo effettivo raggiungimento.",
+      "reference": {
+        "author": "Virgilio",
+        "work": "Eneide",
+        "locator": "3.364",
+        "url": "https://clasp.ell.ox.ac.uk/db-latest/word/lat/italiam",
+        "status": "concordance_checked"
+      }
+    },
+    {
+      "draft_id": "draft-008",
+      "order": 2,
+      "terms": [
+        "assalire",
+        "mirare",
+        "attaccare",
+        "colpire"
+      ],
+      "decision": "split_candidate",
+      "note": "Distinguere attacco a persona/luogo da mira a un bersaglio."
+    },
+    {
+      "draft_id": "draft-008",
+      "order": 3,
+      "terms": [
+        "chiedere",
+        "domandare",
+        "richiedere"
+      ],
+      "decision": "retain_candidate",
+      "note": "Eutropio II.24 attesta la richiesta rivolta a una persona e specificata da ut; distinguere da petere pacem.",
+      "reference": {
+        "author": "Eutropio",
+        "work": "Breviarium",
+        "locator": "2.24",
+        "url": "https://www.thelatinlibrary.com/eutropius/eutropius2.shtml",
+        "status": "classical_passage_checked",
+        "surface": "petiverunt"
+      }
+    },
+    {
+      "draft_id": "draft-008",
+      "order": 4,
+      "terms": [
+        "cercare",
+        "ottenere",
+        "procurarsi"
+      ],
+      "decision": "retain_candidate",
+      "note": "Distinguere il tentativo dal risultato effettivo; non dedurre l'ottenimento dal solo verbo."
+    },
+    {
+      "draft_id": "draft-008",
+      "order": 5,
+      "terms": [
+        "aspirare",
+        "carica",
+        "magistratura",
+        "consolato"
+      ],
+      "decision": "retain_candidate",
+      "note": "Uso elettorale con carica all'accusativo; concordanza del Commentariolum conferma il costrutto.",
+      "reference": {
+        "author": "Quinto Tullio Cicerone (attribuito)",
+        "work": "Commentariolum petitionis",
+        "locator": "concordanza consulatum peto",
+        "url": "https://latin.packhum.org/loc/478/3/0/13384-13388",
+        "status": "concordance_checked"
+      }
+    },
+    {
+      "draft_id": "draft-009",
+      "order": 1,
+      "terms": [
+        "valore",
+        "coraggio",
+        "fortezza",
+        "bravura"
+      ],
+      "decision": "retain_candidate",
+      "note": "Valore militare nel confronto tra Elvezi e Galli.",
+      "reference": {
+        "author": "Cesare",
+        "work": "De bello Gallico",
+        "locator": "1.1.4",
+        "url": "https://www.thelatinlibrary.com/caesar/gall1.shtml",
+        "status": "classical_passage_checked",
+        "surface": "virtute"
+      }
+    },
+    {
+      "draft_id": "draft-009",
+      "order": 2,
+      "terms": [
+        "virtù",
+        "morale",
+        "bontà",
+        "perfezione"
+      ],
+      "decision": "retain_candidate",
+      "note": "Distinguere qualità etica dalla personificazione religiosa; il riferimento Calonghi ND 2.61 non è esempio generico di virtù morale."
+    },
+    {
+      "draft_id": "draft-009",
+      "order": 3,
+      "terms": [
+        "merito",
+        "eccellenza",
+        "pregio"
+      ],
+      "decision": "retain_candidate",
+      "note": "Candidato da separare da valore militare e proprietà materiale."
+    },
+    {
+      "draft_id": "draft-009",
+      "order": 4,
+      "terms": [
+        "capacità",
+        "qualità",
+        "forza",
+        "efficacia"
+      ],
+      "decision": "retain_candidate",
+      "note": "Verificare soggetto umano, animale o inanimato e contesto prima di selezionare la resa."
+    },
+    {
+      "draft_id": "draft-011",
+      "order": 1,
+      "terms": [
+        "diritto",
+        "giustizia",
+        "equità"
+      ],
+      "decision": "split_candidate",
+      "note": "Distinguere nozione di diritto e valutazione di giustizia."
+    },
+    {
+      "draft_id": "draft-011",
+      "order": 2,
+      "terms": [
+        "norma",
+        "legge",
+        "diritto"
+      ],
+      "decision": "retain_candidate",
+      "note": "Non trattare ius e lex come sinonimi sempre intercambiabili."
+    },
+    {
+      "draft_id": "draft-011",
+      "order": 3,
+      "terms": [
+        "facoltà",
+        "prerogativa",
+        "potere",
+        "diritto"
+      ],
+      "decision": "retain_candidate",
+      "note": "In Cesare la comunità tenta di far valere il proprio diritto.",
+      "reference": {
+        "author": "Cesare",
+        "work": "De bello Gallico",
+        "locator": "1.4.3",
+        "url": "https://www.thelatinlibrary.com/caesar/gall1.shtml",
+        "status": "classical_passage_checked",
+        "surface": "ius"
+      }
+    },
+    {
+      "draft_id": "draft-011",
+      "order": 4,
+      "terms": [
+        "giurisdizione",
+        "tribunale",
+        "giudizio"
+      ],
+      "decision": "split_candidate",
+      "note": "Distinguere potere giurisdizionale da luogo o sede di giudizio."
+    },
+    {
+      "draft_id": "draft-012",
+      "order": 1,
+      "terms": [
+        "brodo",
+        "sugo",
+        "salsa"
+      ],
+      "decision": "retain_candidate",
+      "note": "Omonimo alimentare autonomo; non associare automaticamente candidati semantici dell'omonimo giuridico."
+    }
+  ],
+  "omissions": [
+    {
+      "draft_id": "draft-009",
+      "proposal": "personificazione divina della Virtù",
+      "status": "proposed_pending_review",
+      "references": [
+        {
+          "author": "Cicerone",
+          "work": "De natura deorum",
+          "locator": "2.61",
+          "url": "https://www.thelatinlibrary.com/cicero/nd2.shtml",
+          "status": "classical_passage_checked",
+          "surface": "Virtutis"
+        },
+        {
+          "author": "Livio",
+          "work": "Ab urbe condita",
+          "locator": "27.25 (rinvio Calonghi 27.25.7)",
+          "url": "https://www.thelatinlibrary.com/livy/liv.27.shtml",
+          "status": "chapter_checked",
+          "surface": "Uirtuti"
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-011",
+      "proposal": "uso avverbiale di iure: a buon diritto",
+      "status": "proposed_pending_review",
+      "references": [
+        {
+          "author": "Lewis & Short",
+          "work": "A Latin Dictionary",
+          "locator": "ius, omonimo giuridico, uso ablativo",
+          "url": "https://alatius.com/ls/index.php?met=up&ord=ius",
+          "status": "dictionary_reference_checked"
+        }
+      ]
+    },
+    {
+      "draft_id": "draft-011",
+      "proposal": "locuzione in ius con riferimento alla sede del giudizio",
+      "status": "proposed_pending_review",
+      "references": [
+        {
+          "author": "Lewis & Short",
+          "work": "A Latin Dictionary",
+          "locator": "ius, II.A",
+          "url": "https://alatius.com/ls/index.php?met=up&ord=ius",
+          "status": "dictionary_reference_checked"
+        }
+      ]
+    }
+  ],
+  "note": "Terms are original editorial search probes, not transcribed source text. Decisions are suggestions, no reviewed status; references were consulted, not copied into a distributed lexicon."
+}
