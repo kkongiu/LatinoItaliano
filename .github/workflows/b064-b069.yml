@@ -1,0 +1,23 @@
+name: B064-B069 original lexicon and coverage
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_b065.py'
+      - 'pipeline/test_build_b065.py'
+      - 'data/expansion/b064*.json'
+      - 'data/audit/b069-new-proxy.json'
+      - '.github/workflows/b064-b069.yml'
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_b065.py -v
+      - run: python3 pipeline/build_b065.py --db build/b065.sqlite
+      - run: python3 pipeline/release_audit.py --db build/b065.sqlite --expect-blocked
+      - run: python3 pipeline/build_b065.py --compare

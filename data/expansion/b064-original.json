@@ -167,7 +167,7 @@
   {
     "id": "biennio-b064-013",
     "lemma": "Macedo",
-    "pos": "nome proprio",
+    "pos": "sostantivo maschile",
     "paradigm": "Macedo, Macedonis",
     "glosses": [
       "Macedone, abitante della Macedonia"
@@ -398,13 +398,13 @@
     "id": "biennio-b064-029",
     "lemma": "praecurro",
     "pos": "verbo",
-    "paradigm": "praecurro, praecurris, praecucurri, praecursum, praecurrere",
+    "paradigm": "praecurro, praecurris, praecurri, praecursum, praecurrere",
     "glosses": [
       "correre avanti, precedere"
     ],
     "kind": "v3",
     "stem": "praecurr",
-    "pf": "praecucurri",
+    "pf": "praecurri",
     "sup": "praecursum",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -577,7 +577,7 @@
       "calore",
       "marea, agitazione"
     ],
-    "kind": "fourth_m",
+    "kind": "special",
     "stem": "aest",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -1011,12 +1011,12 @@
     "id": "biennio-b064-074",
     "lemma": "arguo",
     "pos": "verbo",
-    "paradigm": "arguo, argis, argui, argutum, argere",
+    "paradigm": "arguo, arguis, argui, argutum, arguere",
     "glosses": [
       "dimostrare, accusare"
     ],
     "kind": "v3",
-    "stem": "arg",
+    "stem": "argu",
     "pf": "argui",
     "sup": "argutum",
     "status": "pending_independent_review",
@@ -1084,7 +1084,7 @@
     "glosses": [
       "asse, moneta romana"
     ],
-    "kind": "third_m",
+    "kind": "special",
     "stem": "ass",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -1354,7 +1354,7 @@
     "glosses": [
       "bagno, stabilimento termale"
     ],
-    "kind": "second_n",
+    "kind": "special",
     "stem": "balne",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -1392,7 +1392,7 @@
     "pos": "verbo",
     "paradigm": "beo, beas, beavi, beatum, beare",
     "glosses": [
-      "rendere felice, beatificare"
+      "rendere felice, allietare"
     ],
     "kind": "v1",
     "stem": "be",
@@ -2599,7 +2599,7 @@
   {
     "id": "biennio-b064-190",
     "lemma": "confido",
-    "pos": "verbo",
+    "pos": "verbo semideponente",
     "paradigm": "confido, confidis, confisus sum, confidere",
     "glosses": [
       "fidarsi, confidare"
@@ -2629,7 +2629,7 @@
   {
     "id": "biennio-b064-192",
     "lemma": "confiteor",
-    "pos": "verbo",
+    "pos": "verbo deponente",
     "paradigm": "confiteor, confiteris, confessus sum, confiteri",
     "glosses": [
       "confessare, ammettere"
@@ -2660,14 +2660,13 @@
     "id": "biennio-b064-194",
     "lemma": "confugio",
     "pos": "verbo",
-    "paradigm": "confugio, confugis, confugi, confugitum, confugere",
+    "paradigm": "confugio, confugis, confugi, confugere",
     "glosses": [
       "rifugiarsi, riparare"
     ],
     "kind": "mix",
     "stem": "confug",
     "pf": "confugi",
-    "sup": "confugitum",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
   },
@@ -3301,7 +3300,7 @@
     "glosses": [
       "capello, chioma"
     ],
-    "kind": "third_m",
+    "kind": "special",
     "stem": "crin",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -3460,7 +3459,7 @@
     "glosses": [
       "pelle"
     ],
-    "kind": "third_i_f",
+    "kind": "special",
     "stem": "cut",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -3813,7 +3812,7 @@
     "glosses": [
       "dente"
     ],
-    "kind": "third_i_f",
+    "kind": "special",
     "stem": "dent",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -4058,7 +4057,7 @@
     "glosses": [
       "diadema, corona"
     ],
-    "kind": "third_n",
+    "kind": "special",
     "stem": "diademat",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -5303,7 +5302,7 @@
     "glosses": [
       "orgoglio, superbia"
     ],
-    "kind": "fourth_m",
+    "kind": "special",
     "stem": "fast",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -5311,7 +5310,7 @@
   {
     "id": "biennio-b064-384",
     "lemma": "fateor",
-    "pos": "verbo",
+    "pos": "verbo deponente",
     "paradigm": "fateor, fateris, fassus sum, fateri",
     "glosses": [
       "ammettere, confessare"
@@ -5370,7 +5369,7 @@
     "glosses": [
       "febbre"
     ],
-    "kind": "third_i_f",
+    "kind": "special",
     "stem": "febr",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -5409,7 +5408,7 @@
     "glosses": [
       "coscia"
     ],
-    "kind": "third_n",
+    "kind": "special",
     "stem": "femor",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -5698,7 +5697,7 @@
     "glosses": [
       "fonte, sorgente"
     ],
-    "kind": "third_i_f",
+    "kind": "special",
     "stem": "font",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"
@@ -5979,7 +5978,7 @@
     "glosses": [
       "fune, corda"
     ],
-    "kind": "third_i_f",
+    "kind": "special",
     "stem": "fun",
     "status": "pending_independent_review",
     "origin": "original_editorial_draft"

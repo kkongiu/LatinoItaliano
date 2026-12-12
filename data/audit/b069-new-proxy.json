@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "status": "new_work_proxy_not_school_gold",
+  "window": 250,
+  "sources": [
+    {
+      "id": "nepote-020",
+      "path": "phi0588/abo020/phi0588.abo020.perseus-lat2.xml",
+      "git_blob_sha1": "2aa1e3cd163b4572ec6d78ca1ad085b77c163174",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-021",
+      "path": "phi0588/abo021/phi0588.abo021.perseus-lat2.xml",
+      "git_blob_sha1": "d9331b4089bfc291093a078c1d0ac357dc24f19f",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-022",
+      "path": "phi0588/abo022/phi0588.abo022.perseus-lat2.xml",
+      "git_blob_sha1": "8d5e46e866215b97b727c445a729dcf371c5f2de",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "nepote-024",
+      "path": "phi0588/abo024/phi0588.abo024.perseus-lat2.xml",
+      "git_blob_sha1": "1a230425d9de4538c7fd0790cde8e47016c42ffd",
+      "offsets": [
+        0
+      ]
+    },
+    {
+      "id": "sallustio-catilina",
+      "path": "phi0631/phi001/phi0631.phi001.perseus-lat3.xml",
+      "git_blob_sha1": "24f549cff472edfc16ec452aa49766de53429f3c",
+      "offsets": [
+        0,
+        1000,
+        2000,
+        3000
+      ]
+    },
+    {
+      "id": "cesare-civile",
+      "path": "phi0448/phi002/phi0448.phi002.perseus-lat2.xml",
+      "git_blob_sha1": "d6132064dcc43bb85fec692d9d2896aea203dfb3",
+      "offsets": [
+        0,
+        1000,
+        2000,
+        3000
+      ]
+    }
+  ]
+}
