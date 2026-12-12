@@ -14,7 +14,7 @@ Nessun account, pubblicità o telemetria applicativa.
 
 ## Consultazione
 
-La PWA su GitHub Pages è il canale di distribuzione previsto. Il servizio è in preparazione; i contenuti sono ancora in revisione e non costituiscono un vocabolario scolastico validato.
+[Apri LatinoItaliano](https://kkongiu.github.io/LatinoItaliano/). La PWA ha superato i test automatici di avvio e riavvio offline su Chromium e WebKit. I contenuti sono ancora in revisione e non costituiscono un vocabolario scolastico validato.
 
 ## Licenze
 
