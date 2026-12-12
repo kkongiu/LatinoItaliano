@@ -43,6 +43,7 @@ def draft_forms(p):
     elif k.startswith(("third_","fourth_")):yield from noun_forms(lemma,s,k)
     elif k=="plural_f":yield from (x for x in noun_rows(lemma,"first",s) if x[1].endswith("PL"))
     elif k=="adj":yield from adjective(s)
+    elif k=="adj_er":yield from adjective(s,nomm=lemma,vocm=lemma)
     elif k=="adj3":yield from adj3(s)
     elif k=="adj3one":yield from one_adj(lemma,s)
     elif k=="name":
