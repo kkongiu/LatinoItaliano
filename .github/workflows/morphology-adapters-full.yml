@@ -1,0 +1,24 @@
+name: Full morphology adapter comparison
+on:
+  push:
+    branches: ['experiment/l08-morphology-comparison']
+    paths:
+      - '.github/workflows/morphology-adapters-full.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        corpus: [development, udante]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_whitaker_adapter.py -v
+      - run: python3 -m unittest discover -s pipeline -p test_morphology_policies.py -v
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libmariadb-dev
+      - run: python3 pipeline/run_lemlat_client.py --compile --max-types 0 --compare-policies --compare-adapters --corpus-set ${{ matrix.corpus }}
