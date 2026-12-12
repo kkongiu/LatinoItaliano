@@ -1,0 +1,33 @@
+name: B071 pinned source inventory
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/b071_inventory.py'
+      - 'pipeline/test_b071_inventory.py'
+      - 'data/licenses/b071-snapshots.json'
+      - '.github/workflows/b071-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install rdflib==7.1.4
+      - run: python -m unittest discover -s pipeline -p test_b071_inventory.py -v
+      - run: python pipeline/build_b070.py --db build/b070.sqlite
+      - run: python pipeline/b071_inventory.py --db build/b070.sqlite --report build/b071/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b071-aggregate-report
+          path: build/b071/report.json
+          if-no-files-found: error
+          retention-days: 14

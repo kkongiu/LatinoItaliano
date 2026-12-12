@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "status": "STAGING_ONLY",
+  "sources": [
+    {
+      "key": "lila-lemma-bank",
+      "repository": "CIRCSE/LiLa_Lemma-Bank",
+      "revision": "1a1ee929e3bca85781582482b7c65ee86f62d568",
+      "path": "rdf/lemmaBank.ttl",
+      "git_blob_sha1": "985b670fc6bf5db43947998784088cb89487539f",
+      "bytes": 72584959,
+      "license": "CC-BY-SA-4.0",
+      "license_path": "LICENSE",
+      "license_git_blob_sha1": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+      "attribution": "LiLa: Linking Latin, CIRCSE Research Centre; see upstream README and https://doi.org/10.5281/zenodo.4017229"
+    },
+    {
+      "key": "perseus-ls",
+      "repository": "PerseusDL/lexica",
+      "revision": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+      "path": "CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml",
+      "sha256": "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+      "bytes": 77249035,
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Charlton T. Lewis and Charles Short, A Latin Dictionary (1879); Perseus Digital Library, digital edition; license evidence pending exact file review"
+    }
+  ]
+}
