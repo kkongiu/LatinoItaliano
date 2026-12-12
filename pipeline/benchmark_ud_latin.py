@@ -104,7 +104,7 @@ def main():
             base=f"https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-{treebank}/{args.tag}/"
             meta={};splits={}
             try:
-                for split in ("train","dev","test"):
+                for split in (("train","test") if treebank=="Perseus" else ("train","dev","test")):
                     f=Path(d)/f"{short}-{split}.conllu"
                     meta[split]=acquire(base+f"la_{short}-ud-{split}.conllu",f)
                     splits[split]=read(f)
@@ -116,8 +116,8 @@ def main():
                 report["treebanks"][treebank]={"status":"acquisition_failed","error":str(e),"sources":meta}
                 continue
             train_s=splits["train"];train_hash={sentence_hash(s) for s in train_s}
-            dev_hash={sentence_hash(s) for s in splits["dev"]}
-            kept={split:[s for s in splits[split] if sentence_hash(s) not in (train_hash|(dev_hash if split=="test" else set()))] for split in ("dev","test")}
+            dev_hash={sentence_hash(s) for s in splits.get("dev",[])}
+            kept={split:[s for s in splits[split] if sentence_hash(s) not in (train_hash|(dev_hash if split=="test" else set()))] for split in ("dev","test") if split in splits}
             t=time.perf_counter();model=train(train_s);elapsed=time.perf_counter()-t
             report["treebanks"][treebank]={"status":"measured","sources":meta,
                 "sentences":{k:len(v) for k,v in splits.items()},
