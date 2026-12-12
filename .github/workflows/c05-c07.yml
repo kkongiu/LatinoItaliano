@@ -9,6 +9,9 @@ on:
       - 'pipeline/test_build_c05_c07.py'
       - 'pipeline/route_semantic_review.py'
       - 'pipeline/test_route_semantic_review.py'
+      - 'pipeline/build_c08_review.py'
+      - 'pipeline/test_build_c08_review.py'
+      - 'data/expansion/c08-identity-notes.json'
       - '.github/workflows/c05-c07.yml'
 permissions:
   contents: read
@@ -25,3 +28,5 @@ jobs:
       - run: python3 pipeline/release_audit.py --db build/enrichment.sqlite --expect-blocked
       - run: python3 -m unittest discover -s pipeline -p test_route_semantic_review.py -v
       - run: python3 pipeline/route_semantic_review.py
+      - run: python3 -m unittest discover -s pipeline -p test_build_c08_review.py -v
+      - run: python3 pipeline/build_c08_review.py --report build/c08-review.json
