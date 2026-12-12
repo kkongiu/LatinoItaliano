@@ -1,0 +1,29 @@
+name: Calonghi visual worksheet
+on:
+  push:
+    branches: [dot/latinoitaliano-l09-indexed-typos]
+    paths:
+      - 'pipeline/*visual_worksheet.py'
+      - 'data/audit/calonghi-boundary-holdout.json'
+      - '.github/workflows/calonghi-visual-worksheet.yml'
+permissions:
+  contents: read
+jobs:
+  worksheet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p 'test_*.py'
+      - name: Exercise actual holdout manifest without OCR
+        run: |
+          set -eu
+          M=data/audit/calonghi-boundary-holdout.json
+          python3 pipeline/prepare_visual_worksheet.py --manifest "$M" > "$RUNNER_TEMP/blank.json"
+          python3 pipeline/prepare_visual_worksheet.py --manifest "$M" --worksheet "$RUNNER_TEMP/blank.json"
+          set +e
+          python3 pipeline/prepare_visual_worksheet.py --manifest "$M" --worksheet "$RUNNER_TEMP/blank.json" --freeze
+          result=$?
+          set -e
+          test "$result" -eq 2
