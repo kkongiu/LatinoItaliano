@@ -104,6 +104,14 @@
       "url": "https://github.com/kkongiu/LatinoItaliano",
       "status": "pending",
       "approved_snapshots": []
+    },
+    {
+      "key": "lila-lemma-bank",
+      "license": "CC-BY-SA-4.0",
+      "lane": "sa",
+      "url": "https://github.com/CIRCSE/LiLa_Lemma-Bank",
+      "status": "pending",
+      "approved_snapshots": []
     }
   ],
   "note": "Pending means no release approval, even for original editorial snapshots; exact evidence and review required."
