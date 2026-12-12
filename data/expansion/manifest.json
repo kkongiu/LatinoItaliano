@@ -37,6 +37,17 @@
       "homonyms": {
         "os": 2
       }
+    },
+    {
+      "id": "D",
+      "path": "data/expansion/lot-d-original.jsonl",
+      "sha256": "2207b15b12dc844cdee3e4517d0e3de32f56263385a9319b0c8b891128459b32",
+      "keys": 100,
+      "identities": 101,
+      "senses": 196,
+      "homonyms": {
+        "foedus": 2
+      }
     }
   ]
 }
