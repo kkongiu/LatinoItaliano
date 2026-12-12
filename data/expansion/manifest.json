@@ -71,6 +71,17 @@
         "incido": 2,
         "pecus": 2
       }
+    },
+    {
+      "id": "G",
+      "path": "data/expansion/lot-g-original.jsonl",
+      "sha256": "4d7a30c2bd2eab2ea96f8a713ce0fb2e8a474e6a5dce8166d4cca92a528abd57",
+      "keys": 100,
+      "identities": 101,
+      "senses": 163,
+      "homonyms": {
+        "inimicus": 2
+      }
     }
   ]
 }
