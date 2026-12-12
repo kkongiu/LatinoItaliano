@@ -59,6 +59,18 @@
       "homonyms": {
         "aduersus": 2
       }
+    },
+    {
+      "id": "F",
+      "path": "data/expansion/lot-f-original.jsonl",
+      "sha256": "fa50861c046bb753cedaf6e7c2b707bc39b37c5c20390cd2b1486c7186aebfc4",
+      "keys": 100,
+      "identities": 102,
+      "senses": 165,
+      "homonyms": {
+        "incido": 2,
+        "pecus": 2
+      }
     }
   ]
 }
