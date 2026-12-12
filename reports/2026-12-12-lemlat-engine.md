@@ -1,0 +1,12 @@
+# L08 — Esecuzione del motore originale LEMLAT, checkpoint di compatibilità
+12 dicembre 2026, dopo le 09:21 CET. Ramo isolato experiment/l08-morphology-comparison.
+## Implementazione
+pipeline/run_lemlat_engine.py: acquisisce l'archivio standalone Linux 64 bit del commit CIRCSE e8328948fb4b9b73b625aeda3639137c5e49a1ff, verifica il Git blob, estrae con filtro data, invoca batch XML, conserva alternative e codici flessionali, limita ambiente e durata, elimina i dati temporanei. Test sintetico XML superato (1/1). Benchmark predisposto su un massimo di 3.000 forme ASCII frequenti dei test UD r2.17, confronto per richiamo del lemma normalizzato; non stima precisione contestuale o correttezza dei singoli tratti.
+pipeline/run_lemlat_client.py: fallback con MariaDB 10.11 in contenitore temporaneo, porta solo loopback, credenziali effimere, dump SHA256 verificato, accesso utente del database; rimozione del contenitore a fine esecuzione. Opzione --compile ricompila client dal commit upstream fissato con GCC e connettore MariaDB moderno. Nessuna modifica al server dell'utente, nessun DB, binario o output XML pubblicato.
+## Test e problemi osservati
+- https://github.com/kkongiu/LatinoItaliano/actions/runs/48951485204 e https://github.com/kkongiu/LatinoItaliano/actions/runs/48951542375: standalone non parte, libmariadbd.so.19 assente anche dopo ricerca delle librerie nell'archivio.
+- https://github.com/kkongiu/LatinoItaliano/actions/runs/48951649410: prima importazione MariaDB fallita; corretto controllo readiness con query autenticata TCP.
+- https://github.com/kkongiu/LatinoItaliano/actions/runs/48951715419: importazione riuscita (raggiunta invocazione client), client binario non parte per libssl.so.1.1 mancante.
+- https://github.com/kkongiu/LatinoItaliano/actions/runs/48951813014: ricompilazione da sorgente, test XML e installazione libmariadb-dev riusciti; fase di compilazione/esecuzione ancora in corso all'ultimo controllo. Nessun risultato del benchmark originale certificato finora.
+## Decisione
+Non installare librerie obsolete sul dispositivo dell'utente né includere MariaDB nell'app. Conservare il motore originale come possibile strumento offline di preparazione/benchmark, separato secondo licenza NC-SA; eventuale esportazione di dati richiede verifica dei diritti, compatibilità e confronto di accuratezza. Nessun addestramento. L06, L08 e gate diritti ancora aperti. Prossimo: verificare esito del run 48951813014, correggere incompatibilità residue o passare al generatore Whitaker se il beneficio non giustifica lo sforzo.
