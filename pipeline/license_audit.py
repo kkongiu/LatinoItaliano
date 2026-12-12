@@ -5,7 +5,7 @@ Bundle directory contains manifest.json plus only inventoried .sqlite files,
 LICENSES/<name>.txt and NOTICES/<name>.txt. Each component declares path,
 sha256, license, lane, license_file, notice_file, sources [{key,sha256}].
 Each auxiliary file declares path and sha256. Approved registry snapshots
-contain sha256, approval, attribution, channels. Channel must be explicit.
+contain sha256, approval, attribution, channels, license_sha256. Channel must be explicit.
 Source rows in DB source_document must exactly match the declared snapshots.
 No source in the initial registry is approved. Run independently of editorial gate.
 """
@@ -55,6 +55,7 @@ def registry_index(reg):
             require(s["status"]=="approved","pending source has approvals")
             require(valid_hash(a["sha256"]) and a["sha256"] not in snapshots,"invalid or duplicate snapshot")
             require(s["license"] in LANES[s["lane"]],"license not allowed for lane")
+            require(valid_hash(a["license_sha256"]),"missing approved license text checksum")
             require(all(isinstance(a.get(k),str) and a[k].strip() for k in ("approval","attribution")),"missing approval or attribution")
             require(isinstance(a.get("channels"),list) and a["channels"] and all(c in {"github","direct","google-play","app-store"} for c in a["channels"]),"invalid channels")
             snapshots[a["sha256"]]=a
@@ -104,6 +105,7 @@ def check_bundle(bundle,registry,channel):
             require(s["status"]=="approved" and h in snaps,"source not approved: "+k)
             require(s["lane"]==lane and s["license"]==license,"mixed or relicensed source: "+k)
             require(channel in snaps[h]["channels"],"channel not approved: "+k)
+            require(digest(bundle/lp)==snaps[h]["license_sha256"],"license text checksum mismatch: "+k)
             require(snaps[h]["attribution"] in (bundle/np).read_text(encoding="utf-8"),"attribution absent: "+k)
             expected[(k,h)]=snaps[h]["attribution"]
         uri=(bundle/rel).resolve().as_uri()+"?mode=ro&immutable=1"
