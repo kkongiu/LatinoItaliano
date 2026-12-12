@@ -4,6 +4,8 @@ on:
     branches: ['experiment/l06-sense-evidence']
     paths:
       - 'pipeline/benchmark_b070_append.py'
+      - 'pipeline/compact_lexicon.py'
+      - 'pipeline/test_compact_lexicon.py'
       - '.github/workflows/lexical-performance.yml'
   workflow_dispatch:
 permissions:
@@ -16,7 +18,11 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 pipeline/benchmark_b070_append.py --report build/performance.json
+      - run: python3 -m unittest discover -s pipeline -p test_compact_lexicon.py -v
+      - run: python3 pipeline/compact_lexicon.py --encode --input data/b070/lot-a.json --out build/b070-a.tsv --prefix biennio-b070a
       - uses: actions/upload-artifact@v4
         with:
           name: lexical-performance
-          path: build/performance.json
+          path: |
+            build/performance.json
+            build/b070-a.tsv

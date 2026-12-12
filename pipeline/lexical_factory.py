@@ -124,6 +124,7 @@ def main():
         groups={name:ws for name,ws,_ in acquired}
         result=plan(groups,heads,forms)
         queue=result.pop("queue")
+        result["priority_top40"]=queue[:40]
         # Work only from normalized missing forms and hypotheses; no text excerpts or dictionary definitions.
         # The internal CI artifact is not a distributable dictionary.
         (a.out/"queue.json").write_text(json.dumps(queue,ensure_ascii=False,indent=2)+"\n")
