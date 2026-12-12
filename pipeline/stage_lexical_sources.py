@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import sqlite3
+import shutil
 import tempfile
 import unicodedata
 import urllib.request
@@ -169,7 +170,7 @@ def whitaker(folder):
         "validated_forms":0}
     return dict(result,**close_stage(p,db))
 
-def lemlat(folder):
+def lemlat(folder,pilot):
     p,db=open_stage(folder,"lemlat")
     data=fetch(db,"lemlat","lemlat_db.sql")
     counts={};columns={}
@@ -185,21 +186,50 @@ def lemlat(folder):
         sql='INSERT INTO "'+dest+'" VALUES('+",".join("?" for _ in range(len(cols)+1))+")"
         db.executemany(sql,((n,*r) for n,r in enumerate(inserts(data,table,len(cols)),1)))
         counts[table]=db.execute('SELECT count(*) FROM "'+dest+'"').fetchone()[0];columns[table]=cols
-    return dict({"rows_by_table":counts,"columns":columns,"validated_forms":0},**close_stage(p,db))
+    db.executescript("""CREATE TABLE lemma_lookup(staging_row INTEGER PRIMARY KEY REFERENCES raw_lemmario(staging_row),
+       normalized_key TEXT NOT NULL);
+       CREATE INDEX lemma_key_idx ON lemma_lookup(normalized_key);
+       CREATE TABLE analysis_lookup(staging_row INTEGER PRIMARY KEY REFERENCES raw_analysis(staging_row),
+       normalized_surface TEXT NOT NULL);
+       CREATE INDEX analysis_key_idx ON analysis_lookup(normalized_surface);""")
+    db.executemany("INSERT INTO lemma_lookup VALUES(?,?)",((n,key(w)) for n,w in db.execute("SELECT staging_row,lemma FROM raw_lemmario") if w and key(w)))
+    db.executemany("INSERT INTO analysis_lookup VALUES(?,?)",((n,key(w)) for n,w in db.execute("SELECT staging_row,wf_input FROM raw_analysis") if w and key(w)))
+    keys={r[0] for r in db.execute("SELECT DISTINCT normalized_key FROM lemma_lookup")}
+    summary={"rows_by_table":counts,"columns":columns,"normalized_lemma_keys":len(keys),
+       "pilot_lemma_keys":len(keys&pilot),"pilot_total":len(pilot),
+       "indexed_analysis_surface_keys":db.execute("SELECT count(DISTINCT normalized_surface) FROM analysis_lookup").fetchone()[0],
+       "validated_forms":0}
+    return dict(summary,**close_stage(p,db))
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--report",type=Path,required=True)
+    parser.add_argument("--staging-dir",type=Path,help="Optional local persistence under ignored build/; never distribute")
     args=parser.parse_args()
     pilot={key(r["lemma"]) for r in csv.DictReader((ROOT/"pipeline/pilot100.csv").open(encoding="utf-8"))}
-    with tempfile.TemporaryDirectory() as d:
-        folder=Path(d)
-        result={"wordnet":wordnet(folder,pilot),"whitaker":whitaker(folder),"lemlat":lemlat(folder),
-            "status":"staging only; temporary databases deleted; no source payload released",
+    def run(folder):
+        return {"wordnet":wordnet(folder,pilot),"whitaker":whitaker(folder),"lemlat":lemlat(folder,pilot),
+            "status":"staging only; not a release; no source payload released",
             "limitations":["Synset join is a semantic candidate, not an Italian dictionary sense.",
             "Whitaker stems are not lemmata; lines are not validated inflection rules.",
             "LEMLAT selected raw tables only; no morphological decoder or validated form coverage.",
             "Separate source licensing lanes; release approvals pending."]}
+    if args.staging_dir:
+        folder=args.staging_dir.resolve()
+        allowed=(ROOT/"build").resolve()
+        if allowed==folder or allowed not in folder.parents or not allowed.is_relative_to(ROOT.resolve()):
+            parser.error("--staging-dir must be a new directory within repository build/")
+        folder.mkdir(parents=True,exist_ok=False)
+        try:
+            result=run(folder)
+        except BaseException:
+            shutil.rmtree(folder)
+            raise
+        result["local_staging_retained"]=True
+    else:
+        with tempfile.TemporaryDirectory() as d:
+            result=run(Path(d))
+        result["local_staging_retained"]=False
     args.report.parent.mkdir(parents=True,exist_ok=True)
     args.report.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result,ensure_ascii=False))
