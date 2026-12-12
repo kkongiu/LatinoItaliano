@@ -21,3 +21,5 @@ Nessun account, pubblicità o telemetria applicativa.
 Software originale: [PolyForm Noncommercial 1.0.0](LICENSE) (source-available, non licenza OSI open source). Contenuti originali: CC BY-NC-SA 4.0 nei limiti dei diritti detenuti. I materiali di terzi mantengono le rispettive licenze e attribuzioni obbligatorie; non si rivendicano diritti sui materiali in pubblico dominio.
 
 [Politica dati](DATA_LICENSES.md) · [Avvisi di terze parti](THIRD_PARTY_NOTICES.md) · [Conformità](docs/legal-compliance.md)
+
+Aggiornamento dimostrativo B070-A: 4.503 lemmi, 5.998 accezioni, 106.265 analisi morfologiche e pagina statistiche locale. Test offline Chromium e WebKit superati.
