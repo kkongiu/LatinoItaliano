@@ -1,0 +1,264 @@
+[
+  {
+    "id": "p01",
+    "context": "Gallia est omnis divisa in partes tres",
+    "surface": "partes",
+    "lemma": "pars",
+    "acceptable": [
+      "parte",
+      "porzione"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p02",
+    "context": "Hi omnes lingua institutis legibus inter se differunt",
+    "surface": "legibus",
+    "lemma": "lex",
+    "acceptable": [
+      "legge",
+      "norma"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p03",
+    "context": "Horum omnium fortissimi sunt Belgae",
+    "surface": "fortissimi",
+    "lemma": "fortis",
+    "acceptable": [
+      "forte",
+      "coraggioso",
+      "valoroso"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p04",
+    "context": "Musa mihi causas memora",
+    "surface": "causas",
+    "lemma": "causa",
+    "acceptable": [
+      "causa",
+      "motivo",
+      "ragione"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p05",
+    "context": "Arma virumque cano",
+    "surface": "cano",
+    "lemma": "cano",
+    "acceptable": [
+      "cantare",
+      "celebrare"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p06",
+    "context": "tantaene animis caelestibus irae",
+    "surface": "irae",
+    "lemma": "ira",
+    "acceptable": [
+      "ira",
+      "collera"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p07",
+    "context": "quo usque tandem abutere Catilina patientia nostra",
+    "surface": "patientia",
+    "lemma": "patientia",
+    "acceptable": [
+      "pazienza",
+      "sopportazione"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p08",
+    "context": "O tempora o mores",
+    "surface": "mores",
+    "lemma": "mos",
+    "acceptable": [
+      "costume",
+      "usanza"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p09",
+    "context": "nec satis scio",
+    "surface": "scio",
+    "lemma": "scio",
+    "acceptable": [
+      "sapere",
+      "conoscere"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p10",
+    "context": "nec si sciam dicere ausim",
+    "surface": "dicere",
+    "lemma": "dico",
+    "acceptable": [
+      "dire",
+      "affermare"
+    ],
+    "origin": "classical_excerpt_editorial_probe"
+  },
+  {
+    "id": "p11",
+    "context": "res publica",
+    "surface": "res",
+    "lemma": "res",
+    "acceptable": [
+      "stato",
+      "comunità politica"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p12",
+    "context": "fidem servare",
+    "surface": "fidem",
+    "lemma": "fides",
+    "acceptable": [
+      "fedeltà",
+      "parola data",
+      "lealtà"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p13",
+    "context": "legem ferre",
+    "surface": "ferre",
+    "lemma": "fero",
+    "acceptable": [
+      "proporre una legge",
+      "proporre"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p14",
+    "context": "castra ponere",
+    "surface": "castra",
+    "lemma": "castra",
+    "acceptable": [
+      "accampamento",
+      "campo"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p15",
+    "context": "os aperire",
+    "surface": "os",
+    "lemma": "os",
+    "acceptable": [
+      "bocca"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p16",
+    "context": "os frangere",
+    "surface": "os",
+    "lemma": "os",
+    "acceptable": [
+      "osso"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p17",
+    "context": "librum legere",
+    "surface": "librum",
+    "lemma": "liber",
+    "acceptable": [
+      "libro",
+      "opera scritta"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p18",
+    "context": "populus Romanus",
+    "surface": "populus",
+    "lemma": "populus",
+    "acceptable": [
+      "popolo",
+      "comunità politica"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p19",
+    "context": "populus alta",
+    "surface": "populus",
+    "lemma": "populus",
+    "acceptable": [
+      "pioppo"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p20",
+    "context": "sol occidit",
+    "surface": "occidit",
+    "lemma": "occido",
+    "acceptable": [
+      "cadere",
+      "tramontare"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p21",
+    "context": "hostem occidit",
+    "surface": "occidit",
+    "lemma": "occido",
+    "acceptable": [
+      "uccidere",
+      "abbattere"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p22",
+    "context": "puella cantat",
+    "surface": "puella",
+    "lemma": "puella",
+    "acceptable": [
+      "fanciulla",
+      "ragazza"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p23",
+    "context": "milites pontem faciunt",
+    "surface": "pontem",
+    "lemma": "pons",
+    "acceptable": [
+      "ponte"
+    ],
+    "origin": "illustrative_editorial_probe"
+  },
+  {
+    "id": "p24",
+    "context": "navis in portu est",
+    "surface": "portu",
+    "lemma": "portus",
+    "acceptable": [
+      "porto"
+    ],
+    "origin": "illustrative_editorial_probe"
+  }
+]

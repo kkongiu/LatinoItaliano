@@ -1,0 +1,23 @@
+name: C15-C20 Italian source-backed lookup
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_c15_c20.py'
+      - 'pipeline/test_build_c15_c20.py'
+      - 'data/audit/c20-context-probes.json'
+      - '.github/workflows/c15-c20.yml'
+permissions:
+  contents: read
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_build_c15_c20.py -v
+      - run: python3 pipeline/build_c15_c20.py --report build/c15-c20.json
+      - run: python3 pipeline/build_c05_c07.py --db build/enrichment.sqlite
+      - run: python3 pipeline/release_audit.py --db build/enrichment.sqlite --expect-blocked
