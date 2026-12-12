@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'pipeline/license_audit.py'
+      - 'pipeline/release_audit.py'
       - 'pipeline/test_license_audit.py'
       - 'data/licenses/**'
       - 'LICENSE'
@@ -11,6 +12,7 @@ on:
   pull_request:
     paths:
       - 'pipeline/license_audit.py'
+      - 'pipeline/release_audit.py'
       - 'pipeline/test_license_audit.py'
       - 'data/licenses/**'
       - 'LICENSE'
@@ -27,3 +29,12 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s pipeline -p test_license_audit.py -v
+      - run: python3 pipeline/build_pilot_draft.py --db build/license-demo.sqlite
+      - run: python3 pipeline/release_audit.py --db build/license-demo.sqlite --expect-blocked
+      - name: Confirm release without approved bundle is rejected
+        run: |
+          set +e
+          python3 pipeline/release_audit.py --db build/license-demo.sqlite
+          result=$?
+          test "$result" = 2
+
