@@ -1,0 +1,22 @@
+name: Editorial v1 draft and release block
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_editorial_v1.py'
+      - 'pipeline/test_editorial_v1.py'
+      - 'data/pilot/editorial-delta-v1.json'
+      - '.github/workflows/editorial-v1.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_editorial_v1.py -v
+      - run: python3 pipeline/build_editorial_v1.py --db build/editorial-v1.sqlite
+      - run: python3 pipeline/release_audit.py --db build/editorial-v1.sqlite --expect-blocked
