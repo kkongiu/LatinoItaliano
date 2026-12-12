@@ -21,7 +21,7 @@ def route(db,spans,identity_map):
             by_task[f"{ident}:{order}"][label]=n
     counts=Counter();packets=[]
     for tid,t in ts.items():
-        annot=by_task[tid];historical=history[t["draft_id"]]
+        annot=by_task[tid];historical=history.get(t["draft_id"],[])
         ambiguous=len(ids[t["search_key"]])>1
         priority="identity" if ambiguous else "assess_existing" if annot.get("lexical_assessments") else "context_check" if annot.get("classical_examples") else "grammar_or_phrase" if annot else "source_comparison_needed"
         packet={"task_id":tid,"fingerprint":t["fingerprint"],"priority":priority,"identity_ambiguous":ambiguous,"proposal_counts":annot,
