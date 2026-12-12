@@ -5,6 +5,8 @@ on:
     paths:
       - 'pipeline/build_c15_c20.py'
       - 'pipeline/test_build_c15_c20.py'
+      - 'pipeline/audit_c19_examples.py'
+      - 'data/expansion/c19-proposals.json'
       - 'data/audit/c20-context-probes.json'
       - '.github/workflows/c15-c20.yml'
 permissions:

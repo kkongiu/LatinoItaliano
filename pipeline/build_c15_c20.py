@@ -16,6 +16,7 @@ from benchmark_lookup import WORKS,download_work,tokens,form_index
 from benchmark_extended import load_subset
 from plan_expansion_1000 import select,GEN_SHA
 from stage_lexical_sources import wordnet
+from audit_c19_examples import evaluate as evaluate_c19,FILE as C19_FILE
 KA_SHA="1f2c6ebea4aa569057a5d2ff53906d74c3d47eeeae10f31021acfa2fff9d713d"
 FIXTURE=ROOT/"data/audit/c20-context-probes.json"
 def readonly(path):return sqlite3.connect(path.resolve().as_uri()+"?mode=ro",uri=True)
@@ -85,10 +86,11 @@ def main():
         fetch(SOURCES["ls1"],ls);acquire(ka);fetch(URL,gen)
         if metadata(ls)["sha256"]!=LS_SHA or metadata(gen)["sha256"]!=GEN_SHA:raise ValueError("pinned snapshot changed")
         heads={norm(k) for k in entries(ls)}
-        train={};holdout={};editions={}
+        train={};holdout={};editions={};corpus={}
         for name,(author,work) in WORKS.items():
             path=folder/(name+".xml");edition,url=download_work(author,work,path)
             ws=[norm(w) for w in tokens(path,400000 if name=="livio" else 200000)]
+            corpus[name]=ws
             extra=ws[200000:];ws=ws[:200000];cut=int(len(ws)*0.8)
             train[name]=ws[:cut]+extra;holdout[name]=ws[cut:]
             editions[name]={"edition":edition,"url":url,**metadata(path)}
@@ -129,7 +131,7 @@ def main():
             semantic=context_probes(probes,original,kdb,wdb,selected,heads,links)
             gram={"original_governance_frames":80,"new_keys_with_source_pos":report_levels["5000"]["additional_keys_with_source_pos"],
                 "source_tags_preserved":True,"new_verified_paradigms":0,"new_verified_governance":0}
-            report={"levels":report_levels,"C18":gram,"C20":semantic,"priority_keys":len(priority),
+            report={"levels":report_levels,"C18":gram,"C19":evaluate_c19(json.loads(C19_FILE.read_text()),ts,corpus,json.loads(DATA.read_text())),"C20":semantic,"priority_keys":len(priority),
               "priority_additional_keys_with_italian":len(available-base),"original_senses":len(ts),"new_original_senses":0,
               "verified_senses":0,"editions":editions,"source_sha256":{"ls":LS_SHA,"kaikki":KA_SHA,"generated":GEN_SHA},
               "limitations":["External source records are not original editorial definitions; WordNet words are synset candidates, not verified translations.",

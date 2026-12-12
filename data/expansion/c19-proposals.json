@@ -1,0 +1,259 @@
+{
+  "status": "pending_independent_review",
+  "locutions": [
+    {
+      "id": "draft-015",
+      "order": 1,
+      "expected_gloss": "dare, consegnare",
+      "latin": "dona dare",
+      "italian": "offrire doni",
+      "note": "Oggetto all'accusativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-015",
+      "order": 2,
+      "expected_gloss": "concedere",
+      "latin": "libertatem dare",
+      "italian": "concedere la libertà",
+      "note": "Dativo eventuale del beneficiario.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-023",
+      "order": 3,
+      "expected_gloss": "rendere",
+      "latin": "certiorem facere",
+      "italian": "informare",
+      "note": "Accusativo della persona e predicativo comparativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-026",
+      "order": 3,
+      "expected_gloss": "considerare",
+      "latin": "magni ducere",
+      "italian": "stimare molto",
+      "note": "Genitivo di stima.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-028",
+      "order": 1,
+      "expected_gloss": "mandare, inviare",
+      "latin": "nuntium mittere",
+      "italian": "inviare un messaggio o messaggero",
+      "note": "Il contesto determina il valore di nuntius.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-032",
+      "order": 1,
+      "expected_gloss": "avere, possedere",
+      "latin": "pecuniam habere",
+      "italian": "avere denaro",
+      "note": "Oggetto all'accusativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-033",
+      "order": 1,
+      "expected_gloss": "tenere, trattenere",
+      "latin": "equum tenere",
+      "italian": "trattenere il cavallo",
+      "note": "Valore materiale.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-034",
+      "order": 2,
+      "expected_gloss": "deporre",
+      "latin": "arma ponere",
+      "italian": "deporre le armi",
+      "note": "Uso militare.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-043",
+      "order": 1,
+      "expected_gloss": "mano",
+      "latin": "manum porrigere",
+      "italian": "tendere la mano",
+      "note": "Oggetto all'accusativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-045",
+      "order": 1,
+      "expected_gloss": "speranza",
+      "latin": "spem habere",
+      "italian": "avere speranza",
+      "note": "Locuzione nominale.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-052",
+      "order": 1,
+      "expected_gloss": "guerra",
+      "latin": "bellum indicere",
+      "italian": "dichiarare guerra",
+      "note": "Distinguere dall'inizio materiale delle ostilità.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-053",
+      "order": 1,
+      "expected_gloss": "pace",
+      "latin": "in pace vivere",
+      "italian": "vivere in pace",
+      "note": "In con ablativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-054",
+      "order": 1,
+      "expected_gloss": "viaggio",
+      "latin": "iter suscipere",
+      "italian": "intraprendere un viaggio",
+      "note": "Oggetto all'accusativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "draft-107",
+      "order": 4,
+      "expected_gloss": "intenzione",
+      "latin": "animum inducere",
+      "italian": "decidersi, proporsi",
+      "note": "Il complemento successivo precisa l'intenzione.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "l07-a-051",
+      "order": 1,
+      "expected_gloss": "fiume, corso d'acqua",
+      "latin": "flumen transire",
+      "italian": "attraversare un fiume",
+      "note": "Oggetto all'accusativo.",
+      "origin": "original_illustrative"
+    },
+    {
+      "id": "l07-a-070",
+      "order": 1,
+      "expected_gloss": "limite, confine",
+      "latin": "finem constituere",
+      "italian": "fissare un limite",
+      "note": "Uso materiale o figurato.",
+      "origin": "original_illustrative"
+    }
+  ],
+  "examples": [
+    {
+      "id": "draft-097",
+      "order": 1,
+      "expected_gloss": "senato",
+      "author": "cicerone",
+      "locator": "Cat. 1.2",
+      "latin": "Senatus haec intellegit, consul videt.",
+      "italian": "Il senato comprende queste cose, il console le vede.",
+      "surface": "Senatus",
+      "note": "Soggetto di intellegit.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "draft-039",
+      "order": 1,
+      "expected_gloss": "console, magistrato romano",
+      "author": "cicerone",
+      "locator": "Cat. 1.2",
+      "latin": "Senatus haec intellegit, consul videt.",
+      "italian": "Il senato comprende queste cose, il console le vede.",
+      "surface": "consul",
+      "note": "Soggetto di videt.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "draft-030",
+      "order": 1,
+      "expected_gloss": "vedere",
+      "author": "cicerone",
+      "locator": "Cat. 1.2",
+      "latin": "Senatus haec intellegit, consul videt.",
+      "italian": "Il senato comprende queste cose, il console le vede.",
+      "surface": "videt",
+      "note": "Uso di percezione o constatazione.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "draft-032",
+      "order": 1,
+      "expected_gloss": "avere, possedere",
+      "author": "cicerone",
+      "locator": "Cat. 1.3",
+      "latin": "Habemus senatus consultum in te, Catilina, vehemens et grave.",
+      "italian": "Abbiamo contro di te, Catilina, un decreto del senato energico e severo.",
+      "surface": "Habemus",
+      "note": "Prima persona plurale.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "draft-074",
+      "order": 2,
+      "expected_gloss": "grave",
+      "author": "cicerone",
+      "locator": "Cat. 1.3",
+      "latin": "Habemus senatus consultum in te, Catilina, vehemens et grave.",
+      "italian": "Abbiamo contro di te, Catilina, un decreto del senato energico e severo.",
+      "surface": "grave",
+      "note": "Neutro singolare riferito a consultum.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "l07-a-051",
+      "order": 1,
+      "expected_gloss": "fiume, corso d'acqua",
+      "author": "cesare",
+      "locator": "BG 1.1.2",
+      "latin": "Gallos ab Aquitanis Garumna flumen.",
+      "italian": "Il fiume Garonna separa i Galli dagli Aquitani.",
+      "surface": "flumen",
+      "note": "Verbo sottinteso nell'estratto.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "l07-a-037",
+      "order": 1,
+      "expected_gloss": "terra, suolo",
+      "author": "virgilio",
+      "locator": "Aen. 1.3",
+      "latin": "litora, multum ille et terris iactatus et alto",
+      "italian": "i lidi, molto sbattuto per terre e per mare",
+      "surface": "terris",
+      "note": "Ablativo plurale.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "l07-a-080",
+      "order": 2,
+      "expected_gloss": "profondo",
+      "author": "virgilio",
+      "locator": "Aen. 1.3",
+      "latin": "litora, multum ille et terris iactatus et alto",
+      "italian": "i lidi, molto sbattuto per terre e per mare",
+      "surface": "alto",
+      "note": "Sostantivazione: mare aperto; associazione da rivedere.",
+      "origin": "classical_excerpt_candidate"
+    },
+    {
+      "id": "l07-f-041",
+      "order": 1,
+      "expected_gloss": "lido, costa, riva del mare",
+      "author": "virgilio",
+      "locator": "Aen. 1.3",
+      "latin": "litora, multum ille et terris iactatus et alto",
+      "italian": "i lidi, molto sbattuto per terre e per mare",
+      "surface": "litora",
+      "note": "Accusativo plurale, legato a venit nel verso precedente.",
+      "origin": "classical_excerpt_candidate"
+    }
+  ]
+}
