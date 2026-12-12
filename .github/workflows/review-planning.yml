@@ -1,0 +1,29 @@
+name: Sense packets and candidate expansion
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/build_sense_review_packets.py'
+      - 'pipeline/plan_expansion_1000.py'
+      - 'pipeline/test_review_planning.py'
+      - '.github/workflows/review-planning.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_review_planning.py -v
+      - run: python3 pipeline/build_sense_review_packets.py --report reports/local/sense-review-packets.json
+  expansion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 pipeline/plan_expansion_1000.py --report reports/local/expansion-1000.json
