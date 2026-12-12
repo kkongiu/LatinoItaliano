@@ -113,11 +113,13 @@ def main():
         train={};holdout={};editions={}
         for name,(author,work) in WORKS.items():
             path=folder/(name+".xml");edition,url=download_work(author,work,path)
-            ws=[norm(w) for w in tokens(path,200000)]
+            ws=[norm(w) for w in tokens(path,400000 if name=="livio" else 200000)]
+            # Keep the original held-out block unchanged; add only later, disjoint Livy tokens.
+            extra=ws[200000:];ws=ws[:200000]
             if len(ws)<1000:raise ValueError("short corpus")
             cut=int(len(ws)*0.8)
-            train[name]=ws[:cut];holdout[name]=ws[cut:]
-            editions[name]={"work":author+"."+work,"edition":edition,"url":url,**metadata(path),"train_tokens":cut,"holdout_tokens":len(ws)-cut}
+            train[name]=ws[:cut]+extra;holdout[name]=ws[cut:]
+            editions[name]={"work":author+"."+work,"edition":edition,"url":url,**metadata(path),"train_tokens":cut+len(extra),"holdout_tokens":len(ws)-cut,"additional_training_tokens":len(extra),"holdout_token_offsets":[cut,len(ws)]}
         wanted={w for ws in list(train.values())+list(holdout.values()) for w in ws}
         links=load_subset(gen,wanted,allheads)
         for form,ks in form_index(ka).items():
@@ -130,7 +132,7 @@ def main():
           "snapshots":{"ls":metadata(ls),"kaikki":metadata(ka),"generated":metadata(gen)},
           "original_keys":len(keys),"original_senses":len(ts),"validated_senses":0,
           "limitations":["Exact Italian gloss overlap is not a semantic review; homonyms and source senses not automatically aligned.",
-            "Held-out suffixes of same works, not independent works or contextual gold; tokenization and form analyses may err.",
+            "Fixed held-out blocks of same works, not independent works or contextual gold; tokenization and form analyses may err.",
             "Coverage is candidate retrieval, not translation accuracy. New inventories have no new Italian glosses. No release."]}
         args.report.parent.mkdir(parents=True,exist_ok=True)
         args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
