@@ -83,7 +83,8 @@ def context_probes(probes,original,ka,wn,selected,heads,links):
                 pairs.append({"cases":[a["id"],b["id"]],"both_glosses_available":rr[a["id"]]["gloss_overlap"] and rr[b["id"]]["gloss_overlap"],"context_disambiguation_performed":False})
     return {"counts":dict(counts),"cases":results,"contrast_pairs":pairs,"status":"editorial_probe_only_not_independent_gold"}
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--biennio-proxy",action="store_true");args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--report",type=Path,required=True);p.add_argument("--biennio-proxy",action="store_true");p.add_argument("--biennio-priorities",action="store_true");args=p.parse_args()
+    if args.biennio_priorities:args.biennio_proxy=True
     with tempfile.TemporaryDirectory() as d:
         folder=Path(d);dbpath=folder/"original.sqlite"
         build_enrichment(dbpath,json.loads(DATA.read_text()))
@@ -156,6 +157,9 @@ def main():
         if args.biennio_proxy:
             report["biennio_proxy"]={"status":"classical_proxy_not_school_gold","source_snapshots":proxy_meta,
                 "inventory_sha256":digest(sorted(selected)),"staged_5000":staged(proxy,selected,heads,links)}
+        if args.biennio_priorities:
+            from diagnose_b04 import diagnose
+            report["biennio_priorities"]=diagnose(folder,proxy,selected,heads,links,available)
         args.report.parent.mkdir(parents=True,exist_ok=True)
         args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
         print(json.dumps(report,ensure_ascii=False),flush=True)

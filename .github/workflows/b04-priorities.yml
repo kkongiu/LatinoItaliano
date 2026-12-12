@@ -1,0 +1,20 @@
+name: B04 school priority source diagnostics
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/diagnose_b04.py'
+      - 'pipeline/test_diagnose_b04.py'
+      - '.github/workflows/b04-priorities.yml'
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s pipeline -p test_diagnose_b04.py -v
+      - run: python3 pipeline/build_c15_c20.py --biennio-priorities --report build/b04-priorities.json
