@@ -7,9 +7,15 @@ class DictionaryRepository {
   final Database db;
   final Database prefs;
   DictionaryRepository(this.db,this.prefs);
+  Future<bool> get expanded async => (await db.rawQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'")).isNotEmpty;
+  String morphLabel(Map<String,Object?> row) {
+    const labels={'VerbForm':'Forma','Mood':'Modo','Tense':'Tempo','Aspect':'Aspetto','Voice':'Voce','Person':'Persona','Number':'Numero','Case':'Caso','Gender':'Genere','Degree':'Grado','Fin':'finita','Inf':'infinito','Part':'participio','Ger':'gerundio','Gdv':'gerundivo','Sup':'supino','Ind':'indicativo','Sub':'congiuntivo','Imp':'imperativo','Pres':'presente','Past':'passato','Fut':'futuro','Pqp':'piuccheperfetto','Perf':'perfetto','Act':'attiva','Pass':'passiva','Sing':'singolare','Plur':'plurale','Nom':'nominativo','Gen':'genitivo','Dat':'dativo','Acc':'accusativo','Abl':'ablativo','Voc':'vocativo','Loc':'locativo','Masc':'maschile','Fem':'femminile','Neut':'neutro'};
+    final ud=row['ud'] as String? ?? '';
+    return 'LatInfLexi · '+(ud.isEmpty?(row['analysis_code'] as String):ud.split('|').map((x){final p=x.split('=');return p.length==2?'${labels[p[0]]??p[0]}: ${labels[p[1]]??p[1]}':x;}).join(', '));
+  }
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
-    final path=await storage.prepareDictionary(root,'latinoitaliano-b070.sqlite');
+    final path=await storage.prepareDictionary(root,'latinoitaliano-b083.sqlite');
     final db=await openDatabase(path,readOnly:true);
     final meta=await db.query('build_metadata',where:'key=?',whereArgs:['release_status']);
     if(meta.isEmpty || meta.first['value']!='DEMONSTRATION_ONLY') {
@@ -64,13 +70,16 @@ class DictionaryRepository {
     final direct=await db.query('entry',where:'search_key=?',whereArgs:[k]);
     final form=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
       WHERE f.search_key=? ORDER BY f.id''',[k]);
+    final hasMorph=await expanded;
+    final extra=hasMorph?await db.rawQuery('''SELECT e.*, f.ud,f.analysis_code FROM app_morphology_lookup f JOIN entry e ON e.id=f.entry_id WHERE f.search_key=?''',[k]):<Map<String,Object?>>[];
     final ids=<int,Map<String,Object?>>{};
     final analyses=<int,List<String>>{};
-    for(final r in [...direct,...form]){ids[r['id'] as int]=r;}
+    for(final r in [...direct,...form,...extra]){ids[r['id'] as int]=r;}
     for(final r in form){
       final l=analyses.putIfAbsent(r['id'] as int,()=>[]);
       final x=r['analysis_it'] as String;if(!l.contains(x))l.add(x);
     }
+    for(final r in extra){final l=analyses.putIfAbsent(r['id'] as int,()=>[]);final x=morphLabel(r);if(!l.contains(x))l.add(x);}
     final exactIds=direct.map((r)=>r['id'] as int).toSet();
     final result=ids.entries.map((x)=>hit(x.value,exactIds.contains(x.key)?0:1,
       analyses:analyses[x.key]??[])).toList();
@@ -93,8 +102,8 @@ class DictionaryRepository {
     final prefix=await db.query('entry',where:'search_key>=? AND search_key<? AND search_key<>?',
       whereArgs:[k,k+'\uFFFF',k],limit:100);
     for(final r in prefix){if(!ids.containsKey(r['id'])){ids[r['id'] as int]=r;result.add(hit(r,2));}}
-    if(k.length>=3 && result.length<20) {
-      for(final r in await db.query('entry',columns:['id','lemma','pos','paradigm','search_key'])){
+    if(k.length>=3 && result.isEmpty) {
+      for(final r in await db.query('entry',columns:['id','lemma','pos','paradigm','search_key'],where:'length(search_key) BETWEEN ? AND ?',whereArgs:[k.length-1,k.length+1])){
         if(ids.containsKey(r['id']))continue;
         final candidate=r['search_key'] as String;
         if((candidate.length-k.length).abs()>1)continue;
@@ -137,8 +146,17 @@ class DictionaryRepository {
       return d!=0?d:(a['sort_order'] as int).compareTo(b['sort_order'] as int);
     });return out;
   }
-  Future<List<Map<String,Object?>>> allForms(int id) => db.rawQuery('''SELECT surface,analysis_it,analysis_code
-      FROM form WHERE entry_id=? ORDER BY surface,analysis_code''',[id]);
+  Future<List<Map<String,Object?>>> allForms(int id) async {
+    final rows=await db.rawQuery('SELECT surface,analysis_it,analysis_code FROM form WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
+    if(!await expanded)return rows;
+    final extra=await db.rawQuery('SELECT surface,ud,analysis_code FROM app_morphology_lookup WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
+    return [...rows,...extra.map((r)=>{...r,'analysis_it':morphLabel(r)})];
+  }
+  Future<List<SearchHit>> candidateEntries(int id) async {
+    if(!await expanded)return [];
+    final rows=await db.rawQuery('SELECT e.* FROM app_morphology_link l JOIN entry e ON e.id=l.entry_id WHERE l.paradigm_id=? ORDER BY e.id',[id]);
+    return rows.map((r)=>hit(r,0)).toList();
+  }
   /// Counts refer to the installed, immutable dictionary, not a remote service.
   Future<Map<String,int>> statistics() async {
     final row=(await db.rawQuery('''
@@ -154,7 +172,12 @@ class DictionaryRepository {
         (SELECT count(*) FROM demo_editorial_note) AS note,
         (SELECT count(*) FROM grammar_topic) AS grammatica
     ''')).single;
-    return row.map((k,v)=>MapEntry(k,(v as num).toInt()));
+    final result=row.map((k,v)=>MapEntry(k,(v as num).toInt()));
+    if(await expanded){
+      final x=(await db.rawQuery('''SELECT (SELECT count(*) FROM morphology_form) AS analisi_acquisite,(SELECT count(*) FROM app_morphology_entry) AS paradigmi,(SELECT count(*) FROM (SELECT search_key FROM morphology_form UNION SELECT search_key FROM form)) AS forme''')).single;
+      result['analisi_acquisite']=(x['analisi_acquisite'] as num).toInt();result['paradigmi']=(x['paradigmi'] as num).toInt();result['analisi']=result['analisi']!+result['analisi_acquisite']!;result['forme']=(x['forme'] as num).toInt();
+    }
+    return result;
   }
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
   Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
