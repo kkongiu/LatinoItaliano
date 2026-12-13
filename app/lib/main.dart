@@ -229,7 +229,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
             catch(_){if(mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Backup non valido o incompatibile.')));}
           },child:const Text('Ripristina')),
           TextButton(onPressed:()=>Navigator.pop(ctx),child:const Text('Chiudi'))
-        ])));
+        ]));
     }finally{controller.dispose();}
   }
   Widget settings(){
