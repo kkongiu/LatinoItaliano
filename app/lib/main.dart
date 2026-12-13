@@ -30,6 +30,11 @@ Future<void> main(List<String> args) async {
       if((await repo.search('familia')).isEmpty)throw StateError('Expanded vocabulary missing');
       final stats=await repo.statistics();
       if(stats['lemmi']!<4503||stats['accezioni']!<5998||stats['analisi']!<106265||stats['autori']!=15)throw StateError('Dictionary statistics mismatch');
+      if(await repo.expanded){
+        if(stats['analisi_acquisite']!=765540)throw StateError('Extended morphology missing');
+        final morph=await repo.search('amabamus');
+        if(!morph.any((h)=>h.analyses.any((a)=>a.startsWith('LatInfLexi'))))throw StateError('Extended morphology lookup failed');
+      }
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_STATS_OK: '+stats.toString());
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_OK');
     } finally {await repo.prefs.close();await repo.db.close();}
@@ -115,7 +120,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   final contextController=TextEditingController();
   int contextSerial=0;
   List<Map<String,Object?>> contextHints=[],paradigmForms=[];
-  List<SearchHit> hits=[];
+  List<SearchHit> hits=[],candidateLinks=[];
   SearchHit? selected;
   List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[],classical=[];
   bool reverse=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
@@ -162,7 +167,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   Future<void> open(SearchHit h) async{
     final seq=++detailSerial;
     ++contextSerial;contextController.clear();
-    setState((){selected=h;showDetail=true;senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];classical=[];contextHints=[];paradigmForms=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
+    setState((){selected=h;showDetail=true;candidateLinks=[];senses=[];suggestions=[];formDetails=[];annotations=[];locutions=[];classical=[];contextHints=[];paradigmForms=[];focusIndex=0;detailBusy=true;saved=false;error=null;});
     try{
       final data=await widget.repo.senses(h.id);
       final notes=await widget.repo.annotations(h.id);
@@ -170,9 +175,10 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       final phrases=await widget.repo.locutions(h.id);
       final examples=await widget.repo.classicalExamples(h.id);
       final grammar=await widget.repo.formDetails(h.id,controller.text);
+      final links=await widget.repo.candidateEntries(h.id);
       final isSaved=await widget.repo.isSaved(h.id);
       if(!mounted||seq!=detailSerial)return;
-      setState((){senses=data;paradigmForms=forms;annotations=notes;locutions=phrases;classical=examples;formDetails=grammar;saved=isSaved;detailBusy=false;});
+      setState((){senses=data;candidateLinks=links;paradigmForms=forms;annotations=notes;locutions=phrases;classical=examples;formDetails=grammar;saved=isSaved;detailBusy=false;});
       await refreshSuggestions();
       if(widget.remember)await widget.repo.save('last_entry',h.id.toString());
     }catch(_){if(mounted&&seq==detailSerial)setState((){detailBusy=false;error='Voce non disponibile.';});}
@@ -260,6 +266,11 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       if(paradigmForms.isNotEmpty)ExpansionTile(title:Text('Forme disponibili (bozza) · ${paradigmForms.length} analisi'),children:[
         for(final f in paradigmForms)ListTile(dense:true,contentPadding:EdgeInsets.zero,title:Text(f['surface'] as String),subtitle:Text(f['analysis_it'] as String)),
       ]),
+      if(candidateLinks.isNotEmpty)...[
+        const Text('Voci del vocabolario associate per grafia (da verificare)',style:TextStyle(fontWeight:FontWeight.bold)),
+        for(final link in candidateLinks)ListTile(contentPadding:EdgeInsets.zero,title:Text(link.lemma),subtitle:Text(link.pos),trailing:const Icon(Icons.chevron_right),onTap:()=>open(link)),
+      ],
+      if(!detailBusy&&senses.isEmpty)const Text('Nessuna definizione italiana disponibile per questa identità. Le eventuali voci collegate sono candidate, non equivalenze certe.'),
       if(detailBusy)const LinearProgressIndicator(semanticsLabel:'Caricamento voce'),
       if(suggestions.isNotEmpty)...[
         Semantics(header:true,child:const Text('Suggerimenti per il tuo percorso (bozza)',style:TextStyle(fontWeight:FontWeight.bold))),
