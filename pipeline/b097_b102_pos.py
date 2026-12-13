@@ -91,7 +91,12 @@ def residual_evidence(xml,lemma):
     # Endings alone are never sufficient. Require a second source below.
     k=lemma.lower()
     suffix=set()
-    if re.search(r'(?:itas|tudo|tio|sio|mentum|arium|trix|tor|tura|tus)
+    if re.search(r'(?:itas|tudo|tio|sio|mentum|arium|trix|tor|tura|tus)$',k):suffix.add('sostantivo')
+    if re.search(r'(?:bilis|osus|ivus|icus|alis|aris|ensis)$',k):suffix.add('aggettivo')
+    if re.search(r'(?:iter|tim)$',k):suffix.add('avverbio')
+    return out,suffix
+
+def reverse_audit(db):
     result={}
     for word in ('casa','amore','guerra','acqua','uomo','donna','tempo','terra','vedere','andare'):
         q="""SELECT DISTINCT e.id,e.lemma,e.pos FROM entry e JOIN sense s ON s.entry_id=e.id
