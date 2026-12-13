@@ -1,4 +1,4 @@
-name: Publish tested B088 PWA to Pages
+name: Publish B089 PWA update control
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
@@ -16,6 +16,9 @@ jobs:
   package:
     runs-on: ubuntu-24.04
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: b087-extended-pwa-test-package
@@ -35,6 +38,41 @@ jobs:
               assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
               assert db.execute('SELECT count(*) FROM entry').fetchone()[0]>=56124
           PY
+      - name: Apply B089 web update control to exact tested database
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          db=Path('tested/assets/assets/learning-demo.sqlite')
+          before=hashlib.file_digest(db.open('rb'),'sha256').hexdigest()
+          Path('tested/index.html').write_text(Path('app/web/index.html').read_text().replace('$FLUTTER_BASE_HREF','/LatinoItaliano/'))
+          Path('build-db-sha.txt').write_text(before)
+          PY
+          python app/finalize_pwa.py tested
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,re
+          db=Path('tested/assets/assets/learning-demo.sqlite')
+          assert hashlib.file_digest(db.open('rb'),'sha256').hexdigest()==Path('build-db-sha.txt').read_text()
+          html=Path('tested/index.html').read_text()
+          scripts=re.findall(r'<script>(.*?)</script>',html,re.S)
+          assert len(scripts)==1
+          Path('inline-update-check.js').write_text(scripts[0])
+          PY
+          node --check inline-update-check.js
+          node --check tested/offline-sw.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regression test offline Chromium and WebKit
+        run: |
+          mkdir -p build/site/LatinoItaliano build/browser-tests
+          cp -a tested/. build/site/LatinoItaliano/
+          cp app/pwa-smoke.cjs build/browser-tests/
+          cd build/browser-tests
+          npm install --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+          node pwa-smoke.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: tested
