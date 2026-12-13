@@ -48,3 +48,26 @@ Map<String,String> encliticCandidates(String word){
   const suffixes={'que':'-que: e','ue':'-ve: o','ne':'-ne: particella interrogativa'};
   return {for(final s in suffixes.entries)if(k.endsWith(s.key)&&k.length-s.key.length>=2)k.substring(0,k.length-s.key.length):s.value};
 }
+
+
+/// Reverse search ranks lexical glosses above contextual mentions.
+/// Italian normalization deliberately does not merge Latin i/j or u/v.
+int? italianMatchTier(String query,String text) {
+  String norm(String x)=>x.toLowerCase().trim().replaceAll(RegExp(r'\s+'),' ');
+  final q=norm(query);
+  if(q.isEmpty||!RegExp(r'[a-zàèéìòóù]').hasMatch(q))return null;
+  final t=norm(text);
+  final word=RegExp(r'(^|[^a-zàèéìòóù])'+RegExp.escape(q)+r'(?=$|[^a-zàèéìòóù])');
+  if(!word.hasMatch(t))return null;
+  String clean(String x)=>norm(x).replaceAll(RegExp(r'^[\s“"«]+|[\s”"».,;:]+$'),'');
+  if(clean(t)==q)return 0;
+  // Only short independent gloss segments qualify as close matches.
+  for(final part in t.split(RegExp(r'[,;/\n]'))){
+    final g=clean(part);
+    if(g==q)return 0;
+    final bare=g.replaceFirst(RegExp(r"^(?:il |lo |la |i |gli |le |un |uno |una |l'|un')"),'');
+    if(bare==q)return 1;
+    if(bare.startsWith(q+' ')&&bare.split(' ').length<=3&&!RegExp(r'\b(?:che|per|con|in|di|da|a|del|della)\b').hasMatch(bare.substring(q.length)))return 1;
+  }
+  return 2;
+}
