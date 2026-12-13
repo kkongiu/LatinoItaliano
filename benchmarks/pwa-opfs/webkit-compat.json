@@ -1,0 +1,10 @@
+{
+  "engine": "Playwright WebKit 26.5 on Linux",
+  "secureLocalhost": true,
+  "windowNavigatorStorage": "undefined",
+  "workerNavigatorStorage": "undefined",
+  "ephemeralProfile": "OPFS unavailable",
+  "persistentProfile": "OPFS unavailable",
+  "timingOrMemoryResult": null,
+  "safariPhysicalTabletTested": false
+}
