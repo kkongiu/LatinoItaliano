@@ -1,0 +1,9 @@
+# Audit of off-domain draft translations — 13 December 2026
+
+The B130 deployment run 49136876879 succeeded (benchmark artifact 16686490399). Its browser-driven student evidence has seven passages and 45 requested tokens. For some lookups of *manet* and *laborat*, the displayed alternatives contain modern regulatory text rather than a Latin gloss; for *laborat* it appears in the first entry. This is separate from finding the right headword or displaying an unknown grammatical category.
+
+Downloaded the public SQLite asset read-only; SHA-256 681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d, 259,477,504 bytes, internal demo_version b120-pos-enriched. The reproducible detector in this branch counts 428 candidate Italian text rows over 424 senses and 423 distinct lemmas out of 229,646 Italian rows. All candidates are draft, in seven exact text hashes (largest: 415 rows). The matching rule requires three technical-list code occurrences; it is a triage signal, not exhaustive validation. The student artifact contains three appearances of the largest text hash family among the reported choices.
+
+The 298 search trials consist of 198 reverse and 100 forward, with 66 reverse and 34 forward held out. The one-term Olivetti/Hoepli count is a separate concordance pilot, not a population-wide precision estimate. Its `casa` ranking problem and the contamination are distinct: improving lemma rank does not fix bad gloss text.
+
+Next: manually review seven exact text groups once, quarantine only verified off-domain draft texts by exact fingerprint; preserve entry, sense, morphology, valid translations and source provenance. Rerun the same browser student queries and holdout, measure off-domain visible rates and unchanged coverage of valid glosses. Do not copy reference dictionaries or silently assume all other drafts are correct. Nothing changed in the public build or editorial branch in this audit.
