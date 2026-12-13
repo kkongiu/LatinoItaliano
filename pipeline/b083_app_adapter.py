@@ -20,8 +20,12 @@ def main():
         CREATE TABLE app_morphology_entry(lexeme TEXT PRIMARY KEY REFERENCES morphology_lexeme(id),entry_id INTEGER UNIQUE NOT NULL REFERENCES entry(id));
         """)
         start=scalar("SELECT max(id) FROM entry")
-        for i,(ident,lemma,k,pos) in enumerate(db.execute("SELECT id,lemma_candidate,search_key,pos FROM morphology_lexeme WHERE search_key IS NOT NULL ORDER BY id"),1):
+        for i,(ident,lemma,k,pos) in enumerate(db.execute("SELECT id,lemma_candidate,search_key,pos FROM morphology_lexeme ORDER BY id"),1):
             eid=start+i
+            # Source identity may have a non-single-word lemma or homonym suffix.
+            # Keep it accessible by inflected forms, without inventing a lexical match.
+            lemma=lemma or ident
+            k=k or lemma.casefold().strip() or ident
             db.execute("INSERT INTO entry(id,lemma,search_key,pos,paradigm,review_status) VALUES(?,?,?,?,?,'draft')",(eid,lemma,k,{"verb":"verbo","noun":"sostantivo"}.get(pos,pos),"Paradigma LatInfLexi (candidato)"))
             db.execute("INSERT INTO app_morphology_entry VALUES(?,?)",(ident,eid))
         db.executescript("""
@@ -36,7 +40,8 @@ def main():
         "searchable_morphology_rows":scalar("SELECT count(*) FROM app_morphology_lookup"),
         "candidate_links":scalar("SELECT count(*) FROM app_morphology_link"),
         "lexical_entries":start,"original_forms":scalar("SELECT count(*) FROM form")}
-        if stats["searchable_morphology_rows"]!=scalar("SELECT count(*) FROM morphology_form"):raise ValueError("Unmapped morphology")
+        if stats["searchable_morphology_rows"]!=scalar("SELECT count(*) FROM morphology_form"):
+            raise ValueError("Unmapped morphology: "+str(db.execute("SELECT f.lexeme,count(*) FROM morphology_form f LEFT JOIN app_morphology_entry x ON x.lexeme=f.lexeme WHERE x.entry_id IS NULL GROUP BY f.lexeme LIMIT 20").fetchall()))
         if db.execute("PRAGMA foreign_key_check").fetchone():raise ValueError("Foreign key failure")
         db.execute("UPDATE build_metadata SET value='b083-experimental' WHERE key='demo_version'")
         db.commit()
