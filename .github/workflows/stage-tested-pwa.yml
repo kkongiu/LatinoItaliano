@@ -1,4 +1,4 @@
-name: B123 grammatical classification audit and beta (repair 2)
+name: B130 student-informed search beta
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
@@ -72,12 +72,15 @@ jobs:
           cp tested/assets/assets/learning-demo.sqlite build/flutter_app/assets/learning-demo.sqlite
           cd build/flutter_app
           RUN_BENCHMARK=1 flutter test test/reverse_benchmark_test.dart
+          RUN_STUDENT_LAB=1 flutter test test/student_lab_test.dart
           dart run sqflite_common_ffi_web:setup
           flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
       - uses: actions/upload-artifact@v4
         with:
-          name: b123-benchmark-results
-          path: build/flutter_app/benchmark-results.json
+          name: b130-benchmark-results
+          path: |
+            build/flutter_app/benchmark-results.json
+            build/flutter_app/student-lab-evidence.json
           if-no-files-found: error
       - name: Assemble B123 site and preserve attribution
         run: |
