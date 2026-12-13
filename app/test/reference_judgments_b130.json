@@ -1,0 +1,28 @@
+[
+  {
+    "reference": "Olivetti",
+    "url": "https://www.dizionario-latino.com/dizionario-italiano-latino.php?lemma=CASA100",
+    "reference_unique_lemmas": 5,
+    "relevant_returned": 4,
+    "query": "casa",
+    "reverse": true,
+    "returned_unique_lemmas": 26,
+    "first_relevant_rank": 3,
+    "verified_on": "2026-12-13",
+    "baseline_run": 49136876879,
+    "scope": "principal equivalents, excluding separate locutions"
+  },
+  {
+    "reference": "Hoepli",
+    "url": "https://dizionari.corriere.it/dizionario_latino/Italiano/C/casa.shtml",
+    "reference_unique_lemmas": 7,
+    "relevant_returned": 3,
+    "query": "casa",
+    "reverse": true,
+    "returned_unique_lemmas": 26,
+    "first_relevant_rank": 3,
+    "verified_on": "2026-12-13",
+    "baseline_run": 49136876879,
+    "scope": "principal equivalents, excluding separate locutions"
+  }
+]
