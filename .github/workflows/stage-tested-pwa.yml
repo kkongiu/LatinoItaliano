@@ -41,6 +41,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate pipeline syntax before acquisition
+        run: python -m py_compile pipeline/b097_b102_pos.py pipeline/b073_evidence.py
       - run: python -m pip install rdflib==7.1.4
       - name: Recover pinned grammatical evidence
         run: python pipeline/b073_evidence.py --out build/b073
