@@ -95,7 +95,7 @@ class DictionaryRepository {
   SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const [],bool segmented=false}) =>
     SearchHit(id:r['id'] as int,lemma:r['lemma'] as String,pos:r['pos'] as String,
       paradigm:r['paradigm'] as String? ?? '',tier:tier,distance:distance,analyses:analyses,segmented:segmented);
-  Future<List<SearchHit>> search(String input,{bool reverse=false,bool savedOnly=false}) async {
+  Future<List<SearchHit>> search(String input,{bool reverse=false,bool savedOnly=false,bool reverseBroad=false}) async {
     final k=latinKey(input);
     if(savedOnly) {
       final ids=(await prefs.query('bookmark')).map((r)=>r['entry_id'] as int).toList();
@@ -106,9 +106,16 @@ class DictionaryRepository {
     if(k.isEmpty || k.length>64)return [];
     if(reverse) {
       final q=input.trim().toLowerCase();
-      final rows=await db.rawQuery('''SELECT DISTINCT e.* FROM entry e JOIN sense s ON s.entry_id=e.id
+      final rows=await db.rawQuery('''SELECT e.*,t.text AS matched_text FROM entry e JOIN sense s ON s.entry_id=e.id
         JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it' AND instr(lower(t.text),?)>0''',[q]);
-      return rankHits(rows.map((r)=>hit(r,0)));
+      final best=<int,SearchHit>{};
+      for(final r in rows){
+        final tier=italianMatchTier(q,r['matched_text'] as String);
+        if(tier==null || (!reverseBroad && tier>1))continue;
+        final h=hit(r,tier,analyses:[r['matched_text'] as String]);
+        if(!best.containsKey(h.id)||h.tier<best[h.id]!.tier)best[h.id]=h;
+      }
+      return rankHits(best.values);
     }
     final direct=await db.query('entry',where:'search_key=?',whereArgs:[k]);
     final form=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
