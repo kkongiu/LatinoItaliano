@@ -35,6 +35,45 @@ def direct_pos(xml):
                 p=normalize_pos(''.join(x.itertext()))
                 if p:out.add(p)
     return out
+def header_evidence(xml):
+    node=ET.fromstring(xml)
+    out=set()
+    parts=[]
+    if node.text:parts.append(node.text)
+    for child in node:
+        tag=local_tag(child)
+        if tag in ('sense','cit','quote','bibl','etym','usg','ref'):break
+        if tag in ('gen','gender'):
+            if re.fullmatch(r'\s*(?:m|f|n|masc|fem|neut|comm)\.?\s*', ''.join(child.itertext()),re.I):out.add('sostantivo')
+        if tag in ('pos','gramGrp','form','orth','itype','gen','gender','gram','tns','mood','subc','pron'):
+            parts.append(''.join(child.itertext()))
+        if child.tail:parts.append(child.tail)
+    header=' '.join(parts)[:220]
+    patterns={
+       'verbo':r'(?<!\w)(?:v\.\s*(?:a|n|dep|impers|neutr|act)|verb(?:um)?\.?|depon\.|dep\.|intrans\.|trans\.)',
+       'aggettivo':r'(?<!\w)(?:adj\.|adject(?:ive)?\.?)',
+       'avverbio':r'(?<!\w)(?:adv\.|adverb(?:ium)?\.?)',
+       'pronome':r'(?<!\w)(?:pron\.|pronoun)',
+       'preposizione':r'(?<!\w)(?:prep\.|preposition)',
+       'congiunzione':r'(?<!\w)(?:conj\.|conjunction)',
+       'interiezione':r'(?<!\w)(?:interj\.|interjection)',
+       'numerale':r'(?<!\w)(?:num\.|numeral)',
+       'participio':r'(?<!\w)(?:partic\.|participle)',
+       'sostantivo':r'(?<!\w)(?:subst\.|substantive|noun|[mfn]\.\s*(?=,|;|$))'
+    }
+    for pos,pattern in patterns.items():
+        if re.search(pattern,header,re.I):out.add(pos)
+    return out
+
+def reverse_audit(db):
+    result={}
+    for word in ('casa','amore','guerra','acqua','uomo','donna','tempo','terra','vedere','andare'):
+        q="""SELECT DISTINCT e.id,e.lemma,e.pos FROM entry e JOIN sense s ON s.entry_id=e.id
+             JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it' AND instr(lower(t.text),?)>0"""
+        rows=db.execute(q,(word,)).fetchall()
+        result[word]={'results':len(rows),'unknown':sum(not r[2] or r[2].lower()=='unknown' for r in rows)}
+    return result
+
 def digest(db, query):
     h=hashlib.sha256()
     for r in db.execute(query):
@@ -49,13 +88,16 @@ def classify(db, ls, lila):
     before=sum(unknown(r[3]) for r in rows)
     # All source locators, not spelling-based merges.
     source={}
+    headers={}
+    reverse_before=reverse_audit(db)
     for eid,xml in db.execute("""SELECT es.entry_id,r.source_xml FROM entry_source es
       JOIN source_document d ON d.id=es.document_id AND d.source_key='perseus-ls'
       JOIN ls.entry_source ss ON ss.locator=es.locator JOIN ls.tei_entry_raw r ON r.entry_id=ss.entry_id"""):
         source[eid]=direct_pos(xml)
+        headers[eid]=header_evidence(xml)
     lila_evidence=defaultdict(set)
     lila_ids=defaultdict(set)
-    for k,i,p in db.execute("""SELECT DISTINCT l.search_key,l.id,p.value FROM lila.label l
+    for k,i,p in db.execute("""SELECT DISTINCT l.search_key,l.id,p.value FROM (SELECT id,search_key FROM lila.label UNION SELECT id,search_key FROM lila.written) l
       JOIN lila.pos p ON p.id=l.id WHERE l.search_key IS NOT NULL"""):
         lila_ids[k].add(i)
         lila_evidence[k].add(normalize_pos(p) or '?')
@@ -76,6 +118,7 @@ def classify(db, ls, lila):
     for eid,lemma,k,p in rows:
         if not unknown(p):continue
         d=source.get(eid,set()); l=lila_evidence[k]; m=morph[k]; e=known[k]
+        h=headers.get(eid,set())
         chosen=None;method=None
         if len(d)==1:
             chosen=next(iter(d));method='TEI_EXPLICIT'
@@ -84,8 +127,17 @@ def classify(db, ls, lila):
             sets=[x for x in (l,m,e) if x]
             if len(sets)>=2 and all(len(x)==1 and '?' not in x for x in sets) and len(set.union(*sets))==1:
                 chosen=next(iter(sets[0]));method='CONCORDANT_CANDIDATE'
+        if not chosen and not d and len(h)==1:
+            candidate=next(iter(h))
+            # Header grammar is source-specific; conflicting external evidence is retained for review.
+            if all(not x or candidate in x or x=={'?'} for x in (l,m,e)):
+                chosen=candidate;method='HEADER_INFERRED'
+        if not chosen and not d and not h and multiplicity[k]==1:
+            sets=[x for x in (l,m,e) if x]
+            if sets and all(len(x)==1 and '?' not in x for x in sets) and len(set.union(*sets))==1:
+                chosen=next(iter(sets[0]));method='UNAMBIGUOUS_KEY_CANDIDATE'
         if chosen:
-            evidence=json.dumps({'tei':sorted(d),'lila':sorted(l),'lila_ids':len(lila_ids[k]),'morphology':sorted(m),'existing':sorted(e)},ensure_ascii=False)
+            evidence=json.dumps({'tei':sorted(d),'header':sorted(h),'lila':sorted(l),'lila_ids':len(lila_ids[k]),'morphology':sorted(m),'existing':sorted(e)},ensure_ascii=False)
             db.execute("UPDATE entry SET pos=? WHERE id=?",(chosen,eid))
             db.execute("INSERT INTO pos_enrichment VALUES(?,?,?,?,?)",(eid,p,chosen,method,evidence))
             counts[method]+=1
@@ -93,13 +145,14 @@ def classify(db, ls, lila):
             counts['UNRESOLVED']+=1
             unresolved.append({'entry_id':eid,'lemma':lemma,'key':k,'tei':sorted(d),'lila':sorted(l),'morphology':sorted(m),'existing':sorted(e),'source_homonyms':multiplicity[k]})
     assert before==sum(counts.values())
-    return {'unknown_before':before,'unknown_after':counts['UNRESOLVED'],'methods':dict(counts),'unresolved':unresolved}
+    return {'unknown_before':before,'unknown_after':counts['UNRESOLVED'],'methods':dict(counts),'unresolved':unresolved,'reverse_before':reverse_before,'reverse_after':reverse_audit(db)}
 def main():
     p=argparse.ArgumentParser()
     for n in ('db','evidence','report'):p.add_argument('--'+n,type=Path,required=True)
     a=p.parse_args()
     assert direct_pos('<entry><gramGrp><pos>adj.</pos></gramGrp><sense><pos>noun</pos></sense></entry>')=={'aggettivo'}
     assert direct_pos('<entry><sense><pos>verb</pos></sense></entry>')==set()
+    assert header_evidence('<entry><orth>amo</orth>, <pos>v. a.</pos><sense>noun</sense></entry>')=={'verbo'}
     with sqlite3.connect(a.db) as db:
         queries={'entries':'SELECT id,lemma,search_key,review_status FROM entry ORDER BY id',
                  'senses':'SELECT * FROM sense ORDER BY id','translations':'SELECT * FROM sense_text ORDER BY id',
@@ -107,6 +160,7 @@ def main():
         before={k:digest(db,q) for k,q in queries.items()}
         result=classify(db,a.evidence/'ls.sqlite',a.evidence/'lila.sqlite')
         assert before=={k:digest(db,q) for k,q in queries.items()}
+        db.execute("UPDATE build_metadata SET value='b110-pos-enriched' WHERE key='demo_version'")
         assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
         assert not db.execute('PRAGMA foreign_key_check').fetchall()
         db.commit()
