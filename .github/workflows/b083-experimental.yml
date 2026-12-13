@@ -33,6 +33,25 @@ jobs:
           run-id: 49077166329
           pattern: b079-recovery-*
           path: build/recovery
+      - name: Verify pinned Perseus XML license
+        run: |
+          PYTHONPATH=pipeline python - <<'PY'
+          import json,tempfile,re
+          from pathlib import Path
+          from b071_inventory import acquire,ROOT
+          spec=next(s for s in json.loads((ROOT/'data/licenses/b071-snapshots.json').read_text())['sources'] if s['key']=='perseus-ls')
+          with tempfile.TemporaryDirectory() as tmp:
+              p,meta=acquire(spec,Path(tmp))
+              with p.open('rb') as f:
+                  header=f.read(131072).split(b'</teiHeader>',1)
+              assert len(header)==2,'Missing complete header'
+              text=header[0].decode('utf-8')
+              assert 'Creative Commons Attribution-ShareAlike 4.0 International License' in text
+              assert 'https://creativecommons.org/licenses/by-sa/4.0/' in text
+              assert len(re.findall(r'<availability(?:\s|>)',text))==1
+              print(json.dumps(meta))
+              print(re.search(r'<availability(?:\s[^>]*)?>.*?</availability>',text,re.S).group())
+          PY
       - run: python pipeline/b073_evidence.py --out build/b073
       - run: python pipeline/b080_morphology.py --out build/b080 --ls build/b073/ls.sqlite
       - run: python pipeline/b078_experimental.py --evidence build/b073 --drafts build/consolidated/drafts.sqlite --output build/b081.sqlite --report build/b078-report.json
@@ -61,7 +80,10 @@ jobs:
           mkdir -p build/site/LatinoItaliano
           cp -a build/flutter_app/build/web/. build/site/LatinoItaliano/
           cp LICENSE DATA_LICENSES.md THIRD_PARTY_NOTICES.md build/site/LatinoItaliano/
-          cp docs/b074-license-decision.md build/site/LatinoItaliano/ATTRIBUTION.md
+          cp docs/b086-publication-license.md build/site/LatinoItaliano/ATTRIBUTION.md
+          cp LICENSES/CC-BY-NC-SA-4.0.txt build/site/LatinoItaliano/
+          touch build/site/LatinoItaliano/.nojekyll
+          printf '\nExperimental machine translations; not editorially validated. External data CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Original independent content CC BY-NC-SA 4.0; software PolyForm Noncommercial. No additional restrictions on BY-SA data.\n' >> build/site/LatinoItaliano/ATTRIBUTION.md
           python app/finalize_pwa.py build/site/LatinoItaliano
       - uses: actions/setup-node@v4
         with:
@@ -74,6 +96,13 @@ jobs:
           npm install --no-audit --no-fund playwright@1.58.2
           npx playwright install --with-deps chromium webkit
           node pwa-smoke.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b087-extended-pwa-test-package
+          path: build/site/LatinoItaliano/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         if: always()
         with:
