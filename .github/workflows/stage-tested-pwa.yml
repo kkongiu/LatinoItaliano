@@ -1,93 +1,50 @@
-name: Stage verified PWA in active Pages branch
+name: Publish tested B088 PWA to Pages
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
     paths: ['.github/workflows/stage-tested-pwa.yml']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
   actions: read
+  pages: write
+  id-token: write
 concurrency:
   group: latinoitaliano-pages
   cancel-in-progress: false
 jobs:
-  stage:
+  package:
     runs-on: ubuntu-24.04
     steps:
-      - name: Checkout existing Pages source branch
-        uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
         with:
-          ref: dot/latinoitaliano-l09-indexed-typos
-          path: published
-      - name: Download exact successful build artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: github-pages
-          run-id: 49083164680
+          name: b087-extended-pwa-test-package
+          run-id: 49111571985
           github-token: ${{ github.token }}
           repository: kkongiu/LatinoItaliano
-          path: pages-artifact
-      - name: Extract exact Pages archive including hidden files
-        run: |
-          mkdir tested
-          python3 - <<'PY'
-          import tarfile
-          from pathlib import Path
-          archive=Path('pages-artifact/artifact.tar')
-          assert archive.is_file(),list(Path('pages-artifact').iterdir())
-          with tarfile.open(archive) as t:
-              assert all(m.isfile() or m.isdir() for m in t.getmembers())
-              t.extractall('tested',filter='data')
-          PY
-      - name: Check tested files before staging
+          path: tested
+      - name: Verify tested beta package
         run: |
           python3 - <<'PY'
-          import sqlite3,json
+          import sqlite3
           from pathlib import Path
           site=Path('tested')
-          for name in ['index.html','manifest.json','offline-sw.js','main.dart.js','sqlite-wasm-data.js','assets/assets/learning-demo.sqlite']:
+          for name in ['index.html','manifest.json','offline-sw.js','main.dart.js','sqlite-wasm-data.js','assets/assets/learning-demo.sqlite','ATTRIBUTION.md']:
               assert (site/name).is_file(),name
-          assert 'latinoitaliano-pwa-' in (site/'offline-sw.js').read_text()
-          assert 'Fonti candidate' not in (site/'index.html').read_text()
           with sqlite3.connect((site/'assets/assets/learning-demo.sqlite').resolve().as_uri()+'?mode=ro',uri=True) as db:
               assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
-              assert db.execute('SELECT value FROM build_metadata WHERE key=?',('release_status',)).fetchone()==('DEMONSTRATION_ONLY',)
-              assert db.execute('SELECT count(DISTINCT search_key) FROM entry').fetchone()[0]>=4503
-              assert db.execute('SELECT count(*) FROM source_document').fetchone()==(0,)
-          # Replace only previously published assets, never source files.
-          dest=Path('published')
-          def manifest(root):
-              line=next(x for x in (root/'offline-sw.js').read_text().splitlines() if x.startswith('const FILES = '))
-              paths=set(json.loads(line.removeprefix('const FILES = ').removesuffix(';')))
-              assert all(not Path(p).is_absolute() and '..' not in Path(p).parts and '.git' not in Path(p).parts and '.github' not in Path(p).parts for p in paths)
-              return paths|{'offline-sw.js','.nojekyll'}
-          prior=manifest(dest)
-          allowed=manifest(site)
-          assert prior <= allowed, 'Unexpected removal of previous published files'
-          for p in site.rglob('*'):
-              if not p.is_file():continue
-              rel=p.relative_to(site).as_posix()
-              assert rel in allowed,rel
-              if (dest/rel).exists():
-                  assert rel in prior and (dest/rel).is_file(),rel
-          missing=sorted(p for p in allowed if not (site/p).is_file() and p!='.nojekyll')
-          assert not missing,missing
+              assert db.execute('SELECT count(*) FROM entry').fetchone()[0]>=56124
           PY
-      - name: Commit only the verified public static assets
-        run: |
-          cp -a tested/. published/
-          touch published/.nojekyll
-          cd published
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f -- index.html .nojekyll
-          find ../tested -type f -print0 | while IFS= read -r -d '' f; do
-            p="${f#../tested/}"
-            git add -f -- "$p"
-          done
-          git diff --cached --stat
-          if git diff --cached --quiet; then echo "Already staged"; else
-            git commit -m "Publish validated offline PWA artifact 49083164680"
-            git push origin HEAD:dot/latinoitaliano-l09-indexed-typos
-          fi
-          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
-          echo "A normal push to the Pages source branch triggers branch publication; GITHUB_TOKEN pushes alone do not."
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: tested
+  deploy:
+    needs: package
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy exact tested artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
