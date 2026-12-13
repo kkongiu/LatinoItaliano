@@ -11,23 +11,56 @@
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="manifest" href="manifest.json">
   <title>LatinoItaliano</title>
-  <style>body{margin:0;background:#f6f7f8;font-family:system-ui,sans-serif}#offline-status{position:fixed;z-index:10000;bottom:env(safe-area-inset-bottom,0px);left:0;right:0;background:#315c73;color:white;padding:8px 14px;font-size:13px;text-align:center;pointer-events:none}#offline-status[hidden]{display:none}</style>
+  <style>body{margin:0;background:#f6f7f8;font-family:system-ui,sans-serif}#offline-status{position:fixed;z-index:10000;bottom:env(safe-area-inset-bottom,0px);left:0;right:0;background:#315c73;color:white;padding:8px 14px;font-size:13px;text-align:center;pointer-events:none}#offline-status[hidden]{display:none}#force-update{position:fixed;z-index:10001;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);padding:9px 13px;border:1px solid #fff;border-radius:20px;background:#315c73;color:white;font:600 13px system-ui;cursor:pointer;box-shadow:0 2px 6px #0003}#force-update:disabled{opacity:.7}#offline-status{bottom:calc(env(safe-area-inset-bottom,0px) + 52px)}</style>
 </head>
 <body>
   <div id="offline-status" role="status">Preparazione dei contenuti offline…</div>
+  <button id="force-update" type="button" aria-label="Forza aggiornamento del vocabolario">↻ Aggiorna</button>
   <script>
+    const updateButton=document.getElementById('force-update');
+    let activating=false;
     const status=document.getElementById('offline-status');
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('offline-sw.js',{scope:'./'}).then(async registration=>{
+      navigator.serviceWorker.register('offline-sw.js',{scope:'./',updateViaCache:'none'}).then(async registration=>{
         await navigator.serviceWorker.ready;
         status.textContent='Vocabolario salvato per uso offline';
         status.dataset.ready='true';
-        setTimeout(()=>status.hidden=true,4500);
-        const update=()=>{if(registration.waiting&&navigator.serviceWorker.controller){status.hidden=false;status.textContent='Aggiornamento disponibile: chiudi tutte le finestre e riapri LatinoItaliano.';}};
+        setTimeout(()=>{if(!activating&&!registration.waiting)status.hidden=true;},4500);
+        let hideTimer;
+        const show=(message)=>{clearTimeout(hideTimer);status.hidden=false;status.textContent=message;};
+        const reset=(message)=>{activating=false;updateButton.disabled=false;updateButton.textContent='↻ Aggiorna';show(message);hideTimer=setTimeout(()=>{if(!registration.waiting)status.hidden=true;},5000);};
+        const activate=()=>{if(registration.waiting){activating=true;updateButton.disabled=true;show('Attivazione del nuovo vocabolario…');registration.waiting.postMessage('LATINO_ACTIVATE_UPDATE');}};
+        navigator.serviceWorker.addEventListener('controllerchange',()=>{if(activating)location.reload();});
+        const update=()=>{if(registration.waiting&&navigator.serviceWorker.controller){
+          show('Nuova versione scaricata. Premi Aggiorna per attivarla.');
+          if(activating)activate();
+        }};
+        updateButton.addEventListener('click',async()=>{
+          if(activating)return;
+          if(!navigator.onLine){reset('Connessione assente. Il vocabolario offline resta disponibile.');return;}
+          activating=true;updateButton.disabled=true;updateButton.textContent='Aggiornamento…';
+          show('Ricerca aggiornamenti. Il download può essere voluminoso.');
+          try{
+            if(registration.waiting){activate();return;}
+            await registration.update();
+            if(registration.waiting){activate();return;}
+            const worker=registration.installing;
+            if(worker){
+              show('Download del nuovo vocabolario…');
+              await new Promise((resolve,reject)=>{
+                const check=()=>{if(worker.state==='installed'||worker.state==='activated'){worker.removeEventListener('statechange',check);resolve();}else if(worker.state==='redundant'){worker.removeEventListener('statechange',check);reject(Error('Installazione non riuscita'));}};
+                worker.addEventListener('statechange',check);check();
+              });
+              if(registration.waiting){activate();return;}
+              if(worker.state==='activated'){location.reload();return;}
+            }
+            reset('Il vocabolario è già aggiornato.');
+          }catch(e){reset('Aggiornamento non riuscito. Riprova: la versione offline è conservata.');}
+        });
         registration.addEventListener('updatefound',()=>registration.installing?.addEventListener('statechange',update));
         update();
       }).catch(()=>{status.textContent='Salvataggio offline non riuscito. Riprova con una connessione attiva.';});
-    } else {status.textContent='Offline non supportato da questo browser.';}
+    } else {updateButton.hidden=true;status.textContent='Offline non supportato da questo browser.';}
   </script>
   <script src="sqlite-wasm-data.js"></script>
   <script src="flutter_bootstrap.js" async></script>
