@@ -34,7 +34,7 @@ Future<void> main(List<String> args) async {
       if(stats['accezioni_totali']!=stats['accezioni_con_testo']!+stats['accezioni_senza_testo']!)throw StateError('Coverage partition failed');
       final italian=(await repo.senses(entry.id)).first['text'] as String;
       final term=RegExp(r'[A-Za-zÀ-ž]{3,}').firstMatch(italian)?.group(0);
-      if(term==null||!(await repo.search(term,reverse:true)).any((h)=>h.id==entry.id))throw StateError('Reverse lookup failed');
+      if(term==null||!(await repo.search(term,reverse:true,reverseBroad:true)).any((h)=>h.id==entry.id))throw StateError('Reverse lookup failed');
       final backup=await repo.exportProgress();
       await repo.importProgress(backup);
       if((await repo.settings())['smoke']!='ok')throw StateError('Backup roundtrip failed');
@@ -131,7 +131,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   List<SearchHit> hits=[],candidateLinks=[];
   SearchHit? selected;
   List<Map<String,Object?>> senses=[],suggestions=[],formDetails=[],annotations=[],locutions=[],classical=[];
-  bool reverse=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
+  bool reverse=false,reverseBroad=false,savedOnly=false,saved=false,busy=false,detailBusy=false;
   bool showDetail=false,settingsOpen=false;
   String? error;
   int querySerial=0,detailSerial=0,focusIndex=0;
@@ -163,10 +163,10 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     debounce?.cancel();
     final seq=++querySerial;
     final q=controller.text;
-    final rev=reverse;final only=savedOnly;
+    final rev=reverse;final only=savedOnly;final broad=reverseBroad;
     setState((){busy=true;error=null;});
     try{
-      final result=await widget.repo.search(q,reverse:rev,savedOnly:only);
+      final result=await widget.repo.search(q,reverse:rev,savedOnly:only,reverseBroad:broad);
       if(!mounted||seq!=querySerial)return;
       setState((){hits=result;busy=false;});
       if(widget.remember&&!only)await widget.repo.save('last_query',q);
@@ -265,13 +265,14 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
           ChoiceChip(label:const Text('Salvati'),selected:savedOnly,onSelected:(_){setState(()=>savedOnly=true);search();}),
         ]),
       ])),
+      if(reverse&&!savedOnly)SwitchListTile(dense:true,title:const Text('Includi riferimenti nel testo'),subtitle:const Text('Mostra anche occorrenze non equivalenti a una traduzione diretta'),value:reverseBroad,onChanged:(v){setState(()=>reverseBroad=v);search();}),
       if(busy)const LinearProgressIndicator(semanticsLabel:'Ricerca in corso'),
       if(error!=null)Padding(padding:const EdgeInsets.all(12),child:Text(error!)),
       if(!busy&&hits.isEmpty)Padding(padding:const EdgeInsets.all(16),child:Text(controller.text.isEmpty&&!savedOnly?'Prova: puellarum, rosae, vis, tulit, cum o puela.':'Nessun risultato nel vocabolario installato.')),
       Expanded(child:ListView.builder(itemCount:hits.length,itemBuilder:(context,i){
-        final h=hits[i];final label=savedOnly?'Salvato':reverse?'Significato italiano':h.segmented?'Possibile enclitica':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
+        final h=hits[i];final label=savedOnly?'Salvato':reverse?(h.tier==0?'Traduzione esatta':h.tier==1?'Traduzione vicina':'Riferimento nel testo'):h.segmented?'Possibile enclitica':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
         return ListTile(selected:selected?.id==h.id,title:Text(h.lemma,style:const TextStyle(fontWeight:FontWeight.w600)),
-          subtitle:Text(h.pos+' · '+h.paradigm+'\n'+label+(h.analyses.isEmpty?'':' · '+h.analyses.length.toString()+' analisi')),
+          subtitle:Text(h.pos+' · '+h.paradigm+'\n'+label+(h.analyses.isEmpty?'':reverse&&!savedOnly?' · '+h.analyses.first:' · '+h.analyses.length.toString()+' analisi')),
           isThreeLine:true,onTap:()=>open(h));
       }))
     ]);
