@@ -1,0 +1,44 @@
+{
+  "oracle": {
+    "cases": 198,
+    "exact": 198,
+    "fields": [
+      "old_count",
+      "count",
+      "unknown",
+      "top",
+      "lemmas"
+    ],
+    "sha256": "3d42614571ee8f441216df410f6e429d2d6f7acce5cea8ce010f7155b8a56544"
+  },
+  "quarantine_sha256": "748b72763db35b298efefae389f28d27fce7925ba0c634cda29cf0d89d5aee34",
+  "differences": {
+    "total_old_hits_baseline": 73376,
+    "total_old_hits_trial": 73039,
+    "total_ranked_hits_baseline": 7934,
+    "total_ranked_hits_trial": 7934,
+    "old_count": 2
+  },
+  "changed_queries": [
+    {
+      "query": "re",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        22470,
+        22461
+      ]
+    },
+    {
+      "query": "mente",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        3481,
+        3153
+      ]
+    }
+  ]
+}

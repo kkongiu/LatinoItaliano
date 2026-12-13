@@ -1,0 +1,105 @@
+{
+  "rows": 428,
+  "distinct_inputs": 8,
+  "distinct_outputs": 7,
+  "tei_entries": 51596,
+  "tei_exact_locator_hash_match_rows": 428,
+  "draft_match_rows": 428,
+  "build_meta_earlier": {
+    "source": "Lewis & Short (1879), Perseus Digital Library",
+    "source_revision": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "translation_run": "49030842892",
+    "license": "CC BY-SA 4.0",
+    "status": "MACHINE_DRAFT; not independently validated"
+  },
+  "groups": [
+    {
+      "output_sha256": "04672ef0abc794bef90fe25913ad2eb72a24fd9ac13a55bab2f9f6051e9fa75c",
+      "input_sha256": "fc3a6817bd40089b33ad3d1f28b33c79e99f90a060dec16e04bd19da27d90fbf",
+      "input_chars": 2,
+      "count": 1,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "087aa31935a04d6be6cf813b83939d86c30f430198a43b67e377a52f7240975a",
+      "input_sha256": "81a7de7361deed7a8b4ec85de5c1744a291c323ff02e655019b9f553f8d40075",
+      "input_chars": 2,
+      "count": 1,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "6098aa84af4981fbf4ee92477fff516b9a03e3cfba3b23d19d5a9f1ce8e793ad",
+      "input_sha256": "4b237bf5b4c1ddd9abaa359dfdf4cbbd86f16b8571427e935f006e7c9291c48c",
+      "input_chars": 2,
+      "count": 1,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "c9adf0c7bd7c367b6778fee3893e9072c1d1804732f5fe3818ea162d384545a5",
+      "input_sha256": "be780ffeb9371ba70e5ced2322a2b179af8dfd53b1b8ae4411c7c9b4601acd71",
+      "input_chars": 2,
+      "count": 1,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "dbaa26b347996d88601d0ca80c3586764bd84c0da685278bf9ff5a0cf7ff536b",
+      "input_sha256": "382584f2456ef4ea242137b1acb0d1eb6bb0b1ba597a117d464e437651839f9b",
+      "input_chars": 2,
+      "count": 5,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "f3626481bbe777a65300b6082366137cbce6073fc0cf828f5b52efb81002e426",
+      "input_sha256": "3e542e86a7dd15e0a704ea5384152a859bf8c4de50a10e954c81d0cd9d902702",
+      "input_chars": 2,
+      "count": 4,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "ffa1093b433e698e4459eb08f58d86762561696367a6a1d7e515fe24142bfe4f",
+      "input_sha256": "5ab640fad553cbf927dc96b8e7878a9844b2fa79b7a4f5c515e186970ec53027",
+      "input_chars": 2,
+      "count": 411,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    },
+    {
+      "output_sha256": "ffa1093b433e698e4459eb08f58d86762561696367a6a1d7e515fe24142bfe4f",
+      "input_sha256": "87486c27137a6d8f6ad38bd776988a17362b772ae9fa8801c9b70603edc22f54",
+      "input_chars": 2,
+      "count": 4,
+      "flags": "LENGTH_OUTLIER",
+      "same_output_earlier": true,
+      "prior_flags": "LENGTH_OUTLIER",
+      "prior_status": "MACHINE_DRAFT",
+      "present_prior_at_locator": true
+    }
+  ]
+}
