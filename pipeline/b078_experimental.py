@@ -56,8 +56,10 @@ def main():
         # B076: preserve bibliographic evidence separately, not verified examples.
         db.execute("""CREATE TABLE citation_candidate(id INTEGER PRIMARY KEY,entry_id INTEGER NOT NULL REFERENCES entry(id),
           sense_id INTEGER REFERENCES sense(id),locator TEXT NOT NULL,bibliography TEXT,quotation TEXT)""")
+        # ElementTree serialization includes tail text; wrap the fragment to parse it safely.
+        assert ET.fromstring("<fragment><cit><quote>amo</quote></cit> tail</fragment>").find("cit") is not None
         for cid,eid,sid,loc,raw in db.execute("SELECT id,entry_id,sense_id,locator,source_xml FROM ls.tei_citation_raw"):
-            node=ET.fromstring(raw)
+            node=ET.fromstring("<fragment>"+raw+"</fragment>")
             def extract(name):
                 return " | ".join(" ".join("".join(x.itertext()).split()) for x in node.iter() if tag(x)==name) or None
             db.execute("INSERT INTO citation_candidate VALUES(?,?,?,?,?,?)",(cid,eid+offset,sid+soff if sid else None,loc,extract("bibl"),extract("quote")))
