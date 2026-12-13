@@ -1,0 +1,245 @@
+[
+  {
+    "id": "C1",
+    "school": "classico",
+    "year": 1,
+    "latin": "Puella aquam portat. Mater in casa manet.",
+    "italian": "La ragazza porta l’acqua. La madre rimane in casa.",
+    "targets": [
+      [
+        "puella",
+        "puella"
+      ],
+      [
+        "aquam",
+        "aqua"
+      ],
+      [
+        "portat",
+        "porto"
+      ],
+      [
+        "mater",
+        "mater"
+      ],
+      [
+        "casa",
+        "casa"
+      ],
+      [
+        "manet",
+        "maneo"
+      ]
+    ]
+  },
+  {
+    "id": "C2",
+    "school": "classico",
+    "year": 2,
+    "latin": "Milites, ubi hostes viderunt, ad flumen cucurrerunt.",
+    "italian": "I soldati, quando videro i nemici, corsero verso il fiume.",
+    "targets": [
+      [
+        "milites",
+        "miles"
+      ],
+      [
+        "hostes",
+        "hostis"
+      ],
+      [
+        "viderunt",
+        "video"
+      ],
+      [
+        "flumen",
+        "flumen"
+      ],
+      [
+        "cucurrerunt",
+        "curro"
+      ]
+    ]
+  },
+  {
+    "id": "C3",
+    "school": "classico",
+    "year": 3,
+    "latin": "Dux, cognito hostium consilio, milites pontem defendere iussit.",
+    "italian": "Il comandante, conosciuto il piano dei nemici, ordinò ai soldati di difendere il ponte.",
+    "targets": [
+      [
+        "dux",
+        "dux"
+      ],
+      [
+        "cognito",
+        "cognosco"
+      ],
+      [
+        "hostium",
+        "hostis"
+      ],
+      [
+        "consilio",
+        "consilium"
+      ],
+      [
+        "milites",
+        "miles"
+      ],
+      [
+        "pontem",
+        "pons"
+      ],
+      [
+        "defendere",
+        "defendo"
+      ],
+      [
+        "iussit",
+        "iubeo"
+      ]
+    ]
+  },
+  {
+    "id": "S1",
+    "school": "scientifico",
+    "year": 1,
+    "latin": "Agricola in agro laborat et filius patrem adiuvat.",
+    "italian": "Il contadino lavora nel campo e il figlio aiuta il padre.",
+    "targets": [
+      [
+        "agricola",
+        "agricola"
+      ],
+      [
+        "agro",
+        "ager"
+      ],
+      [
+        "laborat",
+        "laboro"
+      ],
+      [
+        "filius",
+        "filius"
+      ],
+      [
+        "patrem",
+        "pater"
+      ],
+      [
+        "adiuvat",
+        "adiuvo"
+      ]
+    ]
+  },
+  {
+    "id": "S2",
+    "school": "scientifico",
+    "year": 2,
+    "latin": "Amici, quamquam via longa erat, urbem ante noctem petiverunt.",
+    "italian": "Gli amici, sebbene la strada fosse lunga, raggiunsero o si diressero verso la città prima di notte.",
+    "targets": [
+      [
+        "amici",
+        "amicus"
+      ],
+      [
+        "via",
+        "via"
+      ],
+      [
+        "longa",
+        "longus"
+      ],
+      [
+        "erat",
+        "sum"
+      ],
+      [
+        "urbem",
+        "urbs"
+      ],
+      [
+        "noctem",
+        "nox"
+      ],
+      [
+        "petiverunt",
+        "peto"
+      ]
+    ]
+  },
+  {
+    "id": "U1",
+    "school": "scienze umane",
+    "year": 1,
+    "latin": "Magistra discipulis fabulam narrat; pueri laeti audiunt.",
+    "italian": "La maestra racconta una storia agli alunni; i bambini ascoltano contenti.",
+    "targets": [
+      [
+        "magistra",
+        "magistra"
+      ],
+      [
+        "discipulis",
+        "discipulus"
+      ],
+      [
+        "fabulam",
+        "fabula"
+      ],
+      [
+        "narrat",
+        "narro"
+      ],
+      [
+        "pueri",
+        "puer"
+      ],
+      [
+        "laeti",
+        "laetus"
+      ],
+      [
+        "audiunt",
+        "audio"
+      ]
+    ]
+  },
+  {
+    "id": "U2",
+    "school": "scienze umane",
+    "year": 2,
+    "latin": "Qui amicos adiuvat, saepe ab amicis adiuvatur.",
+    "italian": "Chi aiuta gli amici spesso viene aiutato dagli amici.",
+    "targets": [
+      [
+        "qui",
+        "qui"
+      ],
+      [
+        "amicos",
+        "amicus"
+      ],
+      [
+        "adiuvat",
+        "adiuvo"
+      ],
+      [
+        "saepe",
+        "saepe"
+      ],
+      [
+        "amicis",
+        "amicus"
+      ],
+      [
+        "adiuvatur",
+        "adiuvo"
+      ]
+    ]
+  }
+]
