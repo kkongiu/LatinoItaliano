@@ -46,11 +46,19 @@ jobs:
                   header=f.read(131072).split(b'</teiHeader>',1)
               assert len(header)==2,'Missing complete header'
               text=header[0].decode('utf-8')
-              assert 'Creative Commons Attribution-ShareAlike 4.0 International License' in text
-              assert 'https://creativecommons.org/licenses/by-sa/4.0/' in text
-              assert len(re.findall(r'<availability(?:\s|>)',text))==1
               print(json.dumps(meta))
-              print(re.search(r'<availability(?:\s[^>]*)?>.*?</availability>',text,re.S).group())
+              notices=re.findall(r'<availability(?:\s[^>]*)?>.*?</availability>',text,re.S)
+              print('Exact snapshot availability:',repr(notices),flush=True)
+              assert len(notices)==1,'Unexpected availability count'
+              notice=notices[0]
+              from audit_tei_ocr import fetch
+              licensefile=Path(tmp)/'license.md'
+              fetch('https://raw.githubusercontent.com/PerseusDL/lexica/'+spec['revision']+'/license.md',licensefile)
+              license_text=licensefile.read_text()
+              print('Pinned repository license:',license_text[:4000],flush=True)
+              assert re.search(r'by-sa/4\.0|Attribution.ShareAlike\s+4\.0',license_text,re.I),'Repository license mismatch'
+              assert not re.search(r'non.commercial|no.derivatives|all rights reserved|by-nc|by-nd',notice,re.I),'Restrictive XML notice: review required'
+              assert re.search(r'creativecommons\.org/licenses/by-sa/|Attribution.ShareAlike',notice,re.I),'XML license unclear: review required'
           PY
       - run: python pipeline/b073_evidence.py --out build/b073
       - run: python pipeline/b080_morphology.py --out build/b080 --ls build/b073/ls.sqlite
