@@ -1,4 +1,4 @@
-name: Publish B089 PWA update control
+name: Publish integrated B096 beta
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
@@ -38,7 +38,35 @@ jobs:
               assert db.execute('PRAGMA integrity_check').fetchone()==('ok',)
               assert db.execute('SELECT count(*) FROM entry').fetchone()[0]>=56124
           PY
-      - name: Apply B089 web update control to exact tested database
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - name: Baseline regression tests
+        working-directory: build/flutter_app
+        run: |
+          flutter pub get
+          flutter test
+      - name: Compile B096 with exact tested integral database
+        run: |
+          sha256sum tested/assets/assets/learning-demo.sqlite | cut -d' ' -f1 > original-db-sha.txt
+          cp tested/assets/assets/learning-demo.sqlite build/flutter_app/assets/learning-demo.sqlite
+          cd build/flutter_app
+          dart run sqflite_common_ffi_web:setup
+          flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
+      - name: Assemble B096 site and preserve attribution
+        run: |
+          mkdir -p release-site
+          cp -a build/flutter_app/build/web/. release-site/
+          cp tested/LICENSE tested/DATA_LICENSES.md tested/THIRD_PARTY_NOTICES.md tested/ATTRIBUTION.md tested/CC-BY-NC-SA-4.0.txt release-site/
+          touch release-site/.nojekyll
+          rm -rf tested
+          mv release-site tested
+          test "$(sha256sum tested/assets/assets/learning-demo.sqlite | cut -d' ' -f1)" = "$(cat original-db-sha.txt)"
+      - name: Finalize B096 offline assets
         run: |
           python3 - <<'PY'
           from pathlib import Path
