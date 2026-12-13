@@ -17,7 +17,7 @@ class DictionaryRepository {
   String morphLabel(Map<String,Object?> row) {
     const labels={'VerbForm':'Forma','Mood':'Modo','Tense':'Tempo','Aspect':'Aspetto','Voice':'Voce','Person':'Persona','Number':'Numero','Case':'Caso','Gender':'Genere','Degree':'Grado','Fin':'finita','Inf':'infinito','Part':'participio','Ger':'gerundio','Gdv':'gerundivo','Sup':'supino','Ind':'indicativo','Sub':'congiuntivo','Imp':'imperativo','Pres':'presente','Past':'passato','Fut':'futuro','Pqp':'piuccheperfetto','Perf':'perfetto','Act':'attiva','Pass':'passiva','Sing':'singolare','Plur':'plurale','Nom':'nominativo','Gen':'genitivo','Dat':'dativo','Acc':'accusativo','Abl':'ablativo','Voc':'vocativo','Loc':'locativo','Masc':'maschile','Fem':'femminile','Neut':'neutro'};
     final ud=row['ud'] as String? ?? '';
-    return 'LatInfLexi · '+(ud.isEmpty?(row['analysis_code'] as String):ud.split('|').map((x){final p=x.split('=');return p.length==2?'${labels[p[0]]??p[0]}: ${labels[p[1]]??p[1]}':x;}).join(', '));
+    return 'LatInfLexi · '+(ud.isEmpty?(row['analysis_code'] as String):ud.split('|').map((x){final p=x.split('=');return p.length==2?'${labels[p[0]]??p[0]}: ${p[0]=='Aspect'&&p[1]=='Imp'?'imperfettivo':labels[p[1]]??p[1]}':x;}).join(', '));
   }
   static Future<DictionaryRepository> open() async {
     final root=await getDatabasesPath();
