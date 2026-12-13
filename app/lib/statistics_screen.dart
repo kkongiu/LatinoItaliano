@@ -3,12 +3,14 @@ import 'package:flutter/material.dart';
 /// Independent of the network and of user analytics.
 class StatisticsScreen extends StatefulWidget {
   final Future<Map<String,int>> Function() load;
-  const StatisticsScreen({super.key,required this.load});
+  final Future<Map<String,String>> Function()? info;
+  const StatisticsScreen({super.key,required this.load,this.info});
   @override State<StatisticsScreen> createState()=>_StatisticsScreenState();
 }
 class _StatisticsScreenState extends State<StatisticsScreen> {
   late Future<Map<String,int>> data;
-  @override void initState(){super.initState();data=widget.load();}
+  Future<Map<String,String>>? metadata;
+  @override void initState(){super.initState();data=widget.load();metadata=widget.info?.call();}
   String format(int n)=>n.toString().replaceAllMapped(RegExp(r'\B(?=(\d{3})+(?!\d))'),(_)=>'.');
   Widget metric(BuildContext context,String title,int value,String description){
     final theme=Theme.of(context);
@@ -59,6 +61,8 @@ class _StatisticsScreenState extends State<StatisticsScreen> {
               Text('Il vocabolario installato',style:Theme.of(context).textTheme.headlineSmall),
               const SizedBox(height:8),
               const Text('Dati calcolati dal database locale. Disponibili anche offline.'),
+              const Text('Applicazione V4 beta · B096'),
+              if(metadata!=null) FutureBuilder<Map<String,String>>(future:metadata,builder:(context,snapshot)=>Text('Database: '+(snapshot.data?['demo_version']??'…'))),
               if(s.containsKey('accezioni_totali')) ...[
                 const SizedBox(height:16),
                 Text('Copertura italiana: '+((s['accezioni_totali']! == 0 ? 0.0 : 100.0*s['accezioni_con_testo']!/s['accezioni_totali']!)).toStringAsFixed(1).replaceAll('.',',')+'%'),
