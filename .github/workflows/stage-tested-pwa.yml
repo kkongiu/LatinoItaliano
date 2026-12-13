@@ -1,4 +1,4 @@
-name: B120 grammatical classification audit and beta
+name: B123 grammatical classification audit and beta
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
@@ -64,14 +64,20 @@ jobs:
         run: |
           flutter pub get
           flutter test
-      - name: Compile B120 with enriched integral database
+      - name: Compile B123 with enriched integral database
         run: |
           sha256sum tested/assets/assets/learning-demo.sqlite | cut -d' ' -f1 > original-db-sha.txt
           cp tested/assets/assets/learning-demo.sqlite build/flutter_app/assets/learning-demo.sqlite
           cd build/flutter_app
+          RUN_BENCHMARK=1 flutter test test/reverse_benchmark_test.dart
           dart run sqflite_common_ffi_web:setup
           flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
-      - name: Assemble B120 site and preserve attribution
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b123-benchmark-results
+          path: build/flutter_app/benchmark-results.json
+          if-no-files-found: error
+      - name: Assemble B123 site and preserve attribution
         run: |
           mkdir -p release-site
           cp -a build/flutter_app/build/web/. release-site/
@@ -80,7 +86,7 @@ jobs:
           rm -rf tested
           mv release-site tested
           test "$(sha256sum tested/assets/assets/learning-demo.sqlite | cut -d' ' -f1)" = "$(cat original-db-sha.txt)"
-      - name: Finalize B120 offline assets
+      - name: Finalize B123 offline assets
         run: |
           python3 - <<'PY'
           from pathlib import Path
