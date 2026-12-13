@@ -177,6 +177,18 @@ class DictionaryRepository {
       final x=(await db.rawQuery('''SELECT (SELECT count(*) FROM morphology_form) AS analisi_acquisite,(SELECT count(*) FROM app_morphology_entry) AS paradigmi,(SELECT count(*) FROM (SELECT search_key FROM morphology_form UNION SELECT search_key FROM form)) AS forme''')).single;
       result['analisi_acquisite']=(x['analisi_acquisite'] as num).toInt();result['paradigmi']=(x['paradigmi'] as num).toInt();result['analisi']=result['analisi']!+result['analisi_acquisite']!;result['forme']=(x['forme'] as num).toInt();
     }
+    final coverage=(await db.rawQuery("""
+      WITH coverage AS (
+        SELECT s.id, max(CASE WHEN t.lang='it' AND length(trim(t.text))>0 THEN 1 ELSE 0 END) AS translated,
+          max(CASE WHEN t.lang='it' AND length(trim(t.text))>0 AND t.review_status='draft' THEN 1 ELSE 0 END) AS draft
+        FROM sense s LEFT JOIN sense_text t ON t.sense_id=s.id GROUP BY s.id
+      )
+      SELECT count(*) AS accezioni_totali, coalesce(sum(translated),0) AS accezioni_con_testo,
+        coalesce(sum(1-translated),0) AS accezioni_senza_testo,
+        coalesce(sum(draft),0) AS accezioni_con_bozza
+      FROM coverage
+    """)).single;
+    result.addAll(coverage.map((k,v)=>MapEntry(k,(v as num).toInt())));
     return result;
   }
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
