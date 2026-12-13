@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:flutter/services.dart';
 import 'storage_native.dart' if (dart.library.js_interop) 'storage_web.dart' as storage;
 import 'package:flutter/material.dart';
 import 'repository.dart';
@@ -30,6 +31,13 @@ Future<void> main(List<String> args) async {
       if((await repo.search('familia')).isEmpty)throw StateError('Expanded vocabulary missing');
       final stats=await repo.statistics();
       if(stats['lemmi']!<4503||stats['accezioni']!<5998||stats['analisi']!<106265||stats['autori']!=15)throw StateError('Dictionary statistics mismatch');
+      if(stats['accezioni_totali']!=stats['accezioni_con_testo']!+stats['accezioni_senza_testo']!)throw StateError('Coverage partition failed');
+      final italian=(await repo.senses(entry.id)).first['text'] as String;
+      final term=RegExp(r'[A-Za-zÀ-ž]{3,}').firstMatch(italian)?.group(0);
+      if(term==null||!(await repo.search(term,reverse:true)).any((h)=>h.id==entry.id))throw StateError('Reverse lookup failed');
+      final backup=await repo.exportProgress();
+      await repo.importProgress(backup);
+      if((await repo.settings())['smoke']!='ok')throw StateError('Backup roundtrip failed');
       if(await repo.expanded){
         if(stats['analisi_acquisite']!=765540)throw StateError('Extended morphology missing');
         final morph=await repo.search('amabamus');
@@ -202,9 +210,32 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
     for(final track in tracks.entries)for(var y=1;y<=5;y++)
       DropdownMenuItem(value:track.key+'-'+y.toString(),child:Text(track.value+' – '+y.toString()+'ª')),
   ];
+  Future<void> progressBackup() async {
+    final controller=TextEditingController();
+    try{
+      controller.text=await widget.repo.exportProgress();
+      if(!mounted)return;
+      await showDialog<void>(context:context,builder:(ctx)=>AlertDialog(
+        title:const Text('Backup e ripristino'),
+        content:SizedBox(width:460,child:Column(mainAxisSize:MainAxisSize.min,children:[
+          const Text('Copia il backup in un file personale. Per ripristinarlo, incolla qui il testo di un backup della stessa versione del vocabolario. Il ripristino unisce i dati.'),
+          const SizedBox(height:12),
+          TextField(controller:controller,maxLines:5,decoration:const InputDecoration(border:OutlineInputBorder(),labelText:'Backup JSON')),
+        ])),
+        actions:[
+          TextButton(onPressed:()async{await Clipboard.setData(ClipboardData(text:controller.text));if(mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Backup copiato')));},child:const Text('Copia')),
+          TextButton(onPressed:()async{
+            try{await widget.repo.importProgress(controller.text);if(ctx.mounted)Navigator.pop(ctx);if(mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Backup importato. Riapri l’app per aggiornare le impostazioni.')));}
+            catch(_){if(mounted)ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Backup non valido o incompatibile.')));}
+          },child:const Text('Ripristina')),
+          TextButton(onPressed:()=>Navigator.pop(ctx),child:const Text('Chiudi'))
+        ])));
+    }finally{controller.dispose();}
+  }
   Widget settings(){
     return Padding(padding:const EdgeInsets.fromLTRB(12,0,12,8),child:Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
       const Text('Personalizzazione',style:TextStyle(fontWeight:FontWeight.bold)),
+      OutlinedButton.icon(onPressed:progressBackup,icon:const Icon(Icons.backup),label:const Text('Backup e ripristino')),
       DropdownButtonFormField<String>(isExpanded:true,value:profiles().any((p)=>p.value==widget.profile)?widget.profile:'neutral',
         decoration:const InputDecoration(labelText:'Percorso scolastico (facoltativo)'),
         items:profiles(),onChanged:(v){if(v!=null)widget.onSetting('profile',v);}),
@@ -236,7 +267,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
       ])),
       if(busy)const LinearProgressIndicator(semanticsLabel:'Ricerca in corso'),
       if(error!=null)Padding(padding:const EdgeInsets.all(12),child:Text(error!)),
-      if(!busy&&hits.isEmpty)Padding(padding:const EdgeInsets.all(16),child:Text(controller.text.isEmpty&&!savedOnly?'Prova: puellarum, rosae, vis, tulit, cum o puela.':'Nessun risultato nel campione dimostrativo.')),
+      if(!busy&&hits.isEmpty)Padding(padding:const EdgeInsets.all(16),child:Text(controller.text.isEmpty&&!savedOnly?'Prova: puellarum, rosae, vis, tulit, cum o puela.':'Nessun risultato nel vocabolario installato.')),
       Expanded(child:ListView.builder(itemCount:hits.length,itemBuilder:(context,i){
         final h=hits[i];final label=savedOnly?'Salvato':reverse?'Significato italiano':h.segmented?'Possibile enclitica':const ['Lemma esatto','Forma riconosciuta','Inizia con','Possibile refuso'][h.tier];
         return ListTile(selected:selected?.id==h.id,title:Text(h.lemma,style:const TextStyle(fontWeight:FontWeight.w600)),
@@ -281,7 +312,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
         ]))),
       ],
       Row(children:[
-        Expanded(child:Semantics(header:true,child:Text('Tutte le accezioni del campione',style:Theme.of(context).textTheme.titleLarge))),
+        Expanded(child:Semantics(header:true,child:Text('Accezioni disponibili',style:Theme.of(context).textTheme.titleLarge))),
       ]),
       SwitchListTile(contentPadding:EdgeInsets.zero,title:const Text('Una accezione per volta'),value:widget.focus,onChanged:(v)=>widget.onSetting('focus',v.toString())),
       for(final s in visible)Padding(padding:const EdgeInsets.symmetric(vertical:10),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
@@ -324,7 +355,7 @@ class _DictionaryScreenState extends State<DictionaryScreen>{
   }
   @override Widget build(BuildContext context){
     return Scaffold(appBar:AppBar(title:const Text('LatinoItaliano'),actions:[
-      IconButton(tooltip:'Statistiche del vocabolario',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>StatisticsScreen(load:widget.repo.statistics))),icon:const Icon(Icons.bar_chart)),
+      IconButton(tooltip:'Statistiche del vocabolario',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>StatisticsScreen(load:widget.repo.statistics,info:widget.repo.dictionaryInfo))),icon:const Icon(Icons.bar_chart)),
       IconButton(tooltip:'Schede di grammatica',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>GrammarScreen(repo:widget.repo))),icon:const Icon(Icons.menu_book)),
       IconButton(tooltip:'Ripasso facoltativo',onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>ReviewScreen(repo:widget.repo))),icon:const Icon(Icons.style)),
       IconButton(tooltip:'Impostazioni di lettura e profilo',onPressed:()=>setState(()=>settingsOpen=!settingsOpen),icon:const Icon(Icons.tune)),
