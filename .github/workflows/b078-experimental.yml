@@ -1,0 +1,74 @@
+name: B078 expanded experimental PWA
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/b078_experimental.py'
+      - '.github/workflows/b078-experimental.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install rdflib==7.1.4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49033092539
+          name: b074-consolidated-drafts
+          path: build/consolidated
+      - run: python pipeline/b073_evidence.py --out build/b073
+      - run: python pipeline/b078_experimental.py --evidence build/b073 --drafts build/consolidated/drafts.sqlite --output build/b078.sqlite --report build/b078-report.json
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - name: Test baseline app
+        working-directory: build/flutter_app
+        run: |
+          flutter pub get
+          flutter test
+      - name: Compile experimental database locally
+        run: |
+          cp build/b078.sqlite build/flutter_app/assets/learning-demo.sqlite
+          cd build/flutter_app
+          dart run sqflite_common_ffi_web:setup
+          flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
+      - name: Package locally for browser tests
+        run: |
+          mkdir -p build/site/LatinoItaliano
+          cp -a build/flutter_app/build/web/. build/site/LatinoItaliano/
+          cp LICENSE DATA_LICENSES.md THIRD_PARTY_NOTICES.md build/site/LatinoItaliano/
+          cp docs/b074-license-decision.md build/site/LatinoItaliano/ATTRIBUTION.md
+          python app/finalize_pwa.py build/site/LatinoItaliano
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Browser offline tests
+        run: |
+          mkdir -p build/browser-tests
+          cp app/pwa-smoke.cjs build/browser-tests/
+          cd build/browser-tests
+          npm install --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+          node pwa-smoke.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b078-experimental-report
+          path: build/b078-report.json
+          if-no-files-found: warn
+          retention-days: 90
