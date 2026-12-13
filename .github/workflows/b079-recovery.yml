@@ -1,0 +1,48 @@
+name: B079 recovery and retranslation
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/b079_recovery.py'
+      - '.github/workflows/b079-recovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install rdflib==7.1.4 transformers==4.51.3 sentencepiece==0.2.0 sacremoses==0.1.1 huggingface-hub==0.30.2
+      - run: python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49033092539
+          name: b074-consolidated-drafts
+          path: build/consolidated
+      - run: python pipeline/b073_evidence.py --out build/b073
+      - run: huggingface-cli download Helsinki-NLP/opus-mt-en-it --local-dir build/model --include '*.json' '*.spm' '*.bin' '*.txt'
+      - run: |
+          mkdir -p build/export
+          cp docs/b074-license-decision.md build/export/ATTRIBUTION.md
+          printf 'Machine-generated Italian adaptations, unreviewed. CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/\n' > build/export/LICENSE.txt
+          python pipeline/b079_recovery.py --ls build/b073/ls.sqlite --drafts build/consolidated/drafts.sqlite --model build/model --shard ${{ matrix.shard }} --output build/export/recovery.jsonl --report build/export/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b079-recovery-${{ matrix.shard }}
+          path: build/export/
+          if-no-files-found: error
+          retention-days: 90
