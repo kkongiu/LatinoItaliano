@@ -1,0 +1,1790 @@
+[
+  {
+    "query": "casa",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "acqua",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "terra",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "uomo",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "donna",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "bambino",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "padre",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "madre",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "figlio",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "fratello",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "sorella",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "amico",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "nemico",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "città",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "paese",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "strada",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "porta",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "muro",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "ponte",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fiume",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "mare",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "monte",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "bosco",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "albero",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "fiore",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "frutto",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "pane",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "vino",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "latte",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fuoco",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "vento",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "sole",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "luna",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "stella",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cielo",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "notte",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "giorno",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "anno",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "mese",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "ora",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "mano",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "piede",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "occhio",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cuore",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "sangue",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "voce",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "parola",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "libro",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "lettera",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "scuola",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "maestro",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "soldato",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "re",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "legge",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "nave",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cavallo",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cane",
+    "group": "noun",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "uccello",
+    "group": "noun",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "andare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "venire",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "vedere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "sentire",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "parlare",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "dire",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "dare",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "prendere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "portare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "lasciare",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "trovare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cercare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "conoscere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "sapere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "pensare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "credere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "volere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "potere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "dovere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "essere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "avere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "vivere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "morire",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "nascere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "crescere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "amare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "odiare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "temere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "sperare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ridere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "piangere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "correre",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "camminare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "dormire",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "mangiare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "bere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "leggere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "scrivere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "aprire",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "chiudere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "entrare",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "uscire",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "salire",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "scendere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "vincere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "perdere",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "combattere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "difendere",
+    "group": "verb",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "aiutare",
+    "group": "verb",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "grande",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "piccolo",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "lungo",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "breve",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "alto",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "basso",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "nuovo",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "vecchio",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "giovane",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "bello",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "brutto",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "buono",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "cattivo",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "forte",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "debole",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "ricco",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "povero",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "caldo",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "freddo",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "bianco",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "nero",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "dolce",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "amaro",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "rapido",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "lento",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "giusto",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ingiusto",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "libero",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "felice",
+    "group": "adj",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "triste",
+    "group": "adj",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "oggi",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ieri",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "domani",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "sempre",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "mai",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "spesso",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "raramente",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "subito",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "presto",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "tardi",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "qui",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "là",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "dentro",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fuori",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "sopra",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "sotto",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "molto",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "poco",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "bene",
+    "group": "adv",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "male",
+    "group": "adv",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "amore",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "guerra",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "tempo",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "pace",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "capo",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "campo",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "parte",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fine",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "principio",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "stato",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ordine",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "forza",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "fortuna",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ragione",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "mente",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "anima",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "spirito",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "virtù",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "fede",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "cura",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "opera",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "lavoro",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "uso",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "senso",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "segno",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "forma",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "modo",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "caso",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "causa",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "diritto",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "nome",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "numero",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "grado",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "peso",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "luce",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "ombra",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "volto",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "fronte",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "lingua",
+    "group": "poly",
+    "reverse": true,
+    "split": "holdout"
+  },
+  {
+    "query": "memoria",
+    "group": "poly",
+    "reverse": true,
+    "split": "development"
+  },
+  {
+    "query": "amo",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "sum",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "habeo",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "facio",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "dico",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "fero",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "eo",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "video",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "audio",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "lego",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "scribo",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "venio",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "capio",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "mitto",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "duco",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "gero",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "volo",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "possum",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "scio",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "vivo",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "morior",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "rosa",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "puella",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "servus",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "dominus",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "bellum",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "pax",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "rex",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "urbs",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "civitas",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "consul",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "exercitus",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "manus",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "res",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "dies",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "spes",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "mare",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "corpus",
+    "group": "latin",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "tempus",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "virtus",
+    "group": "latin",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "rosae",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "rosarum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "rosis",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "puellam",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "puellarum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "servis",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "servorum",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "dominum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "domini",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "bellorum",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "bella",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "regis",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "regum",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "regi",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "urbem",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "urbes",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "civium",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "civitati",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "consulis",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "consulibus",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "exercitu",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "exercituum",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "manuum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "manibus",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "rerum",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "rebus",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "dierum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "diebus",
+    "group": "declined",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "corporum",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "corporibus",
+    "group": "declined",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "amabamus",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "amavi",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "amaverunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "amaret",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "amatus",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "sumus",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "es",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "est",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "erant",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "erit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "esset",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "esse",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "fui",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "fuerunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "habebat",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "habuit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "faciebat",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "fecit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "fecerunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "dicit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "dixit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "tulerunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "tulit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "ibat",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "ierunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "venit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "vidit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "videbant",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  },
+  {
+    "query": "audivit",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "development"
+  },
+  {
+    "query": "legerunt",
+    "group": "conjugated",
+    "reverse": false,
+    "split": "holdout"
+  }
+]
