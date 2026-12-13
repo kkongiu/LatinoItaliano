@@ -1,0 +1,49 @@
+name: B084 storage and coverage audit
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths:
+      - 'pipeline/b084_audit.py'
+      - '.github/workflows/b084-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  consolidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install rdflib==7.1.4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49033092539
+          name: b074-consolidated-drafts
+          path: build/consolidated
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49077166329
+          pattern: b079-recovery-*
+          path: build/recovery
+      - run: python pipeline/b073_evidence.py --out build/b073
+      - run: python pipeline/b080_morphology.py --out build/b080 --ls build/b073/ls.sqlite
+      - run: python pipeline/b078_experimental.py --evidence build/b073 --drafts build/consolidated/drafts.sqlite --output build/b081.sqlite --report build/b078-report.json
+      - run: python pipeline/b081_consolidate.py --db build/b081.sqlite --ls build/b073/ls.sqlite --drafts build/consolidated/drafts.sqlite --morphology build/b080/morphology.sqlite --recovery build/recovery --report build/b081-report.json
+      - run: python pipeline/b083_app_adapter.py --db build/b081.sqlite --report build/b083-report.json
+      - run: python pipeline/b084_audit.py --db build/b081.sqlite --report build/b084-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b084-audit-reports
+          path: |
+            build/b083-report.json
+            build/b084-report.json
+          retention-days: 90
