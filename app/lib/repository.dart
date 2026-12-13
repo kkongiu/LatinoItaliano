@@ -12,7 +12,7 @@ class DictionaryRepository {
   Future<bool> get expanded => _expanded ??= db.rawQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'").then((rows)=>rows.isNotEmpty);
   Future<Map<String,int>>? _statistics;
   Future<Map<String,String>> dictionaryInfo() async => {for(final r in await db.query('build_metadata')) r['key'] as String:r['value'].toString()};
-  static const appRelease='V4 beta · B096';
+  static const appRelease='V4 beta · B129';
   static const dataRelease='B088 · 2026-12-13';
   String morphLabel(Map<String,Object?> row) {
     const labels={'VerbForm':'Forma','Mood':'Modo','Tense':'Tempo','Aspect':'Aspetto','Voice':'Voce','Person':'Persona','Number':'Numero','Case':'Caso','Gender':'Genere','Degree':'Grado','Fin':'finita','Inf':'infinito','Part':'participio','Ger':'gerundio','Gdv':'gerundivo','Sup':'supino','Ind':'indicativo','Sub':'congiuntivo','Imp':'imperativo','Pres':'presente','Past':'passato','Fut':'futuro','Pqp':'piuccheperfetto','Perf':'perfetto','Act':'attiva','Pass':'passiva','Sing':'singolare','Plur':'plurale','Nom':'nominativo','Gen':'genitivo','Dat':'dativo','Acc':'accusativo','Abl':'ablativo','Voc':'vocativo','Loc':'locativo','Masc':'maschile','Fem':'femminile','Neut':'neutro'};
@@ -130,9 +130,38 @@ class DictionaryRepository {
       final x=r['analysis_it'] as String;if(!l.contains(x))l.add(x);
     }
     for(final r in extra){final l=analyses.putIfAbsent(r['id'] as int,()=>[]);final x=morphLabel(r);if(!l.contains(x))l.add(x);}
+    // Transfer analysis only as an explicitly labelled spelling candidate.
+    // Keep source identities, all homonyms and original analyses independently accessible.
+    if(hasMorph&&extra.isNotEmpty){
+      final paradigmIds=extra.map((r)=>r['id'] as int).toSet().toList();
+      final links=await db.rawQuery('''SELECT e.*,l.paradigm_id FROM app_morphology_link l
+        JOIN entry e ON e.id=l.entry_id WHERE l.paradigm_id IN ('''+paradigmIds.map((_)=>'?').join(',')+''')
+        AND EXISTS(SELECT 1 FROM sense s JOIN sense_text t ON t.sense_id=s.id
+          WHERE s.entry_id=e.id AND t.lang='it' AND length(trim(t.text))>0)''',paradigmIds);
+      for(final row in links){
+        final id=row['id'] as int;
+        final source=row['paradigm_id'] as int;
+        ids[id]=row;
+        final a=analyses.putIfAbsent(id,()=>[]);
+        for(final v in analyses[source]??<String>[]){
+          final label='Candidato per grafia · '+v;
+          if(!a.contains(label))a.add(label);
+        }
+      }
+    }
     final exactIds=direct.map((r)=>r['id'] as int).toSet();
+    final translated=<int>{};
+    final reviewed=<int>{};
+    final keys=ids.keys.toList();
+    for(var i=0;i<keys.length;i+=400){
+      final batch=keys.skip(i).take(400).toList();
+      final rows=await db.rawQuery("""SELECT s.entry_id, MAX(CASE WHEN t.review_status='reviewed' THEN 1 ELSE 0 END) AS reviewed
+        FROM sense s JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it' AND length(trim(t.text))>0
+        AND s.entry_id IN ("""+batch.map((_)=>'?').join(',')+""") GROUP BY s.entry_id""",batch);
+      for(final r in rows){translated.add(r['entry_id'] as int);if(r['reviewed']==1)reviewed.add(r['entry_id'] as int);}
+    }
     final result=ids.entries.map((x)=>hit(x.value,exactIds.contains(x.key)?0:1,
-      analyses:analyses[x.key]??[])).toList();
+      distance:reviewed.contains(x.key)?0:translated.contains(x.key)?1:2, analyses:analyses[x.key]??[])).toList();
     if(result.isEmpty){
       for(final part in encliticCandidates(k).entries){
         final rows=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
