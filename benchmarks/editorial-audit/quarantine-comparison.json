@@ -1,0 +1,19 @@
+{
+  "candidate_rows": 428,
+  "candidate_senses": 424,
+  "distinct_lemmas": 423,
+  "entries_without_remaining_italian_text": 0,
+  "italian_rows": 229646,
+  "status_counts": {
+    "draft": 428
+  },
+  "text_groups": {
+    "04672ef0abc794bef90fe25913ad2eb72a24fd9ac13a55bab2f9f6051e9fa75c": 1,
+    "087aa31935a04d6be6cf813b83939d86c30f430198a43b67e377a52f7240975a": 1,
+    "6098aa84af4981fbf4ee92477fff516b9a03e3cfba3b23d19d5a9f1ce8e793ad": 1,
+    "c9adf0c7bd7c367b6778fee3893e9072c1d1804732f5fe3818ea162d384545a5": 1,
+    "dbaa26b347996d88601d0ca80c3586764bd84c0da685278bf9ff5a0cf7ff536b": 5,
+    "f3626481bbe777a65300b6082366137cbce6073fc0cf828f5b52efb81002e426": 4,
+    "ffa1093b433e698e4459eb08f58d86762561696367a6a1d7e515fe24142bfe4f": 415
+  }
+}

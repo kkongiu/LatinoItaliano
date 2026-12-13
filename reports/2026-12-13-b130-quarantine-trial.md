@@ -1,0 +1,16 @@
+# B130 editorial feasibility: targeted quarantine
+13 December 2026, Europe/Rome. Feature freeze remains in place. This is a local-copy audit, not a PWA release or a proposed way to secure access to data.
+
+The editor's current feasibility checkpoint is `67a440ffa45f55a3818a622fe37e214a3af320b5`. It keeps B130 fixed and calls for a bounded ranking pilot with independent references; this experiment changes neither ranking rules nor evaluation labels and does not compete with that pilot.
+
+## Reproduction and safeguards
+- `quarantine_trial.py BASELINE NEW_COPY` accepts only the 259,477,504-byte previously captured public asset (SHA-256 `681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d`) and refuses to overwrite a file. Run next to `off_domain_drafts.py`. The output is a local SQLite copy. Do not publish it.
+- Rechecked the seven distinct text groups visually: each is an off-domain regulatory/technical passage, not a translation of the Latin headword or a lexicographic abbreviation. The detector flags at least three code-pattern occurrences; these observations do not make it an exhaustive or generally safe classifier.
+- The 428 selected rows across 424 senses and 423 lemma strings remain intact on disk; their language is set to an audit-only tag in the copy, so unchanged B130 queries for Italian no longer see them. The original is unchanged. This temporary experiment shows the effect of suppressing these rows without proposing to repurpose the language field in the product. A production path should use explicit quarantine metadata or exclude these rows from a distribution view.
+- Quick check and all foreign keys pass; bidirectional set comparison preserves identity, sense, morphology, forms, source documents, and all non-language attributes of every text row. Zero affected entries lost their last Italian gloss. This is about availability, not correctness of the remaining glosses.
+
+## Smoke through the real PWA
+The small `mirror_b130.py` runner uses GitHub Pages for unchanged assets with bundle/worker pins, excludes the dictionary, and leaves the exact DB input separate. Chromium headless 151.0.7922.34 on Linux, baseline online and quarantine online plus same-profile page reopen with localhost server stopped and browser networking disabled. At the actual Flutter entry point, typed `manet` and `laborat` and selected three result cards in total. Two cards showed repeated technical codes before; none did after quarantine, online or offline. Ordered visible matching headword labels unchanged for these two queries, with form recognition and definition availability retained in the tested cards. No claim for overall ranking, all seven passages, reverse-query recall, abrupt browser restart, WebKit or a real iPad. No auto-translation was tested.
+
+## Next decision
+Keep B130 published unchanged in this audit. Before an editorial patch is considered, reproduce on a frozen full benchmark with held-out judgments, count changed reverse results separately from cleaned detail text, and trace the shared contamination fingerprint to its upstream generation step. Do not infer the upstream cause from the repeated strings. No L06 gate closed; no new translation claims.

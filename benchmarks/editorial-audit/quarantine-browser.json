@@ -1,0 +1,110 @@
+{
+  "version": "151.0.7922.34",
+  "targetOptionsWithVisibleContamination": 2,
+  "baseline": {
+    "online": {
+      "manet": {
+        "resultRows": [
+          "maneo\nverbo · maneo, manes, mansi, mansum, manere\nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · \nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          },
+          {
+            "technicalCodes": 18,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      },
+      "laborat": {
+        "resultRows": [
+          "laboro\nverbo · \nForma riconosciuta · 1 analisi",
+          "laboro\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 18,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      }
+    }
+  },
+  "quarantine": {
+    "online": {
+      "manet": {
+        "resultRows": [
+          "maneo\nverbo · maneo, manes, mansi, mansum, manere\nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · \nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          },
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      },
+      "laborat": {
+        "resultRows": [
+          "laboro\nverbo · \nForma riconosciuta · 1 analisi",
+          "laboro\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      }
+    },
+    "offline": {
+      "manet": {
+        "resultRows": [
+          "maneo\nverbo · maneo, manes, mansi, mansum, manere\nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · \nForma riconosciuta · 1 analisi",
+          "maneo\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          },
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      },
+      "laborat": {
+        "resultRows": [
+          "laboro\nverbo · \nForma riconosciuta · 1 analisi",
+          "laboro\nverbo · Paradigma LatInfLexi (candidato)\nForma riconosciuta · 1 analisi"
+        ],
+        "picks": [
+          {
+            "technicalCodes": 0,
+            "analysis": true,
+            "missingGloss": false
+          }
+        ]
+      }
+    }
+  }
+}
