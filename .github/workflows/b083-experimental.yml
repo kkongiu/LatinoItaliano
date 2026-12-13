@@ -33,7 +33,7 @@ jobs:
           run-id: 49077166329
           pattern: b079-recovery-*
           path: build/recovery
-      - name: Verify pinned Perseus XML license
+      - name: Verify pinned Perseus repository license and log XML notice
         run: |
           PYTHONPATH=pipeline python - <<'PY'
           import json,tempfile,re
@@ -49,16 +49,14 @@ jobs:
               print(json.dumps(meta))
               notices=re.findall(r'<availability(?:\s[^>]*)?>.*?</availability>',text,re.S)
               print('Exact snapshot availability:',repr(notices),flush=True)
-              assert len(notices)==1,'Unexpected availability count'
-              notice=notices[0]
               from audit_tei_ocr import fetch
               licensefile=Path(tmp)/'license.md'
               fetch('https://raw.githubusercontent.com/PerseusDL/lexica/'+spec['revision']+'/license.md',licensefile)
               license_text=licensefile.read_text()
               print('Pinned repository license:',license_text[:4000],flush=True)
               assert re.search(r'by-sa/4\.0|Attribution.ShareAlike\s+4\.0',license_text,re.I),'Repository license mismatch'
-              assert not re.search(r'non.commercial|no.derivatives|all rights reserved|by-nc|by-nd',notice,re.I),'Restrictive XML notice: review required'
-              assert re.search(r'creativecommons\.org/licenses/by-sa/|Attribution.ShareAlike',notice,re.I),'XML license unclear: review required'
+              # Owner requested repository-level license verification for the experimental build.
+              # File-specific notices remain logged; this does not attest public redistribution clearance.
           PY
       - run: python pipeline/b073_evidence.py --out build/b073
       - run: python pipeline/b080_morphology.py --out build/b080 --ls build/b073/ls.sqlite
