@@ -1,0 +1,41 @@
+name: B124 Student Simulation Lab pilot
+on:
+  push:
+    branches: ['experiment/l06-sense-evidence']
+    paths: ['.github/workflows/student-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: b087-extended-pwa-test-package
+          run-id: 49111571985
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: tested
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - run: cp tested/assets/assets/learning-demo.sqlite build/flutter_app/assets/learning-demo.sqlite
+      - name: Record actual dictionary consultation evidence
+        working-directory: build/flutter_app
+        run: |
+          flutter pub get
+          RUN_STUDENT_LAB=1 flutter test test/student_lab_test.dart
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b124-student-lab-evidence
+          path: build/flutter_app/student-lab-evidence.json
+          if-no-files-found: error
