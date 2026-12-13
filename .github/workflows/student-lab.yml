@@ -1,4 +1,4 @@
-name: B124 Student Simulation Lab pilot
+name: B125 Student Lab blind translation packets
 on:
   push:
     branches: ['experiment/l06-sense-evidence']
@@ -34,6 +34,19 @@ jobs:
         run: |
           flutter pub get
           RUN_STUDENT_LAB=1 flutter test test/student_lab_test.dart
+      - name: Prepare blinded student inputs for paired translation experiment
+        run: |
+          mkdir -p student-packets
+          for seed in 53 71 97; do
+            for arm in latinoitaliano no_dictionary; do
+              python3 pipeline/student_lab_protocol.py prepare --evidence build/flutter_app/student-lab-evidence.json --arm "$arm" --seed "$seed" --out "student-packets/$arm-$seed.json"
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b125-blind-student-packets
+          path: student-packets
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: b124-student-lab-evidence
