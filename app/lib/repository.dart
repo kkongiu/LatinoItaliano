@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'storage_native.dart' if (dart.library.js_interop) 'storage_web.dart' as storage;
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
@@ -7,7 +8,12 @@ class DictionaryRepository {
   final Database db;
   final Database prefs;
   DictionaryRepository(this.db,this.prefs);
-  Future<bool> get expanded async => (await db.rawQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'")).isNotEmpty;
+  Future<bool>? _expanded;
+  Future<bool> get expanded => _expanded ??= db.rawQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'").then((rows)=>rows.isNotEmpty);
+  Future<Map<String,int>>? _statistics;
+  Future<Map<String,String>> dictionaryInfo() async => {for(final r in await db.query('build_metadata')) r['key'] as String:r['value'].toString()};
+  static const appRelease='V4 beta · B096';
+  static const dataRelease='B088 · 2026-12-13';
   String morphLabel(Map<String,Object?> row) {
     const labels={'VerbForm':'Forma','Mood':'Modo','Tense':'Tempo','Aspect':'Aspetto','Voice':'Voce','Person':'Persona','Number':'Numero','Case':'Caso','Gender':'Genere','Degree':'Grado','Fin':'finita','Inf':'infinito','Part':'participio','Ger':'gerundio','Gdv':'gerundivo','Sup':'supino','Ind':'indicativo','Sub':'congiuntivo','Imp':'imperativo','Pres':'presente','Past':'passato','Fut':'futuro','Pqp':'piuccheperfetto','Perf':'perfetto','Act':'attiva','Pass':'passiva','Sing':'singolare','Plur':'plurale','Nom':'nominativo','Gen':'genitivo','Dat':'dativo','Acc':'accusativo','Abl':'ablativo','Voc':'vocativo','Loc':'locativo','Masc':'maschile','Fem':'femminile','Neut':'neutro'};
     final ud=row['ud'] as String? ?? '';
@@ -32,6 +38,43 @@ class DictionaryRepository {
     return DictionaryRepository(db,prefs);
   }
   static Future<void> createReviewTable(Database d) => d.execute('CREATE TABLE IF NOT EXISTS review_state(entry_id INTEGER PRIMARY KEY, due_ms INTEGER NOT NULL, interval_days INTEGER NOT NULL)');
+  Future<String> exportProgress() async {
+    return prefs.transaction((txn) async => jsonEncode({
+      'format':'latinoitaliano-progress-v1','dictionary':dataRelease,
+      for(final table in ['pref','bookmark','review_state']) table:await txn.query(table)
+    }));
+  }
+  Future<void> importProgress(String raw) async {
+    if(raw.length>20000000)throw const FormatException('Backup troppo grande');
+    final decoded=jsonDecode(raw);
+    if(decoded is! Map || decoded['format']!='latinoitaliano-progress-v1' || decoded['dictionary']!=dataRelease)throw const FormatException('Backup o versione non compatibile');
+    final rows=<String,List<Map<String,Object?>>>{};
+    for(final table in ['pref','bookmark','review_state']){
+      final list=decoded[table];
+      if(list is! List)throw const FormatException('Tabella mancante');
+      rows[table]=[];
+      for(final item in list){
+        if(item is! Map)throw const FormatException('Riga non valida');
+        final r=Map<String,Object?>.from(item);
+        if(table=='pref'){
+          if(r.length!=2||r['k'] is! String||r['v'] is! String)throw const FormatException('Preferenza non valida');
+        }else{
+          if(r['entry_id'] is! int || (r['entry_id'] as int)<=0 || (await db.query('entry',columns:['id'],where:'id=?',whereArgs:[r['entry_id']])).isEmpty)throw const FormatException('Voce non disponibile');
+          if(table=='bookmark' && r.length!=1)throw const FormatException('Preferito non valido');
+          if(table=='review_state'&&(r.length!=3||r['due_ms'] is! int||r['interval_days'] is! int||(r['due_ms'] as int)<0||(r['interval_days'] as int)<0||(r['interval_days'] as int)>60))throw const FormatException('Ripasso non valido');
+        }
+        rows[table]!.add(r);
+      }
+    }
+    final ids=rows['bookmark']!.map((r)=>r['entry_id']).toSet();
+    if(rows['review_state']!.any((r)=>!ids.contains(r['entry_id'])))throw const FormatException('Ripasso senza preferito');
+    await prefs.transaction((txn) async {
+      for(final table in ['pref','bookmark','review_state']){
+        for(final row in rows[table]!)await txn.insert(table,row,conflictAlgorithm:ConflictAlgorithm.replace);
+      }
+    });
+    await storage.persistPreferences(prefs);
+  }
   Future<Map<String,String>> settings() async =>
     {for(final r in await prefs.query('pref')) r['k'] as String:r['v'] as String};
   Future<void> save(String k,String v) async {
@@ -159,6 +202,9 @@ class DictionaryRepository {
   }
   /// Counts refer to the installed, immutable dictionary, not a remote service.
   Future<Map<String,int>> statistics() async {
+    try{return await (_statistics ??= _computeStatistics());}catch(_){_statistics=null;rethrow;}
+  }
+  Future<Map<String,int>> _computeStatistics() async {
     final row=(await db.rawQuery('''
       SELECT
         (SELECT count(DISTINCT search_key) FROM entry) AS lemmi,
