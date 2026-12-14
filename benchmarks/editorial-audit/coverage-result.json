@@ -1,0 +1,14 @@
+{
+  "affected_senses": 223,
+  "affected_entries": 206,
+  "source_present": 0,
+  "source_reference": 223,
+  "entries_without_italian": [
+    [
+      35137,
+      "nec",
+      "unknown"
+    ]
+  ],
+  "never_exports_gloss_text": true
+}

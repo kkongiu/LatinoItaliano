@@ -1,0 +1,98 @@
+{
+  "version": "151.0.7922.34",
+  "baseline": {
+    "online": {
+      "nec": {
+        "resultRows": [
+          "nec\ncongiunzione · congiunzione\nLemma esatto",
+          "nec\nunknown · \nLemma esatto",
+          "nec\nunknown · \nLemma esatto"
+        ],
+        "picks": [
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          }
+        ]
+      }
+    }
+  },
+  "quarantine": {
+    "online": {
+      "nec": {
+        "resultRows": [
+          "nec\ncongiunzione · congiunzione\nLemma esatto",
+          "nec\nunknown · \nLemma esatto",
+          "nec\nunknown · \nLemma esatto"
+        ],
+        "picks": [
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [
+              "  - text: unknown Nessuna definizione italiana disponibile per questa identità. Le eventuali voci collegate sono candidate, non equivalenze certe."
+            ],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": true
+          }
+        ]
+      }
+    },
+    "offline": {
+      "nec": {
+        "resultRows": [
+          "nec\ncongiunzione · congiunzione\nLemma esatto",
+          "nec\nunknown · \nLemma esatto",
+          "nec\nunknown · \nLemma esatto"
+        ],
+        "picks": [
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": false
+          },
+          {
+            "notice": [
+              "  - text: unknown Nessuna definizione italiana disponibile per questa identità. Le eventuali voci collegate sono candidate, non equivalenze certe."
+            ],
+            "technicalCodes": 0,
+            "analysis": false,
+            "missingGloss": true
+          }
+        ]
+      }
+    }
+  }
+}
