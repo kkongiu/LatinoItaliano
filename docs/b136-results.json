@@ -1,0 +1,14 @@
+{
+  "entries": 15860,
+  "unique_keys": 15619,
+  "segments": 64898,
+  "entries_with_numbered_sense": 1669,
+  "opening_gloss_candidate": 14387,
+  "unclassified": 27436,
+  "numbered_sense_candidate": 3544,
+  "gloss_with_note_candidate": 6513,
+  "cross_reference_candidate": 243,
+  "phrase_candidate": 12775,
+  "automatic_ocr_changes": 0,
+  "status": "unreviewed_segmentation_only"
+}
