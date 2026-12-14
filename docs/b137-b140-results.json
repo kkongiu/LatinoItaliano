@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-14",
+  "B137": {
+    "entries": 15860,
+    "matched_fragments": 19950,
+    "keys_with_candidates": 8070,
+    "distinct_pairs": 19830,
+    "ambiguous_pairs": 10835,
+    "status": "unreviewed_not_for_release",
+    "source_artifact": 16740362113,
+    "lexicon_artifact": 16675387521
+  },
+  "B138": {
+    "baseline_artifact": 16686490399,
+    "baseline_queries": 298,
+    "reverse_queries": 198,
+    "historical_hit_queries": 140,
+    "new_candidate_queries": 103,
+    "pilot_n": 10,
+    "macro_at5": {
+      "baseline": {
+        "precision": 0.14,
+        "recall": 0.27,
+        "f1": 0.18071428571428572,
+        "mrr": 0.3416666666666667
+      },
+      "historical": {
+        "precision": 0.38,
+        "recall": 0.555,
+        "f1": 0.43547619047619046,
+        "mrr": 0.7
+      },
+      "hybrid": {
+        "precision": 0.36,
+        "recall": 0.6383333333333333,
+        "f1": 0.4407142857142857,
+        "mrr": 0.725
+      }
+    },
+    "status": "post_hoc_diagnostic_not_independent_reference"
+  },
+  "B139": {
+    "translations": 7,
+    "unresolved_tokens": 1,
+    "independent_translations": 0,
+    "status": "analyst_roleplay_nonblind"
+  },
+  "B140": {
+    "release_allowed": false,
+    "public_version_unchanged": "B130",
+    "checks": {
+      "historical_index_nonempty": true,
+      "diagnostic_f1_improved": true,
+      "diagnostic_f1_at_least_0_80": false,
+      "independent_reference_benchmark_complete": false,
+      "independent_translation_campaign_complete": false,
+      "historical_distribution_rights_verified": false,
+      "holdout_semantic_accuracy_validated": false,
+      "pwa_integration_and_offline_tests_passed": false
+    },
+    "index_sha256": "7bb3f6f89fe604a9178a5cd92351fcb6dee352a709928311db15dafa63cef5e2"
+  }
+}
