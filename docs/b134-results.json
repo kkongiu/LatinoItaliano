@@ -1,0 +1,14 @@
+{
+  "pages": 776,
+  "candidates": 15860,
+  "unique_keys": 15619,
+  "local_order_consistent": 14754,
+  "median_head_confidence": 44,
+  "pilot_found": 10,
+  "pilot_total": 10,
+  "baseline_candidates": 15445,
+  "baseline_unique_keys": 15370,
+  "baseline_pilot_found": 7,
+  "source_artifact": 16740362113,
+  "status": "local_experiment_unreviewed"
+}
