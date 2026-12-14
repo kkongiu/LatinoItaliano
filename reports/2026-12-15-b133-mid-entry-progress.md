@@ -1,0 +1,6 @@
+# B133 esteso — Finestre centrali annotate sulle scansioni
+Ciclo 15 dicembre 2026, 00:30 Europe/Rome. Proseguimento del campione fissato su B132: 12 nuove voci, quattro per volume. Totale **24/60 annotate a vista**, **0 confronti con OCR**. Restano 9 finestre (36 slot): tre finali ordinarie e sei di stress sui confini. Non sono state sostituite posizioni né aperti i testi OCR.
+
+Letto il corpo delle colonne a stampa dopo il 20% di altezza, mantenendo gli omonimi distinti e i rinvii come vere voci. Le nuove voci si chiudono tutte nella stessa colonna. Gli esempi e riferimenti d'autore sono distinti dai semplici traducenti/rinvii. Coordinate approssimate e hash delle sei scansioni in `benchmarks/editorial-audit/b133-mid-checkpoint.json`; entrambi i lati verificati contro il manifest precedente e le foglie della scheda. Verifiche locali: 12 posizioni nuove uniche, 24 uniche nel cumulato, estremi ordinati, due rigenerazioni identiche. Le etichette di contenuto rimangono in staging, senza pubblicare OCR o pagine.
+
+Prima di misurare l'OCR, completare le finestre rimanenti e congelare tutte le etichette. La campagna B137–B140 di ricerca inversa è indipendente; questo checkpoint non ne cambia i punteggi né il blocco all'uscita. Nessuna modifica alla PWA o a main. L06 resta aperta.

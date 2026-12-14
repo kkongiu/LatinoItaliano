@@ -1,0 +1,282 @@
+{
+  "stage": "image_first_partial_unscored",
+  "annotated_total": 24,
+  "planned_total": 60,
+  "ocr_scored": 0,
+  "previous_public_checkpoint": "fd3f3809ad4c3b19d5a76a06e71af181d458c731",
+  "labels_private_sha256": "a0d9d78c8e3d3c0cb915e0861318b81df1d4e5924206eaae99f158259396975b",
+  "scans": [
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_page": 869,
+      "djvu_leaf": 882,
+      "dimensions": [
+        2312,
+        3653
+      ],
+      "sha256": "09baa349acaca55dcfd014951491c2e7a463178b69ed377f730c3b89cbddf07d"
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_page": 870,
+      "djvu_leaf": 883,
+      "dimensions": [
+        2312,
+        3653
+      ],
+      "sha256": "7ed469f5c222a649222e70a27bc867d32f150b344b5fd2c42f3fb0313c9c98a9"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_page": 968,
+      "djvu_leaf": 971,
+      "dimensions": [
+        2682,
+        4640
+      ],
+      "sha256": "3b83b0dca305052a7ca7ce0990872bbbf414125af9192ad4dcdccb9980126400"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_page": 969,
+      "djvu_leaf": 972,
+      "dimensions": [
+        2712,
+        4640
+      ],
+      "sha256": "51dc762c110748a82008e432dbab01fd1d680fff928d1dec7e906d2c99bd297b"
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_page": 427,
+      "djvu_leaf": 428,
+      "dimensions": [
+        2041,
+        3462
+      ],
+      "sha256": "b11535e5475198c508a93f97dbfd4c7634cc3dc5cf5ca53f11935fff678fe363"
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_page": 428,
+      "djvu_leaf": 429,
+      "dimensions": [
+        1994,
+        3462
+      ],
+      "sha256": "11299098ae73eeab694a69d0cd3920b1ede7ec80a6a0396e7a1000707ac45180"
+    }
+  ],
+  "coordinate_method": "approximate glyph onset on 950px-wide inspection reproductions, fractions relative to whole image; fixed body-height cutoff tracked by column",
+  "windows": [
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_page": 869,
+      "inspection_height": 1501,
+      "printed_columns": [
+        1707,
+        1708
+      ],
+      "cutoff_y_pixels": [
+        327,
+        327
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_page": 968,
+      "inspection_height": 1643,
+      "printed_columns": [
+        1913,
+        1914
+      ],
+      "cutoff_y_pixels": [
+        396,
+        397
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_page": 427,
+      "inspection_height": 1611,
+      "printed_columns": [
+        831,
+        832
+      ],
+      "cutoff_y_pixels": [
+        365,
+        365
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+      "start": [
+        869,
+        "L",
+        0.7295
+      ],
+      "next_head": [
+        869,
+        "L",
+        0.7815
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+      "start": [
+        869,
+        "L",
+        0.7815
+      ],
+      "next_head": [
+        869,
+        "L",
+        0.8201
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+      "start": [
+        869,
+        "R",
+        0.2352
+      ],
+      "next_head": [
+        869,
+        "R",
+        0.2598
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+      "start": [
+        869,
+        "R",
+        0.2598
+      ],
+      "next_head": [
+        869,
+        "R",
+        0.3131
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/1",
+      "start": [
+        968,
+        "L",
+        0.3536
+      ],
+      "next_head": [
+        968,
+        "L",
+        0.4054
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/2",
+      "start": [
+        968,
+        "L",
+        0.4054
+      ],
+      "next_head": [
+        968,
+        "L",
+        0.4449
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/3",
+      "start": [
+        968,
+        "R",
+        0.2885
+      ],
+      "next_head": [
+        968,
+        "R",
+        0.3256
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/4",
+      "start": [
+        968,
+        "R",
+        0.3256
+      ],
+      "next_head": [
+        968,
+        "R",
+        0.3652
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/1",
+      "start": [
+        427,
+        "L",
+        0.3265
+      ],
+      "next_head": [
+        427,
+        "L",
+        0.4606
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/2",
+      "start": [
+        427,
+        "L",
+        0.4606
+      ],
+      "next_head": [
+        427,
+        "L",
+        0.4742
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/3",
+      "start": [
+        427,
+        "R",
+        0.5152
+      ],
+      "next_head": [
+        427,
+        "R",
+        0.8665
+      ],
+      "continuation": false
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/4",
+      "start": [
+        427,
+        "R",
+        0.8665
+      ],
+      "next_head": [
+        427,
+        "R",
+        0.879
+      ],
+      "continuation": false
+    }
+  ]
+}
