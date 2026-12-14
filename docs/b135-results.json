@@ -1,0 +1,17 @@
+{
+  "pages": 776,
+  "latin_normalized_vocabulary": 459298,
+  "italian_head_keys": 15619,
+  "tokens": 590164,
+  "low_confidence_unknown": 42116,
+  "context_eligible": 3395,
+  "ambiguous_or_no_candidate": 3382,
+  "unique_suggestions": 13,
+  "applied_corrections": 0,
+  "context_review_plausible": 6,
+  "context_review_rejected": 7,
+  "scan_verified": 0,
+  "status": "candidate_only_no_accuracy_claim",
+  "source_artifact": 16740362113,
+  "lexicon_artifact": 16675387521
+}
