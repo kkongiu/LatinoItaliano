@@ -1,0 +1,70 @@
+{
+  "baseline_sha256": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+  "tei_sha256": "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+  "verified_reference_anomalies": 428,
+  "length_flag_rows": 9581,
+  "resolved_source_rows": 9581,
+  "rule_results": {
+    "length_flag": {
+      "rows": 9581,
+      "known_anomaly_rows": 428,
+      "other_rows_unreviewed": 9153,
+      "distinct_output_hashes": 4100,
+      "senses": 8443,
+      "entries": 5867,
+      "senses_losing_last_italian_gloss": 1098,
+      "entries_losing_last_italian_gloss": 83
+    },
+    "short_source": {
+      "rows": 1016,
+      "known_anomaly_rows": 428,
+      "other_rows_unreviewed": 588,
+      "distinct_output_hashes": 36,
+      "senses": 910,
+      "entries": 733,
+      "senses_losing_last_italian_gloss": 223,
+      "entries_losing_last_italian_gloss": 1
+    },
+    "short_and_repeated": {
+      "rows": 995,
+      "known_anomaly_rows": 424,
+      "other_rows_unreviewed": 571,
+      "distinct_output_hashes": 15,
+      "senses": 892,
+      "entries": 722,
+      "senses_losing_last_italian_gloss": 221,
+      "entries_losing_last_italian_gloss": 0
+    },
+    "short_and_technical": {
+      "rows": 428,
+      "known_anomaly_rows": 428,
+      "other_rows_unreviewed": 0,
+      "distinct_output_hashes": 7,
+      "senses": 424,
+      "entries": 423,
+      "senses_losing_last_italian_gloss": 136,
+      "entries_losing_last_italian_gloss": 0
+    },
+    "short_and_repeated_technical": {
+      "rows": 424,
+      "known_anomaly_rows": 424,
+      "other_rows_unreviewed": 0,
+      "distinct_output_hashes": 3,
+      "senses": 421,
+      "entries": 420,
+      "senses_losing_last_italian_gloss": 136,
+      "entries_losing_last_italian_gloss": 0
+    }
+  },
+  "exact_prior_selection": {
+    "rows": 428,
+    "known_anomaly_rows": 428,
+    "other_rows_unreviewed": 0,
+    "distinct_output_hashes": 7,
+    "senses": 424,
+    "entries": 423,
+    "senses_losing_last_italian_gloss": 136,
+    "entries_losing_last_italian_gloss": 0
+  },
+  "other_short_distinct_outputs": 29
+}
