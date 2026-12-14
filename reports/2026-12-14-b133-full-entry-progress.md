@@ -1,0 +1,7 @@
+# B133 esteso — completate le prime tre finestre a vista
+
+Controllo del 14 dicembre 2026, ore 21:30 Europe/Rome. Recuperate le 30 scansioni fissate nel protocollo (15 finestre, 60 voci). Per ognuna verifica JPEG e corrispondenza esatta delle dimensioni di ritaglio e del numero foglia rispetto allo scandata dello ZIP B132, che non è stato modificato. La scheda è stata riconfrontata con la generazione da solo scandata: stesso contenuto.
+
+**12/60 posizioni annotate da immagine, 0/60 valutate contro l'OCR.** Rispetto alle prime quattro posizioni Illinois si aggiungono quattro posizioni Toronto 1898 e quattro del volume inverso 1895, conservando i quattro controlli concordati. Sul Toronto, i due omonimi consecutivi coinvolgono rispettivamente attraversamento di pagina e di colonna: il quarto slot rappresenta il successivo vero inizio, non una testata corrente né una continuazione. Per tutte le posizioni il campo "next_head" è un estremo esclusivo approssimato sul facsimile; non è il confine calcolato dall'OCR. Nessuna dichiarazione su qualità percentuale o revisione indipendente.
+
+Il registro pubblico contiene solo coordinate, dimensioni e impronte. Scansioni, testo OCR, lemmi e note semantiche di riferimento non sono stati aggiunti al ramo, al database o alla PWA. La ricostruzione B136–B140 avanzata nella chat originale non viene ripetuta qui: il test è una verifica separata, non un nuovo estrattore. Continuare sulle dodici finestre rimanenti e fissare il campione prima di leggere o valutare l'OCR. Main e Pages immutati.
