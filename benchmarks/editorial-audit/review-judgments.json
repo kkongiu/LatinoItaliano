@@ -1,0 +1,147 @@
+[
+  {
+    "sha256": "7917fda5bbd9898e07d8ec316e14e3f9790009119cadb7bdbfd9c52752bcfa15",
+    "rows": 328,
+    "category": "repetition"
+  },
+  {
+    "sha256": "34fe56737a35068c6a278c76b956cf0e09cd2435ef57eb73f168e0179fca9854",
+    "rows": 192,
+    "category": "repetition"
+  },
+  {
+    "sha256": "0e186d73deaf2b2ce5583d3803521e001f44c2390c72820015ddc696210b8cb6",
+    "rows": 26,
+    "category": "unrelated_domain"
+  },
+  {
+    "sha256": "9063b44c9bbb2b26ab4e290b206f9e44bfda1bcbc7bdf345ccac7199d97b6021",
+    "rows": 6,
+    "category": "repetition"
+  },
+  {
+    "sha256": "1fc74b8fa7914f81067e256f2e0c68093649e15a6fd3eddf00bf16f0b7a54374",
+    "rows": 3,
+    "category": "repetition"
+  },
+  {
+    "sha256": "30dd4bac82b04fe12e7656831d47538cb8ec0c0b67c8a83481952339b68dea36",
+    "rows": 3,
+    "category": "repetition"
+  },
+  {
+    "sha256": "56b02af8406f9cfdbb2242734022e6eb29b9bf602e459e7332b536981ebb23fd",
+    "rows": 3,
+    "category": "repetition"
+  },
+  {
+    "sha256": "03ffecc3cd6d8570bd87899d44012783e7d1490a7b298696de13f90830bed808",
+    "rows": 2,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "1da4ec437db48e2b1286272c753cbd0b07304da79c483dce99f3c2274d7df7c6",
+    "rows": 2,
+    "category": "repetition"
+  },
+  {
+    "sha256": "41eb62e2c92bedfbe89b71a57c296404482977d9f469cfee8f1713ec9f04571b",
+    "rows": 2,
+    "category": "repetition"
+  },
+  {
+    "sha256": "4638b7534b11dace21ffbd6810369c7484a7ef792c6dff59642e185f7f265c7d",
+    "rows": 2,
+    "category": "repetition"
+  },
+  {
+    "sha256": "f1bc1862f72cd2a9c05c814fb1cbed95df07923c1d4db84dc88bfe0853a80895",
+    "rows": 2,
+    "category": "repetition"
+  },
+  {
+    "sha256": "07f393d9a49f9eeb28babfcf1ee415c3bd946d1389e524fd0dc40e02ac51e140",
+    "rows": 1,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "29539eb27c45644b702828070d92b8b87c9d1134f23791ffbc6413fc7e347d98",
+    "rows": 1,
+    "category": "unrelated_domain"
+  },
+  {
+    "sha256": "2c6b7ccd34e526634a74721dab90844f5f0a0561cf9f91c05612e192f42c4a2f",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "42d827dc88842f9107c80eedab1b27664808b51777d3aa8e3369a9644668e6cc",
+    "rows": 1,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "565c03e51135b603ed608924198b12e08f528a8d7540cb18f0982697a1171998",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "5c2725dd47dc61f5dbbff80e9d96025200dfaeb304cfe638c0b4d00557c181f5",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "63a699e64c1b60875dd4aab5ef32d18559da2e6f578f9b54e7c5590c9dfbac75",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "8b694bc24a7a514ae9ee2d7d242570378973c2e098a93c3bccb69388e7950134",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "9514ecbe3027c4d4817b319dd8b58cd6c03082c1a968ddc25932cecc4da0b63d",
+    "rows": 1,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "9fccf8809356acbfc55520394c496cc4a01d3711d1aa792871dbb15e6b29e420",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "afcb4e3d638256848c63290fe79a2a28892fa29c0af618c094faada622e6f505",
+    "rows": 1,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "bc29d4f0ab8e03e03833160e1beba1d71fce20a6042c1421915fad836048da52",
+    "rows": 1,
+    "category": "repetition"
+  },
+  {
+    "sha256": "c5283328866af15fb970d51a1486f84acd155f2ce275ff584fdf7979579a73df",
+    "rows": 1,
+    "category": "ui_fragment"
+  },
+  {
+    "sha256": "d79df5009bfb8a3b469654c503708c28b324a068573b5ddc4899bd64e582c5ea",
+    "rows": 1,
+    "category": "unrelated_domain"
+  },
+  {
+    "sha256": "dab948be1f3c6386f4e99cc4a7373d262ac2dde82522c84fa565a98f12843dc0",
+    "rows": 1,
+    "category": "unrelated_domain"
+  },
+  {
+    "sha256": "f565fb8fc4e770c774d279e151481ca649332b3a2a457ec319517a7c084e9a18",
+    "rows": 1,
+    "category": "unrelated_domain"
+  },
+  {
+    "sha256": "f66dbb7b6007087128d92ba7306ba5bf36d631c08bcd4569a088c02945dc7a61",
+    "rows": 1,
+    "category": "unrelated_domain"
+  }
+]

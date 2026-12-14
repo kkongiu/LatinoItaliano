@@ -1,0 +1,74 @@
+{
+  "oracle": {
+    "cases": 198,
+    "exact": 198,
+    "fields": [
+      "old_count",
+      "count",
+      "unknown",
+      "top",
+      "lemmas"
+    ],
+    "sha256": "3d42614571ee8f441216df410f6e429d2d6f7acce5cea8ce010f7155b8a56544"
+  },
+  "quarantine_sha256": "e6649aef4cf493378ff66c6c31ee90d8dd7327f6ae6e65ad7556399437108ffc",
+  "differences": {
+    "total_old_hits_baseline": 73376,
+    "total_old_hits_trial": 73035,
+    "total_ranked_hits_baseline": 7934,
+    "total_ranked_hits_trial": 7934,
+    "old_count": 5
+  },
+  "changed_queries": [
+    {
+      "query": "padre",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        310,
+        309
+      ]
+    },
+    {
+      "query": "re",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        22470,
+        22460
+      ]
+    },
+    {
+      "query": "essere",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        1600,
+        1599
+      ]
+    },
+    {
+      "query": "stato",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        711,
+        710
+      ]
+    },
+    {
+      "query": "mente",
+      "changed": [
+        "old_count"
+      ],
+      "candidate_counts": [
+        3481,
+        3153
+      ]
+    }
+  ]
+}

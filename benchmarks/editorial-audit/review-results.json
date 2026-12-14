@@ -1,0 +1,30 @@
+{
+  "baseline_sha256": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+  "trial_sha256": "e6649aef4cf493378ff66c6c31ee90d8dd7327f6ae6e65ad7556399437108ffc",
+  "new_groups": 29,
+  "new_rows": 588,
+  "category_rows": {
+    "repetition": 550,
+    "ui_fragment": 7,
+    "unrelated_domain": 31
+  },
+  "prior": {
+    "senses": 424,
+    "entries": 423,
+    "senses_losing_last_italian_gloss": 136,
+    "entries_losing_last_italian_gloss": 0
+  },
+  "combined": {
+    "senses": 910,
+    "entries": 733,
+    "senses_losing_last_italian_gloss": 223,
+    "entries_losing_last_italian_gloss": 1
+  },
+  "entry_losing_last_italian": {
+    "id": 35137,
+    "lemma": "nec",
+    "pos": "unknown"
+  },
+  "unchanged_non_language_payload": true,
+  "product_changed": false
+}

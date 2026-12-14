@@ -33,11 +33,12 @@ def digest(p):
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
  for name in ('baseline','quarantine','oracle'):ap.add_argument(name,type=Path)
+ ap.add_argument("--expected-quarantined",type=int,default=428)
  a=ap.parse_args()
  assert digest(a.baseline)=='681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d'
  o=json.loads(a.oracle.read_text()); cases=[x for x in o if x['reverse']];assert len(o)==298 and len(cases)==198
  conA=open_ro(a.baseline);conB=open_ro(a.quarantine)
- assert conB.execute("select count(*) from sense_text where lang='x-audit-quarantine'").fetchone()==(428,)
+ assert conB.execute("select count(*) from sense_text where lang='x-audit-quarantine'").fetchone()==(a.expected_quarantined,)
  keys=('old_count','count','unknown','top','lemmas')
  diffs=collections.Counter(); examples=[]; matches=0; mismatches=[]
  for expected in cases:

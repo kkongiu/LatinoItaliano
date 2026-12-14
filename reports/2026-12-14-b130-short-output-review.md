@@ -1,0 +1,11 @@
+# B130 — revisione mirata delle 29 glosse residue
+
+Verifica di fattibilità, 14 dicembre 2026. Segue il [preflight sui flag di lunghezza](2026-12-14-b130-draft-guard.md). B130, il ranking, il database pubblico e il ramo editoriale restano invariati.
+
+Ho letto gli output dei 29 gruppi aggiuntivi del manifest locale e annotato il motivo per ciascun hash: 550 righe di ripetizioni o punteggiatura degenerata, 7 frammenti di interfaccia, 31 testi fuori dominio. Tutti i 29 output sono tecnicamente corrotti come voci, non solo lunghi; ogni gruppo corrisponde a un unico hash di fonte. È una revisione mirata dell'incidente, non una revisione indipendente del lessico né una misura di prevalenza nel database. Il manifest rilasciato contiene hash, conteggi e classi, non i testi né nuove traduzioni.
+
+La CLI verifica gli hash e la provenienza delle righe, rifiuta gruppi non riconosciuti e crea una copia nuova e reversibile, senza cambiare gli originali o marcare alcuna glossa come validata. Cinque test mirati superati; integrità SQLite e chiavi esterne valide; confronto bidirezionale dei dati non-lingua e delle modifiche all'elenco di 1.016 ID esatto. Le 428 già note e le 588 aggiuntive toccano 910 accezioni in 733 voci. **223 accezioni e una voce perdono l'ultima glossa italiana**. È la voce `nec` ID 35137, con categoria non determinata. Nel database restano altre due identità di `nec` con glossa italiana (309, congiunzione, e 35136); non sono automaticamente intercambiabili con l'identità 35137.
+
+Il replay Python è passato prima contro i 198 casi italiani del benchmark B130 archiviato, poi sulla copia di prova: nessuna differenza negli ID ordinati, nelle classi di pertinenza o nella copertura dei **7.934 risultati ordinati**. I candidati grezzi da sottostringa scendono da 73.376 a 73.035 in cinque ricerche; questo non è un miglioramento dimostrato del ranking, né una prova sulla traduzione o sul browser.
+
+**Decisione:** preparare un'indicazione per queste 223 accezioni, soprattutto la voce senza glosse, e provarla sulle schede offline prima di proporre la bonifica. Non bloccare tutte le glosse lunghe: non sono state giudicate. Nessuna modifica pubblica o chiusura del gate L06.
