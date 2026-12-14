@@ -1,0 +1,40 @@
+{
+  "source_page": 133,
+  "djvu_leaf": 134,
+  "scan_sha256": "aaa9390e90fc838abf6d1f8cb4aecccaf8f4d57281a184285eae59a5acc8a369",
+  "visual_labels_sha256": "6f8082a37f87cd0446a3f8235805b0b87f21c30f83ed94d8ce34b06456b58573",
+  "stage": "image_only_frozen_unscored",
+  "coordinate_preview_height": 1400,
+  "approximate_body_start_fraction": 0.055,
+  "approximate_body_end_fraction": 0.958,
+  "entries": [
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/1",
+      "visual_side": "L",
+      "start_y_fraction": 0.321,
+      "end_y_next_head_fraction": 0.48,
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/2",
+      "visual_side": "L",
+      "start_y_fraction": 0.48,
+      "end_y_next_head_fraction": 0.506,
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/3",
+      "visual_side": "R",
+      "start_y_fraction": 0.255,
+      "end_y_next_head_fraction": 0.294,
+      "continuation": false
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/4",
+      "visual_side": "R",
+      "start_y_fraction": 0.294,
+      "end_y_next_head_fraction": 0.415,
+      "continuation": false
+    }
+  ]
+}
