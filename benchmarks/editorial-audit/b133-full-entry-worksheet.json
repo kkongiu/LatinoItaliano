@@ -1,0 +1,895 @@
+{
+  "schema": 1,
+  "design": "image-first full-entry diagnostic",
+  "verified_entries": 0,
+  "planned_entries": 60,
+  "planned_checks": 240,
+  "source_zip_sha256": "4ef8f4857d791fc8a1b27ca8b60705be8aa9fe56fa023c47d65c9fe2a86623b9",
+  "windows": [
+    {
+      "edition": "dizionariolatino00calouoft",
+      "window": "ordinary-early",
+      "group": "ordinary",
+      "bookreader_pages": [
+        211,
+        212
+      ],
+      "djvu_leaves": [
+        216,
+        217
+      ],
+      "range": [
+        32,
+        504
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-early/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-early/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-early/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-early/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "window": "ordinary-mid",
+      "group": "ordinary",
+      "bookreader_pages": [
+        869,
+        870
+      ],
+      "djvu_leaves": [
+        882,
+        883
+      ],
+      "range": [
+        505,
+        977
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "window": "ordinary-late",
+      "group": "ordinary",
+      "bookreader_pages": [
+        1272,
+        1273
+      ],
+      "djvu_leaves": [
+        1291,
+        1292
+      ],
+      "range": [
+        978,
+        1450
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-late/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-late/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-late/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/ordinary-late/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "window": "column-boundary",
+      "group": "column",
+      "bookreader_pages": [
+        79,
+        80
+      ],
+      "djvu_leaves": [
+        82,
+        83
+      ],
+      "range": [
+        32,
+        504
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino00calouoft/column-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/column-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/column-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/column-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "window": "page-boundary",
+      "group": "page",
+      "bookreader_pages": [
+        1034,
+        1035
+      ],
+      "djvu_leaves": [
+        1053,
+        1054
+      ],
+      "range": [
+        978,
+        1450
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino00calouoft/page-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/page-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/page-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino00calouoft/page-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "window": "ordinary-early",
+      "group": "ordinary",
+      "bookreader_pages": [
+        133,
+        134
+      ],
+      "djvu_leaves": [
+        134,
+        135
+      ],
+      "range": [
+        32,
+        504
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino02geor/ordinary-early/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-early/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-early/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-early/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "window": "ordinary-mid",
+      "group": "ordinary",
+      "bookreader_pages": [
+        968,
+        969
+      ],
+      "djvu_leaves": [
+        971,
+        972
+      ],
+      "range": [
+        505,
+        977
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino02geor/ordinary-mid/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-mid/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-mid/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-mid/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "window": "ordinary-late",
+      "group": "ordinary",
+      "bookreader_pages": [
+        1398,
+        1399
+      ],
+      "djvu_leaves": [
+        1401,
+        1402
+      ],
+      "range": [
+        978,
+        1450
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino02geor/ordinary-late/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-late/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-late/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/ordinary-late/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "window": "column-boundary",
+      "group": "column",
+      "bookreader_pages": [
+        368,
+        369
+      ],
+      "djvu_leaves": [
+        369,
+        370
+      ],
+      "range": [
+        32,
+        504
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino02geor/column-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/column-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/column-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/column-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "window": "page-boundary",
+      "group": "page",
+      "bookreader_pages": [
+        1310,
+        1311
+      ],
+      "djvu_leaves": [
+        1313,
+        1314
+      ],
+      "range": [
+        978,
+        1450
+      ],
+      "entries": [
+        {
+          "slot": "dizionariolatino02geor/page-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/page-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/page-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionariolatino02geor/page-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "window": "ordinary-early",
+      "group": "ordinary",
+      "bookreader_pages": [
+        64,
+        65
+      ],
+      "djvu_leaves": [
+        65,
+        66
+      ],
+      "range": [
+        32,
+        274
+      ],
+      "entries": [
+        {
+          "slot": "dizionarioitalia00calo/ordinary-early/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-early/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-early/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-early/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "window": "ordinary-mid",
+      "group": "ordinary",
+      "bookreader_pages": [
+        427,
+        428
+      ],
+      "djvu_leaves": [
+        428,
+        429
+      ],
+      "range": [
+        275,
+        517
+      ],
+      "entries": [
+        {
+          "slot": "dizionarioitalia00calo/ordinary-mid/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-mid/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-mid/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-mid/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "window": "ordinary-late",
+      "group": "ordinary",
+      "bookreader_pages": [
+        579,
+        580
+      ],
+      "djvu_leaves": [
+        580,
+        581
+      ],
+      "range": [
+        518,
+        760
+      ],
+      "entries": [
+        {
+          "slot": "dizionarioitalia00calo/ordinary-late/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-late/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-late/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/ordinary-late/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "window": "column-boundary",
+      "group": "column",
+      "bookreader_pages": [
+        169,
+        170
+      ],
+      "djvu_leaves": [
+        170,
+        171
+      ],
+      "range": [
+        32,
+        274
+      ],
+      "entries": [
+        {
+          "slot": "dizionarioitalia00calo/column-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/column-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/column-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/column-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "window": "page-boundary",
+      "group": "page",
+      "bookreader_pages": [
+        707,
+        708
+      ],
+      "djvu_leaves": [
+        708,
+        709
+      ],
+      "range": [
+        518,
+        760
+      ],
+      "entries": [
+        {
+          "slot": "dizionarioitalia00calo/page-boundary/1",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/page-boundary/2",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/page-boundary/3",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        },
+        {
+          "slot": "dizionarioitalia00calo/page-boundary/4",
+          "checks": {
+            "headword": null,
+            "span": null,
+            "meaning": null,
+            "examples_vs_citations": null
+          },
+          "status": "unreviewed"
+        }
+      ]
+    }
+  ]
+}
