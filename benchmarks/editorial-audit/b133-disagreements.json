@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 808,
+      "djvu_leaf": 821,
+      "side": "L",
+      "visual_y": 0.052,
+      "ocr_line": 5,
+      "ocr_first_word_x": 95,
+      "width": 2312,
+      "span_start": 1,
+      "span_words": 1,
+      "status": "nonmatching_head_token"
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 808,
+      "djvu_leaf": 821,
+      "side": "R",
+      "visual_y": 0.142,
+      "ocr_line": 85,
+      "ocr_first_word_x": 1079,
+      "width": 2312,
+      "span_start": 0,
+      "span_words": 1,
+      "status": "exact_rejected_by_midpoint"
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 1374,
+      "djvu_leaf": 1395,
+      "side": "L",
+      "visual_y": 0.099,
+      "ocr_line": 4,
+      "ocr_first_word_x": 208,
+      "width": 2312,
+      "span_start": 0,
+      "span_words": 1,
+      "status": "nonmatching_head_token"
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 1374,
+      "djvu_leaf": 1395,
+      "side": "R",
+      "visual_y": 0.059,
+      "ocr_line": 72,
+      "ocr_first_word_x": 1153,
+      "width": 2312,
+      "span_start": 0,
+      "span_words": 1,
+      "status": "exact_rejected_by_midpoint"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 221,
+      "djvu_leaf": 222,
+      "side": "R",
+      "visual_y": 0.063,
+      "ocr_line": 73,
+      "ocr_first_word_x": 1519,
+      "width": 2712,
+      "span_start": 0,
+      "span_words": 1,
+      "status": "nonmatching_head_token"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 595,
+      "djvu_leaf": 598,
+      "side": "R",
+      "visual_y": 0.064,
+      "ocr_line": 72,
+      "ocr_first_word_x": 1534,
+      "width": 2712,
+      "span_start": 0,
+      "span_words": 6,
+      "status": "fragmented_and_nonmatching"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 1376,
+      "djvu_leaf": 1379,
+      "side": "L",
+      "visual_y": 0.119,
+      "ocr_line": 8,
+      "ocr_first_word_x": 228,
+      "width": 2682,
+      "span_start": 0,
+      "span_words": 5,
+      "status": "fragmented_and_nonmatching"
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 1376,
+      "djvu_leaf": 1379,
+      "side": "R",
+      "visual_y": 0.107,
+      "ocr_line": 76,
+      "ocr_first_word_x": 1447,
+      "width": 2682,
+      "span_start": 0,
+      "span_words": 1,
+      "status": "nonmatching_head_token"
+    }
+  ],
+  "counts": {
+    "nonmatching_head_token": 4,
+    "exact_rejected_by_midpoint": 2,
+    "fragmented_and_nonmatching": 2
+  }
+}
