@@ -1,0 +1,249 @@
+{
+  "annotation_sha256": "2543d2fcccc092b25a5d3a46e02a56b28d06fb8ff48789c7c12b1f5deee4bd86",
+  "results": [
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 382,
+      "djvu_leaf": 387,
+      "printed_columns": [
+        737,
+        738
+      ],
+      "printed_pair_corroborated": false,
+      "side": "L",
+      "outcome": "visual_negative_not_scored",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 382,
+      "djvu_leaf": 387,
+      "printed_columns": [
+        737,
+        738
+      ],
+      "printed_pair_corroborated": false,
+      "side": "R",
+      "outcome": "visual_negative_not_scored",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 808,
+      "djvu_leaf": 821,
+      "printed_columns": [
+        1585,
+        1586
+      ],
+      "printed_pair_corroborated": false,
+      "side": "L",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 808,
+      "djvu_leaf": 821,
+      "printed_columns": [
+        1585,
+        1586
+      ],
+      "printed_pair_corroborated": false,
+      "side": "R",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 1374,
+      "djvu_leaf": 1395,
+      "printed_columns": [
+        2717,
+        2718
+      ],
+      "printed_pair_corroborated": true,
+      "side": "L",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino00calouoft",
+      "bookreader_n": 1374,
+      "djvu_leaf": 1395,
+      "printed_columns": [
+        2717,
+        2718
+      ],
+      "printed_pair_corroborated": true,
+      "side": "R",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 221,
+      "djvu_leaf": 222,
+      "printed_columns": [
+        419,
+        420
+      ],
+      "printed_pair_corroborated": false,
+      "side": "L",
+      "outcome": "unique_line_start",
+      "ocr_line_ordinals": [
+        6
+      ]
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 221,
+      "djvu_leaf": 222,
+      "printed_columns": [
+        419,
+        420
+      ],
+      "printed_pair_corroborated": false,
+      "side": "R",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 595,
+      "djvu_leaf": 598,
+      "printed_columns": [
+        1167,
+        1168
+      ],
+      "printed_pair_corroborated": true,
+      "side": "L",
+      "outcome": "visual_negative_not_scored",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 595,
+      "djvu_leaf": 598,
+      "printed_columns": [
+        1167,
+        1168
+      ],
+      "printed_pair_corroborated": true,
+      "side": "R",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 1376,
+      "djvu_leaf": 1379,
+      "printed_columns": [
+        2729,
+        2730
+      ],
+      "printed_pair_corroborated": true,
+      "side": "L",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionariolatino02geor",
+      "bookreader_n": 1376,
+      "djvu_leaf": 1379,
+      "printed_columns": [
+        2729,
+        2730
+      ],
+      "printed_pair_corroborated": true,
+      "side": "R",
+      "outcome": "no_exact_line_start",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 307,
+      "djvu_leaf": 308,
+      "printed_columns": [
+        591,
+        592
+      ],
+      "printed_pair_corroborated": true,
+      "side": "L",
+      "outcome": "visual_negative_not_scored",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 307,
+      "djvu_leaf": 308,
+      "printed_columns": [
+        591,
+        592
+      ],
+      "printed_pair_corroborated": true,
+      "side": "R",
+      "outcome": "unique_line_start",
+      "ocr_line_ordinals": [
+        73
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 168,
+      "djvu_leaf": 169,
+      "printed_columns": [
+        313,
+        314
+      ],
+      "printed_pair_corroborated": false,
+      "side": "L",
+      "outcome": "unique_line_start",
+      "ocr_line_ordinals": [
+        11
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 168,
+      "djvu_leaf": 169,
+      "printed_columns": [
+        313,
+        314
+      ],
+      "printed_pair_corroborated": false,
+      "side": "R",
+      "outcome": "unique_line_start",
+      "ocr_line_ordinals": [
+        73
+      ]
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 541,
+      "djvu_leaf": 542,
+      "printed_columns": [
+        1059,
+        1060
+      ],
+      "printed_pair_corroborated": true,
+      "side": "L",
+      "outcome": "visual_negative_not_scored",
+      "ocr_line_ordinals": []
+    },
+    {
+      "edition": "dizionarioitalia00calo",
+      "bookreader_n": 541,
+      "djvu_leaf": 542,
+      "printed_columns": [
+        1059,
+        1060
+      ],
+      "printed_pair_corroborated": true,
+      "side": "R",
+      "outcome": "unique_line_start",
+      "ocr_line_ordinals": [
+        74
+      ]
+    }
+  ]
+}

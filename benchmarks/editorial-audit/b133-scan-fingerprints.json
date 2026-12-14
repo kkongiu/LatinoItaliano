@@ -1,0 +1,110 @@
+[
+  {
+    "edition": "dizionariolatino00calouoft",
+    "stratum": 1,
+    "n": 382,
+    "range": [
+      32,
+      489
+    ],
+    "sha256": "8b53f5cfee10e752acc9488a966e4508444080434a9ad913c1042ac823c40183",
+    "width": 2312,
+    "height": 3653
+  },
+  {
+    "edition": "dizionariolatino00calouoft",
+    "stratum": 2,
+    "n": 808,
+    "range": [
+      490,
+      968
+    ],
+    "sha256": "3eb8538330a931f1fd633c35316a92b72cb7e986c078008375351ffc5299ce23",
+    "width": 2312,
+    "height": 3653
+  },
+  {
+    "edition": "dizionariolatino00calouoft",
+    "stratum": 3,
+    "n": 1374,
+    "range": [
+      969,
+      1450
+    ],
+    "sha256": "aa71094bb21790ca55f271fddb0cb5e93bb3e0ef86ed2d1e0910c7f26b94606d",
+    "width": 2312,
+    "height": 3653
+  },
+  {
+    "edition": "dizionariolatino02geor",
+    "stratum": 1,
+    "n": 221,
+    "range": [
+      32,
+      489
+    ],
+    "sha256": "7e92bcd606f0f02a03c9a5110211bbe0359b149aa892614e1cdcfc606978ccaa",
+    "width": 2712,
+    "height": 4640
+  },
+  {
+    "edition": "dizionariolatino02geor",
+    "stratum": 2,
+    "n": 595,
+    "range": [
+      490,
+      968
+    ],
+    "sha256": "94a3cee0eaad67f5e74ce2e9df13b44608200ce95082637c448a21173dfd91dd",
+    "width": 2712,
+    "height": 4640
+  },
+  {
+    "edition": "dizionariolatino02geor",
+    "stratum": 3,
+    "n": 1376,
+    "range": [
+      969,
+      1450
+    ],
+    "sha256": "c44880898424bef0eacee133ad55b2d5cad853cd0dfeb5140ac1ea74a6afe120",
+    "width": 2682,
+    "height": 4640
+  },
+  {
+    "edition": "dizionarioitalia00calo",
+    "stratum": 1,
+    "n": 168,
+    "range": [
+      32,
+      255
+    ],
+    "sha256": "317481899e1ccb35b6ff73a4d7e5b7edded71ef212319553c5b24e1c23d1f9d1",
+    "width": 2048,
+    "height": 3455
+  },
+  {
+    "edition": "dizionarioitalia00calo",
+    "stratum": 2,
+    "n": 307,
+    "range": [
+      256,
+      511
+    ],
+    "sha256": "a0004317d07d1c71e2de27f1d72c9f640b0f24a55629de0375724d030098e06e",
+    "width": 2041,
+    "height": 3462
+  },
+  {
+    "edition": "dizionarioitalia00calo",
+    "stratum": 3,
+    "n": 541,
+    "range": [
+      512,
+      760
+    ],
+    "sha256": "b937a8533d6588b4343582c6103333f6bddb506954b1236c510b5a95e0c044a5",
+    "width": 2041,
+    "height": 3462
+  }
+]
