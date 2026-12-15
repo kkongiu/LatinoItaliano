@@ -1,0 +1,28 @@
+{
+  "baseline_sha256": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+  "staging_sha256": "d952cbf0d89a439c0891aa7e687e65c75557e975cce7a02fa485bbde2c15e8e6",
+  "latinf_lexemes": 0,
+  "latinf_target_forms": 0,
+  "lila_sha1": "985b670fc6bf5db43947998784088cb89487539f",
+  "inserted": [
+    [
+      "discipula",
+      "dat"
+    ],
+    [
+      "discipula",
+      "abl"
+    ],
+    [
+      "discipulus",
+      "dat"
+    ],
+    [
+      "discipulus",
+      "abl"
+    ]
+  ],
+  "sql_controls": 22,
+  "tables_unchanged_except_4_forms_and_4_reviews": 54,
+  "integrity": "ok"
+}

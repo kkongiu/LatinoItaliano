@@ -1,0 +1,75 @@
+{
+  "version": "151.0.7922.34",
+  "baseline": {
+    "discipulis": {
+      "rows": 1,
+      "recognized": 0
+    },
+    "fabulam": {
+      "rows": 3,
+      "recognized": 3
+    },
+    "narrat": {
+      "rows": 3,
+      "recognized": 3
+    },
+    "magistra": {
+      "rows": 1,
+      "recognized": 0
+    },
+    "malis": {
+      "rows": 6,
+      "recognized": 6
+    },
+    "discipulus": {
+      "rows": 1,
+      "recognized": 0
+    },
+    "discipula": {
+      "rows": 1,
+      "recognized": 0
+    }
+  },
+  "staged": {
+    "discipulis": {
+      "rows": 2,
+      "recognized": 2,
+      "labels": {
+        "discipulus": [
+          "Dativo plurale",
+          "Ablativo plurale"
+        ],
+        "discipula": [
+          "Dativo plurale",
+          "Ablativo plurale"
+        ]
+      }
+    },
+    "fabulam": {
+      "rows": 3,
+      "recognized": 3
+    },
+    "narrat": {
+      "rows": 3,
+      "recognized": 3
+    },
+    "magistra": {
+      "rows": 1,
+      "recognized": 0
+    },
+    "malis": {
+      "rows": 6,
+      "recognized": 6
+    },
+    "discipulus": {
+      "rows": 1,
+      "recognized": 0
+    },
+    "discipula": {
+      "rows": 1,
+      "recognized": 0
+    }
+  },
+  "offline_identical": true,
+  "controls_equal": 6
+}
