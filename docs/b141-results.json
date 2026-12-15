@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "source_artifact": 16740362113,
+  "lexicon_artifact": 16675387521,
+  "benchmark_artifact": 16686490399,
+  "counts": {
+    "exact": 23978,
+    "unique_infinitive_candidate": 7354,
+    "ocr_reciprocal_candidate": 43
+  },
+  "keys_with_candidates": 11462,
+  "unique_pairs": 30473,
+  "coverage": {
+    "queries": 198,
+    "historical_hit": 176,
+    "novel": 141
+  },
+  "pilot_n": 10,
+  "macro_at5": {
+    "precision": 0.4,
+    "recall": 0.735,
+    "f1": 0.4992857142857143,
+    "mrr": 0.925
+  },
+  "automatic_ocr_changes": 0,
+  "status": "development_diagnostic_not_independent",
+  "release_allowed": false
+}
