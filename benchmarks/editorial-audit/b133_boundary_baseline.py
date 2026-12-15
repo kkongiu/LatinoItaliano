@@ -3,10 +3,10 @@ import argparse,collections,hashlib,json,re,statistics,zipfile
 from pathlib import Path
 from b133_frozen_alignment import loading,norm,sha,PIN
 GRAM=re.compile(r"\b(?:agg|avv|cong|prep|pron|sost|trans|intr|tr|m|f|n|dep|pl|sing|part|inter)\s*\.",re.I)
-def propose(cols):
+def propose(cols,min_top=.065):
     result=[]
     for side in ('L','R'):
-        body=sorted((r for r in cols[side] if .065<=r['top']<=.94),key=lambda r:(r['top'],r['line']))
+        body=sorted((r for r in cols[side] if min_top<=r['top']<=.94),key=lambda r:(r['top'],r['line']))
         if not body:continue
         origin=statistics.median(r['x'] for r in body)
         for r in body:

@@ -1,0 +1,1456 @@
+{
+  "development_pages": 18,
+  "development_counts_only": {
+    "dizionarioitalia00calo/240": 13,
+    "dizionarioitalia00calo/275": 29,
+    "dizionarioitalia00calo/530": 7,
+    "dizionarioitalia00calo/555": 5,
+    "dizionarioitalia00calo/690": 39,
+    "dizionarioitalia00calo/720": 24
+  },
+  "frozen_panel": {
+    "baseline": {
+      "score": {
+        "n": 60,
+        "start": 14,
+        "end_detected": 15,
+        "exact_span": 8,
+        "internal_split": 1,
+        "groups": {
+          "edition": {
+            "dizionarioitalia00calo": {
+              "n": 20,
+              "start": 0,
+              "end_detected": 0,
+              "exact_span": 0,
+              "internal_split": 0
+            },
+            "dizionariolatino00calouoft": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 7,
+              "exact_span": 3,
+              "internal_split": 0
+            },
+            "dizionariolatino02geor": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 8,
+              "exact_span": 5,
+              "internal_split": 1
+            }
+          },
+          "stratum": {
+            "column": {
+              "n": 12,
+              "start": 4,
+              "end_detected": 3,
+              "exact_span": 1,
+              "internal_split": 0
+            },
+            "ordinary": {
+              "n": 36,
+              "start": 10,
+              "end_detected": 12,
+              "exact_span": 7,
+              "internal_split": 1
+            },
+            "page": {
+              "n": 12,
+              "start": 0,
+              "end_detected": 0,
+              "exact_span": 0,
+              "internal_split": 0
+            }
+          }
+        },
+        "rows": [
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/1",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": true
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/4",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          }
+        ]
+      },
+      "agreed_pages": 30,
+      "page_count": 30
+    },
+    "candidate": {
+      "score": {
+        "n": 60,
+        "start": 14,
+        "end_detected": 15,
+        "exact_span": 8,
+        "internal_split": 1,
+        "groups": {
+          "edition": {
+            "dizionarioitalia00calo": {
+              "n": 20,
+              "start": 0,
+              "end_detected": 0,
+              "exact_span": 0,
+              "internal_split": 0
+            },
+            "dizionariolatino00calouoft": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 7,
+              "exact_span": 3,
+              "internal_split": 0
+            },
+            "dizionariolatino02geor": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 8,
+              "exact_span": 5,
+              "internal_split": 1
+            }
+          },
+          "stratum": {
+            "column": {
+              "n": 12,
+              "start": 4,
+              "end_detected": 3,
+              "exact_span": 1,
+              "internal_split": 0
+            },
+            "ordinary": {
+              "n": 36,
+              "start": 10,
+              "end_detected": 12,
+              "exact_span": 7,
+              "internal_split": 1
+            },
+            "page": {
+              "n": 12,
+              "start": 0,
+              "end_detected": 0,
+              "exact_span": 0,
+              "internal_split": 0
+            }
+          }
+        },
+        "rows": [
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/1",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": true
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/4",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          }
+        ]
+      },
+      "agreed_pages": 30,
+      "page_count": 30
+    },
+    "inverse": {
+      "score": {
+        "n": 60,
+        "start": 32,
+        "end_detected": 32,
+        "exact_span": 25,
+        "internal_split": 1,
+        "groups": {
+          "edition": {
+            "dizionarioitalia00calo": {
+              "n": 20,
+              "start": 18,
+              "end_detected": 17,
+              "exact_span": 17,
+              "internal_split": 0
+            },
+            "dizionariolatino00calouoft": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 7,
+              "exact_span": 3,
+              "internal_split": 0
+            },
+            "dizionariolatino02geor": {
+              "n": 20,
+              "start": 7,
+              "end_detected": 8,
+              "exact_span": 5,
+              "internal_split": 1
+            }
+          },
+          "stratum": {
+            "column": {
+              "n": 12,
+              "start": 8,
+              "end_detected": 7,
+              "exact_span": 5,
+              "internal_split": 0
+            },
+            "ordinary": {
+              "n": 36,
+              "start": 20,
+              "end_detected": 21,
+              "exact_span": 16,
+              "internal_split": 1
+            },
+            "page": {
+              "n": 12,
+              "start": 4,
+              "end_detected": 4,
+              "exact_span": 4,
+              "internal_split": 0
+            }
+          }
+        },
+        "rows": [
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/1",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/3",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/column-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino00calouoft/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/2",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": true
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-early/4",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/1",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-mid/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/ordinary-late/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/2",
+            "start": false,
+            "end_detected": true,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/column-boundary/4",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/1",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/2",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionariolatino02geor/page-boundary/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/3",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-early/4",
+            "start": false,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-mid/4",
+            "start": true,
+            "end_detected": false,
+            "exact_span": false,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/ordinary-late/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/column-boundary/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/1",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/2",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": null
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/3",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          },
+          {
+            "slot": "dizionarioitalia00calo/page-boundary/4",
+            "start": true,
+            "end_detected": true,
+            "exact_span": true,
+            "internal_split": false
+          }
+        ]
+      },
+      "agreed_pages": 30,
+      "page_count": 30
+    }
+  }
+}
