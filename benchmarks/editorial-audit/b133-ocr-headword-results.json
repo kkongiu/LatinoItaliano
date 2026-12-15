@@ -1,0 +1,486 @@
+{
+  "method": "b133-frozen-alignment-v1",
+  "gold_sha256": "e57b6b13db29810132c92d6c672cd376ad0d5b48c13d6e7a2c564b4aeb8f9038",
+  "rows": [
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-early/1",
+      "start_line": 16,
+      "next_head_line": 25,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-early/2",
+      "start_line": 25,
+      "next_head_line": 26,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-early/3",
+      "start_line": 90,
+      "next_head_line": 56,
+      "headword": "not_exact",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-early/4",
+      "start_line": 56,
+      "next_head_line": 78,
+      "headword": "not_exact",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/1",
+      "start_line": 54,
+      "next_head_line": 58,
+      "headword": "not_exact",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/2",
+      "start_line": 58,
+      "next_head_line": 61,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/3",
+      "start_line": 89,
+      "next_head_line": 91,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-mid/4",
+      "start_line": 91,
+      "next_head_line": 95,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-late/1",
+      "start_line": 19,
+      "next_head_line": 22,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-late/2",
+      "start_line": 22,
+      "next_head_line": 23,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-late/3",
+      "start_line": 106,
+      "next_head_line": 107,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/ordinary-late/4",
+      "start_line": 107,
+      "next_head_line": 117,
+      "headword": "exact_single",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/column-boundary/1",
+      "start_line": 24,
+      "next_head_line": 40,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/column-boundary/2",
+      "start_line": 40,
+      "next_head_line": 103,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/column-boundary/3",
+      "start_line": 103,
+      "next_head_line": 113,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/column-boundary/4",
+      "start_line": 113,
+      "next_head_line": 116,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/page-boundary/1",
+      "start_line": 111,
+      "next_head_line": 117,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/page-boundary/2",
+      "start_line": 117,
+      "next_head_line": 8,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/page-boundary/3",
+      "start_line": 8,
+      "next_head_line": 11,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino00calouoft/page-boundary/4",
+      "start_line": 11,
+      "next_head_line": 13,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/1",
+      "start_line": 24,
+      "next_head_line": 36,
+      "headword": "not_exact",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/2",
+      "start_line": 36,
+      "next_head_line": 38,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/3",
+      "start_line": 87,
+      "next_head_line": 90,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-early/4",
+      "start_line": 90,
+      "next_head_line": 99,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/1",
+      "start_line": 26,
+      "next_head_line": 30,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/2",
+      "start_line": 30,
+      "next_head_line": 33,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/3",
+      "start_line": 90,
+      "next_head_line": 93,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-mid/4",
+      "start_line": 93,
+      "next_head_line": 96,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-late/1",
+      "start_line": 25,
+      "next_head_line": 35,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-late/2",
+      "start_line": 35,
+      "next_head_line": 38,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-late/3",
+      "start_line": 105,
+      "next_head_line": 117,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/ordinary-late/4",
+      "start_line": 117,
+      "next_head_line": 123,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/column-boundary/1",
+      "start_line": 63,
+      "next_head_line": 65,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/column-boundary/2",
+      "start_line": 65,
+      "next_head_line": 75,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/column-boundary/3",
+      "start_line": 75,
+      "next_head_line": 79,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/column-boundary/4",
+      "start_line": 79,
+      "next_head_line": 82,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/page-boundary/1",
+      "start_line": 136,
+      "next_head_line": 137,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/page-boundary/2",
+      "start_line": 137,
+      "next_head_line": 14,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/page-boundary/3",
+      "start_line": 14,
+      "next_head_line": 15,
+      "headword": "exact_single",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionariolatino02geor/page-boundary/4",
+      "start_line": 15,
+      "next_head_line": 70,
+      "headword": "exact_single",
+      "homonym_marker": "exact",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-early/1",
+      "start_line": 19,
+      "next_head_line": 33,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-early/2",
+      "start_line": 33,
+      "next_head_line": 37,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-early/3",
+      "start_line": 87,
+      "next_head_line": 91,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-early/4",
+      "start_line": 91,
+      "next_head_line": 92,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/1",
+      "start_line": 25,
+      "next_head_line": 35,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/2",
+      "start_line": 35,
+      "next_head_line": 36,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/3",
+      "start_line": 108,
+      "next_head_line": 136,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-mid/4",
+      "start_line": 136,
+      "next_head_line": 137,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-late/1",
+      "start_line": 22,
+      "next_head_line": 24,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-late/2",
+      "start_line": 24,
+      "next_head_line": 25,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-late/3",
+      "start_line": 93,
+      "next_head_line": 95,
+      "headword": "not_exact",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/ordinary-late/4",
+      "start_line": 95,
+      "next_head_line": 99,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/column-boundary/1",
+      "start_line": 32,
+      "next_head_line": 45,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/column-boundary/2",
+      "start_line": 45,
+      "next_head_line": 95,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/column-boundary/3",
+      "start_line": 95,
+      "next_head_line": 102,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/column-boundary/4",
+      "start_line": 102,
+      "next_head_line": 125,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/page-boundary/1",
+      "start_line": 123,
+      "next_head_line": 138,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/page-boundary/2",
+      "start_line": 138,
+      "next_head_line": 4,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/page-boundary/3",
+      "start_line": 4,
+      "next_head_line": 6,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    },
+    {
+      "slot": "dizionarioitalia00calo/page-boundary/4",
+      "start_line": 6,
+      "next_head_line": 9,
+      "headword": "exact_single",
+      "homonym_marker": "not_applicable",
+      "geometry_both_verified": true
+    }
+  ]
+}

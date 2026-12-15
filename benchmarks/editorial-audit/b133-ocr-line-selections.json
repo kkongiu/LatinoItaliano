@@ -1,0 +1,243 @@
+{
+  "dizionariolatino00calouoft/ordinary-early/1": {
+    "start": 16,
+    "next_head": 25
+  },
+  "dizionariolatino00calouoft/ordinary-early/2": {
+    "start": 25,
+    "next_head": 26
+  },
+  "dizionariolatino00calouoft/ordinary-early/3": {
+    "start": 90,
+    "next_head": 56
+  },
+  "dizionariolatino00calouoft/ordinary-early/4": {
+    "start": 56,
+    "next_head": 78
+  },
+  "dizionariolatino00calouoft/ordinary-mid/1": {
+    "start": 54,
+    "next_head": 58
+  },
+  "dizionariolatino00calouoft/ordinary-mid/2": {
+    "start": 58,
+    "next_head": 61
+  },
+  "dizionariolatino00calouoft/ordinary-mid/3": {
+    "start": 89,
+    "next_head": 91
+  },
+  "dizionariolatino00calouoft/ordinary-mid/4": {
+    "start": 91,
+    "next_head": 95
+  },
+  "dizionariolatino00calouoft/ordinary-late/1": {
+    "start": 19,
+    "next_head": 22
+  },
+  "dizionariolatino00calouoft/ordinary-late/2": {
+    "start": 22,
+    "next_head": 23
+  },
+  "dizionariolatino00calouoft/ordinary-late/3": {
+    "start": 106,
+    "next_head": 107
+  },
+  "dizionariolatino00calouoft/ordinary-late/4": {
+    "start": 107,
+    "next_head": 117
+  },
+  "dizionariolatino00calouoft/column-boundary/1": {
+    "start": 24,
+    "next_head": 40
+  },
+  "dizionariolatino00calouoft/column-boundary/2": {
+    "start": 40,
+    "next_head": 103
+  },
+  "dizionariolatino00calouoft/column-boundary/3": {
+    "start": 103,
+    "next_head": 113
+  },
+  "dizionariolatino00calouoft/column-boundary/4": {
+    "start": 113,
+    "next_head": 116
+  },
+  "dizionariolatino00calouoft/page-boundary/1": {
+    "start": 111,
+    "next_head": 117
+  },
+  "dizionariolatino00calouoft/page-boundary/2": {
+    "start": 117,
+    "next_head": 8
+  },
+  "dizionariolatino00calouoft/page-boundary/3": {
+    "start": 8,
+    "next_head": 11
+  },
+  "dizionariolatino00calouoft/page-boundary/4": {
+    "start": 11,
+    "next_head": 13
+  },
+  "dizionariolatino02geor/ordinary-early/1": {
+    "start": 24,
+    "next_head": 36
+  },
+  "dizionariolatino02geor/ordinary-early/2": {
+    "start": 36,
+    "next_head": 38
+  },
+  "dizionariolatino02geor/ordinary-early/3": {
+    "start": 87,
+    "next_head": 90
+  },
+  "dizionariolatino02geor/ordinary-early/4": {
+    "start": 90,
+    "next_head": 99
+  },
+  "dizionariolatino02geor/ordinary-mid/1": {
+    "start": 26,
+    "next_head": 30,
+    "tokens": 2
+  },
+  "dizionariolatino02geor/ordinary-mid/2": {
+    "start": 30,
+    "next_head": 33
+  },
+  "dizionariolatino02geor/ordinary-mid/3": {
+    "start": 90,
+    "next_head": 93
+  },
+  "dizionariolatino02geor/ordinary-mid/4": {
+    "start": 93,
+    "next_head": 96
+  },
+  "dizionariolatino02geor/ordinary-late/1": {
+    "start": 25,
+    "next_head": 35
+  },
+  "dizionariolatino02geor/ordinary-late/2": {
+    "start": 35,
+    "next_head": 38
+  },
+  "dizionariolatino02geor/ordinary-late/3": {
+    "start": 105,
+    "next_head": 117
+  },
+  "dizionariolatino02geor/ordinary-late/4": {
+    "start": 117,
+    "next_head": 123
+  },
+  "dizionariolatino02geor/column-boundary/1": {
+    "start": 63,
+    "next_head": 65
+  },
+  "dizionariolatino02geor/column-boundary/2": {
+    "start": 65,
+    "next_head": 75
+  },
+  "dizionariolatino02geor/column-boundary/3": {
+    "start": 75,
+    "next_head": 79
+  },
+  "dizionariolatino02geor/column-boundary/4": {
+    "start": 79,
+    "next_head": 82
+  },
+  "dizionariolatino02geor/page-boundary/1": {
+    "start": 136,
+    "next_head": 137
+  },
+  "dizionariolatino02geor/page-boundary/2": {
+    "start": 137,
+    "next_head": 14
+  },
+  "dizionariolatino02geor/page-boundary/3": {
+    "start": 14,
+    "next_head": 15
+  },
+  "dizionariolatino02geor/page-boundary/4": {
+    "start": 15,
+    "next_head": 70
+  },
+  "dizionarioitalia00calo/ordinary-early/1": {
+    "start": 19,
+    "next_head": 33
+  },
+  "dizionarioitalia00calo/ordinary-early/2": {
+    "start": 33,
+    "next_head": 37
+  },
+  "dizionarioitalia00calo/ordinary-early/3": {
+    "start": 87,
+    "next_head": 91
+  },
+  "dizionarioitalia00calo/ordinary-early/4": {
+    "start": 91,
+    "next_head": 92
+  },
+  "dizionarioitalia00calo/ordinary-mid/1": {
+    "start": 25,
+    "next_head": 35
+  },
+  "dizionarioitalia00calo/ordinary-mid/2": {
+    "start": 35,
+    "next_head": 36
+  },
+  "dizionarioitalia00calo/ordinary-mid/3": {
+    "start": 108,
+    "next_head": 136
+  },
+  "dizionarioitalia00calo/ordinary-mid/4": {
+    "start": 136,
+    "next_head": 137
+  },
+  "dizionarioitalia00calo/ordinary-late/1": {
+    "start": 22,
+    "next_head": 24
+  },
+  "dizionarioitalia00calo/ordinary-late/2": {
+    "start": 24,
+    "next_head": 25
+  },
+  "dizionarioitalia00calo/ordinary-late/3": {
+    "start": 93,
+    "next_head": 95
+  },
+  "dizionarioitalia00calo/ordinary-late/4": {
+    "start": 95,
+    "next_head": 99
+  },
+  "dizionarioitalia00calo/column-boundary/1": {
+    "start": 32,
+    "next_head": 45
+  },
+  "dizionarioitalia00calo/column-boundary/2": {
+    "start": 45,
+    "next_head": 95
+  },
+  "dizionarioitalia00calo/column-boundary/3": {
+    "start": 95,
+    "next_head": 102
+  },
+  "dizionarioitalia00calo/column-boundary/4": {
+    "start": 102,
+    "next_head": 125
+  },
+  "dizionarioitalia00calo/page-boundary/1": {
+    "start": 123,
+    "next_head": 138
+  },
+  "dizionarioitalia00calo/page-boundary/2": {
+    "start": 138,
+    "next_head": 4
+  },
+  "dizionarioitalia00calo/page-boundary/3": {
+    "start": 4,
+    "next_head": 6
+  },
+  "dizionarioitalia00calo/page-boundary/4": {
+    "start": 6,
+    "next_head": 9
+  }
+}
