@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-15",
+  "source_artifact": 16740362113,
+  "lexicon_artifact": 16675387521,
+  "benchmark_artifact": 16686490399,
+  "baseline_reproduced": true,
+  "queries": 198,
+  "typed_queries": 158,
+  "poly_unmodified": 40,
+  "pilot_n": 10,
+  "baseline": {
+    "f1": 0.4992857142857143,
+    "mrr": 0.925,
+    "compatible": 461,
+    "incompatible": 101,
+    "unknown": 216
+  },
+  "strict_rejected": {
+    "f1": 0.47428571428571425,
+    "mrr": 1,
+    "compatible": 701,
+    "incompatible": 3,
+    "unknown": 74
+  },
+  "conservative": {
+    "f1": 0.4992857142857143,
+    "mrr": 1,
+    "compatible": 492,
+    "incompatible": 3,
+    "unknown": 283
+  },
+  "holdout_pos": {
+    "queries": 53,
+    "incompatible_before": 36,
+    "incompatible_after": 2,
+    "unknown_before": 77,
+    "unknown_after": 99
+  },
+  "limitations": [
+    "POS group supplied by frozen benchmark, not inferred",
+    "B088 POS and morphological evidence only",
+    "lemma-level possible category, not sense-level proof",
+    "pilot reused, not independently validated"
+  ],
+  "roadmap": {
+    "B143": "audit contamination, reversible cleanup on staging copy, report false-positive review",
+    "B144": "missing morphology diagnostics incl. discipulis; evidence-based fixes and regression",
+    "B145": "independent Olivetti/Hoepli reference sample and blind translation campaign, actual counts, no fabricated scores",
+    "B146": "validate holdout, rights, packaging, offline tests and release gate; no public deployment without approval"
+  },
+  "release_allowed": false
+}
