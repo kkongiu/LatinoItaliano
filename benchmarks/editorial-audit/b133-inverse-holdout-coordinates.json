@@ -1,0 +1,56 @@
+{
+  "edition": "dizionarioitalia00calo",
+  "columns": [
+    {
+      "page": 121,
+      "column": "L",
+      "printed_column": 219,
+      "carry_in": true,
+      "last_unclosed_in_column": true,
+      "numbered_start_indexes": [],
+      "centers_px": [
+        304,
+        623,
+        806,
+        898
+      ],
+      "dimensions": [
+        2094,
+        3470
+      ],
+      "scan_sha256": "5b304a748d3bb3b9b79bbef1fb2a12dac6e034fc767ecfffedfa25913eb5e301"
+    },
+    {
+      "page": 651,
+      "column": "L",
+      "printed_column": 1279,
+      "carry_in": true,
+      "last_unclosed_in_column": true,
+      "numbered_start_indexes": [
+        4,
+        5
+      ],
+      "centers_px": [
+        616,
+        900,
+        995,
+        1090,
+        1186,
+        1380,
+        2308,
+        2406,
+        2964
+      ],
+      "dimensions": [
+        2047,
+        3462
+      ],
+      "scan_sha256": "51970250a092b796523ac3b0ba2164ccfcb24eef6d48969d73accf0b26d9825e"
+    }
+  ],
+  "excluded": {
+    "381": "truncated scan transfer; not scored"
+  },
+  "match": "one-to-one within 0.006 normalized page height after orthographically blind image/line alignment; last outgoing boundary not scored",
+  "private_scan_first_sha256": "2b933a02f97d4cdb79d0e77c01f6bd9054d597353e7d96e57c2a3fae9d30fef2"
+}
