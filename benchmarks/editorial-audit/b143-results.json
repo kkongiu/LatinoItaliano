@@ -1,0 +1,25 @@
+{
+  "baseline": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+  "controls": {
+    "flagged_outside_quarantine": {
+      "clear_contamination": 20
+    },
+    "without_length_flag": {
+      "plausible_not_validated": 7,
+      "uncertain": 3
+    }
+  },
+  "integrity": true,
+  "judgments_sha256": "b7fef0037563fcb180bcf8fb38ba7cf8304be36ea120c2ff35a2298207627d9d",
+  "literal_marker": {
+    "entries": 3093,
+    "outputs": 2907,
+    "outside_prior_isolation": 4339,
+    "rows": 4344
+  },
+  "new_reviewed_rows_trial_only": 20,
+  "panel_sha256": "832d3fd96d5e2282a52dd848a9655487f160ab70c07fdc20b5a8214e17e01c0f",
+  "release_allowed": false,
+  "restored_tables_equal": 54,
+  "rows_isolated_and_restored": 1016
+}
