@@ -1,0 +1,62 @@
+{
+  "dizionarioitalia00calo/ordinary-mid/1": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-mid/2": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-mid/3": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-mid/4": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-mid/1": {
+    "evidence": "author_reference",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-mid/2": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-mid/3": {
+    "evidence": "author_reference",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-mid/4": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-mid/1": {
+    "evidence": "author_reference",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-mid/2": {
+    "evidence": "author_reference",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-mid/3": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-mid/4": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  }
+}
