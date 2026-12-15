@@ -1,0 +1,75 @@
+{
+  "edition": "dizionarioitalia00calo",
+  "columns": [
+    {
+      "page": 195,
+      "column": "L",
+      "printed_column": 367,
+      "centers_px": [
+        177,
+        269,
+        362,
+        501,
+        548,
+        658,
+        843,
+        1420,
+        1465,
+        1698,
+        1833,
+        3122
+      ],
+      "numbered_start_indexes": [],
+      "dimensions": [
+        2034,
+        3477
+      ],
+      "scan_sha256": "e0792a051bba19a186f58c44d72740ca04428a75a131455b022c1dfc0db8c081"
+    },
+    {
+      "page": 195,
+      "column": "R",
+      "printed_column": 368,
+      "centers_px": [
+        271,
+        548,
+        779,
+        1423,
+        1698,
+        2156,
+        2431,
+        2571,
+        2614,
+        2661,
+        2750
+      ],
+      "numbered_start_indexes": [
+        4,
+        5
+      ],
+      "dimensions": [
+        2034,
+        3477
+      ],
+      "scan_sha256": "e0792a051bba19a186f58c44d72740ca04428a75a131455b022c1dfc0db8c081"
+    },
+    {
+      "page": 461,
+      "column": "L",
+      "printed_column": 899,
+      "centers_px": [
+        2602,
+        2649,
+        2739,
+        3012
+      ],
+      "numbered_start_indexes": [],
+      "dimensions": [
+        2041,
+        3462
+      ],
+      "scan_sha256": "3ac7073de61a4fb73c979382d498153c5a0e4e1c8346cee35403dee5939639f5"
+    }
+  ],
+  "scoring": "Within-column complete spans only; scan-first labels; 195 both columns, 461 left column independently labeled before OCR."
+}
