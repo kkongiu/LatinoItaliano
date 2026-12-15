@@ -1,0 +1,9 @@
+# B133 — Complete scan-aligned semantic panel
+
+15 December 2026. Finished the 24 ordinary-late and column-boundary entries against the frozen, image-first scan spans. The main meaning, a diagnostic translation, or an explicit cross-reference was readable in all 24, including 23 whose automatically proposed span was not exact. Across all three semantic panels: **60/60 readable when cut at the scan-defined boundaries**, including **52/52** failures of automatic span detection. The frozen upstream baseline is unchanged: exact head 35/60; automatic start 14/60, end 15/60, full span 8/60. These metrics use different tests and denominators must not be added.
+
+Evidence categories record at least one usable item, not completeness: 25 cited examples, 10 author references without a counted example, 14 uncited constructions or usage items, 11 not applicable. Four visible header incursions in total, of which two in these final panels at column changes. These were incidental observations, not a systematic estimate of header error. Three selected entries continued across columns; readable main content does not mean every secondary sense, author, or locution was transcribed correctly.
+
+Replayed the aggregate twice, byte-identical; 11 existing regression tests passed locally. This is diagnostic work by the same reviewer, not independent editorial certification. Only categorical labels, the reducer and aggregate counts are committed. No source text, OCR, facsimile, database change, data promotion, or deployment.
+
+Next: keep these 60 entries out of development. The baseline already groups lines by column; simply sorting by columns again is not a new experiment. Use different scans first to isolate running header intrusion and direction-specific headword cues separately, then freeze an extractor candidate before comparison. Boundary improvement alone does not clear L06 or rights checks.

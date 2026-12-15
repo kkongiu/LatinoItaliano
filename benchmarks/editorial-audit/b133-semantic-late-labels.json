@@ -1,0 +1,122 @@
+{
+  "dizionariolatino00calouoft/ordinary-late/1": {
+    "meaning": "readable",
+    "evidence": "author_reference",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/ordinary-late/2": {
+    "meaning": "readable",
+    "evidence": "not_applicable",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/ordinary-late/3": {
+    "meaning": "readable",
+    "evidence": "not_applicable",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/ordinary-late/4": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino02geor/ordinary-late/1": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino02geor/ordinary-late/2": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino02geor/ordinary-late/3": {
+    "meaning": "readable",
+    "evidence": "author_reference",
+    "incursion": false
+  },
+  "dizionariolatino02geor/ordinary-late/4": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/ordinary-late/1": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/ordinary-late/2": {
+    "meaning": "readable",
+    "evidence": "not_applicable",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/ordinary-late/3": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/ordinary-late/4": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/column-boundary/1": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/column-boundary/2": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/column-boundary/3": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino00calouoft/column-boundary/4": {
+    "meaning": "readable",
+    "evidence": "author_reference",
+    "incursion": false
+  },
+  "dizionariolatino02geor/column-boundary/1": {
+    "meaning": "readable",
+    "evidence": "author_reference",
+    "incursion": false
+  },
+  "dizionariolatino02geor/column-boundary/2": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": true
+  },
+  "dizionariolatino02geor/column-boundary/3": {
+    "meaning": "readable",
+    "evidence": "cited_example",
+    "incursion": false
+  },
+  "dizionariolatino02geor/column-boundary/4": {
+    "meaning": "readable",
+    "evidence": "author_reference",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/column-boundary/1": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/column-boundary/2": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": true
+  },
+  "dizionarioitalia00calo/column-boundary/3": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  },
+  "dizionarioitalia00calo/column-boundary/4": {
+    "meaning": "readable",
+    "evidence": "usage_only",
+    "incursion": false
+  }
+}
