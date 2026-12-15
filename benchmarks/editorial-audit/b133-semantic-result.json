@@ -1,0 +1,69 @@
+{
+  "method": "b133-first-semantic-panel-v1",
+  "panels": {
+    "all": {
+      "n": 24,
+      "meaning_readable": 24,
+      "evidence_cited_example": 12,
+      "visible_incursion": 2,
+      "evidence_not_applicable": 6,
+      "evidence_author_reference": 1,
+      "evidence_usage_only": 5
+    },
+    "dizionariolatino00calouoft": {
+      "n": 8,
+      "meaning_readable": 8,
+      "evidence_cited_example": 7,
+      "visible_incursion": 1,
+      "evidence_not_applicable": 1
+    },
+    "ordinary-early": {
+      "n": 12,
+      "meaning_readable": 12,
+      "evidence_cited_example": 6,
+      "visible_incursion": 1,
+      "evidence_not_applicable": 2,
+      "evidence_author_reference": 1,
+      "evidence_usage_only": 3
+    },
+    "missed_span": {
+      "n": 22,
+      "meaning_readable": 22,
+      "evidence_cited_example": 11,
+      "visible_incursion": 2,
+      "evidence_author_reference": 1,
+      "evidence_not_applicable": 5,
+      "evidence_usage_only": 5
+    },
+    "exact_span": {
+      "n": 2,
+      "meaning_readable": 2,
+      "evidence_not_applicable": 1,
+      "visible_incursion": 0,
+      "evidence_cited_example": 1
+    },
+    "page-boundary": {
+      "n": 12,
+      "meaning_readable": 12,
+      "evidence_cited_example": 6,
+      "visible_incursion": 1,
+      "evidence_not_applicable": 4,
+      "evidence_usage_only": 2
+    },
+    "dizionariolatino02geor": {
+      "n": 8,
+      "meaning_readable": 8,
+      "evidence_cited_example": 5,
+      "visible_incursion": 0,
+      "evidence_author_reference": 1,
+      "evidence_not_applicable": 2
+    },
+    "dizionarioitalia00calo": {
+      "n": 8,
+      "meaning_readable": 8,
+      "evidence_usage_only": 5,
+      "visible_incursion": 1,
+      "evidence_not_applicable": 3
+    }
+  }
+}

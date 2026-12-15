@@ -1,0 +1,122 @@
+{
+  "dizionarioitalia00calo/ordinary-early/1": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-early/2": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-early/3": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/ordinary-early/4": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/page-boundary/1": {
+    "evidence": "usage_only",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/page-boundary/2": {
+    "evidence": "usage_only",
+    "incursion": true,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/page-boundary/3": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionarioitalia00calo/page-boundary/4": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-early/1": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-early/2": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-early/3": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/ordinary-early/4": {
+    "evidence": "cited_example",
+    "incursion": true,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/page-boundary/1": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/page-boundary/2": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/page-boundary/3": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino00calouoft/page-boundary/4": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-early/1": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-early/2": {
+    "evidence": "author_reference",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-early/3": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/ordinary-early/4": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/page-boundary/1": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/page-boundary/2": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/page-boundary/3": {
+    "evidence": "not_applicable",
+    "incursion": false,
+    "meaning": "readable"
+  },
+  "dizionariolatino02geor/page-boundary/4": {
+    "evidence": "cited_example",
+    "incursion": false,
+    "meaning": "readable"
+  }
+}
