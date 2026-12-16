@@ -1,0 +1,66 @@
+[
+  {
+    "query": "ponte",
+    "search": "ponte",
+    "expected": "pons",
+    "rank": 6,
+    "olivetti": "attested_in_entry",
+    "hoepli": "attested_in_reverse_entry"
+  },
+  {
+    "query": "isola",
+    "search": "isola",
+    "expected": "insula",
+    "rank": 2,
+    "olivetti": "attested_in_entry",
+    "hoepli": "forward_entry_only"
+  },
+  {
+    "query": "ago (da cucito)",
+    "search": "ago",
+    "expected": "acus",
+    "rank": 1,
+    "olivetti": "attested_in_entry",
+    "hoepli": "attested_in_reverse_entry"
+  },
+  {
+    "query": "accampamento",
+    "search": "accampamento",
+    "expected": "castra",
+    "rank": 1,
+    "olivetti": "attested_in_entry",
+    "hoepli": "forward_entry_only"
+  },
+  {
+    "query": "formica",
+    "search": "formica",
+    "expected": "formica",
+    "rank": 1,
+    "olivetti": "attested_in_entry",
+    "hoepli": "forward_entry_only"
+  },
+  {
+    "query": "nuotare",
+    "search": "nuotare",
+    "expected": "nato",
+    "rank": 2,
+    "olivetti": "attested_in_entry",
+    "hoepli": "not_verified"
+  },
+  {
+    "query": "cenere",
+    "search": "cenere",
+    "expected": "cinis",
+    "rank": 1,
+    "olivetti": "attested_in_entry",
+    "hoepli": "attested_in_reverse_entry"
+  },
+  {
+    "query": "nipote (figlio del figlio)",
+    "search": "nipote",
+    "expected": "nepos",
+    "rank": 3,
+    "olivetti": "attested_in_entry",
+    "hoepli": "attested_in_reverse_entry"
+  }
+]
