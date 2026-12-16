@@ -1,0 +1,121 @@
+{
+  "baseline": {
+    "sha256": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+    "quick_check": "ok",
+    "fk_check": "ok",
+    "holdout": {
+      "finestra": [
+        6,
+        true
+      ],
+      "cipolla": [
+        16,
+        true
+      ],
+      "pontefice": [
+        2,
+        true
+      ],
+      "tartaruga": [
+        8,
+        true
+      ],
+      "fabbro": [
+        9,
+        true
+      ],
+      "colomba": [
+        14,
+        true
+      ],
+      "nuvola": [
+        11,
+        true
+      ],
+      "sudore": [
+        21,
+        true
+      ]
+    },
+    "docs": [
+      [
+        "perseus-ls",
+        "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+        "pending",
+        51596,
+        101992,
+        223648,
+        0
+      ]
+    ],
+    "target_forms": []
+  },
+  "staging": {
+    "sha256": "d952cbf0d89a439c0891aa7e687e65c75557e975cce7a02fa485bbde2c15e8e6",
+    "quick_check": "ok",
+    "fk_check": "ok",
+    "holdout": {
+      "finestra": [
+        6,
+        true
+      ],
+      "cipolla": [
+        16,
+        true
+      ],
+      "pontefice": [
+        2,
+        true
+      ],
+      "tartaruga": [
+        8,
+        true
+      ],
+      "fabbro": [
+        9,
+        true
+      ],
+      "colomba": [
+        14,
+        true
+      ],
+      "nuvola": [
+        11,
+        true
+      ],
+      "sudore": [
+        21,
+        true
+      ]
+    },
+    "docs": [
+      [
+        "perseus-ls",
+        "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+        "pending",
+        51596,
+        101992,
+        223648,
+        4
+      ]
+    ],
+    "target_forms": [
+      [
+        "discipula",
+        "Ablativo plurale (candidato, da paradigma)"
+      ],
+      [
+        "discipula",
+        "Dativo plurale (candidato, da paradigma)"
+      ],
+      [
+        "discipulus",
+        "Ablativo plurale (candidato, da paradigma)"
+      ],
+      [
+        "discipulus",
+        "Dativo plurale (candidato, da paradigma)"
+      ]
+    ]
+  }
+}
