@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "status": "staging_candidates_only",
+  "source_artifact": 16675387521,
+  "benchmark_artifact": 16686490399,
+  "baseline_form_rows": 106265,
+  "added_form_rows": 96,
+  "distinct_surface_keys": 50,
+  "previously_unrecognized_surface_keys": 40,
+  "entries": [
+    "discipulus",
+    "discipula",
+    "magistra",
+    "matertera",
+    "cista",
+    "capsula",
+    "mulus",
+    "mula"
+  ],
+  "student": {
+    "n": 45,
+    "before_found": 44,
+    "after_found": 45,
+    "before_gloss": 44,
+    "after_gloss": 45,
+    "changed": "discipulis: 0 -> 2 candidates, discipulus and discipula; discipulus has Italian gloss"
+  },
+  "fixed_probes": {
+    "n": 17,
+    "before_found": 0,
+    "after_found": 17,
+    "before_gloss": 0,
+    "after_gloss": 15
+  },
+  "frozen_latin_queries": 100,
+  "lost_existing_candidates": 0,
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "reversible": true,
+  "limitations": [
+    "SQL retrieval not Flutter ranking or translation quality",
+    "manual regular noun paradigms only; no independent editorial validation",
+    "B143 staging based on B088, not B130 enriched release",
+    "discipula lacks Italian gloss; no fabricated gloss added"
+  ],
+  "release_allowed": false,
+  "next": "B145"
+}
