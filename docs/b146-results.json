@@ -6,7 +6,7 @@
   "branch": "experiment/b146-integration",
   "workflow_commit": "f84ca171513c12122619c1f887227ce70f31b71d",
   "workflow_run": 50021878705,
-  "workflow_status_at_check": "in_progress",
+  "workflow_status_at_check": "success",
   "reproduction": {
     "B143_report_identical": true,
     "B144_report_identical": true
@@ -23,7 +23,7 @@
     "B143_B144_reproduced": true,
     "integrity": true,
     "Flutter_repository_integration_committed": true,
-    "offline_browser_tests_verified": false,
+    "offline_browser_tests_verified": true,
     "B142_historical_ranking_integrated": false,
     "reference_queries_completed": 6,
     "reference_queries_target": 298,
@@ -35,5 +35,22 @@
   },
   "release_allowed": false,
   "public_version": "B130",
-  "note": "No historical index shipped. Staging derives from B088, not B130 POS enrichment. CI tests requested but not yet passed."
+  "note": "No historical index shipped. Staging derives from B088, not B130 POS enrichment. CI tests passed on isolated staging; no public deployment. Release verdict NO-GO.",
+  "workflow_job": 154197147503,
+  "workflow_report_artifact": {
+    "id": 17101365769,
+    "sha256": "382a7a4362bbc901d9fd54e7664d4cf62f4985d5bd39c0edd7a2ab366ae59971"
+  },
+  "offline_evidence": {
+    "chromium": [
+      "online",
+      "offline new page"
+    ],
+    "webkit": [
+      "online",
+      "offline new page"
+    ],
+    "physical_ipad_tested": false,
+    "full_browser_process_restart_verified": false
+  }
 }
