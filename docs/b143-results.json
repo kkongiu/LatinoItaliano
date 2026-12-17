@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "source_artifact": 16675387521,
+  "status": "staging_view_only_not_release",
+  "physical_rows_deleted": 0,
+  "baseline_rows": 229646,
+  "quarantined": 567,
+  "rules": {
+    "machine_ui": 141,
+    "technical_regulation": 426
+  },
+  "remaining_rows": 229079,
+  "affected_entries": 553,
+  "senses_without_it_after": 146,
+  "repetition_flags_before": 1488,
+  "repetitions_not_auto_corrected": true,
+  "distinct_flagged_texts": 93,
+  "restoration_digest_verified": true,
+  "baseline_rows_sha256": "929a1c962c92207f4ab54b1fb152aaea056775fde7b443eda3201ceabbf510b0",
+  "checks": {
+    "quick_check": "ok",
+    "foreign_key_violations": 0
+  },
+  "examples": {
+    "laboro": {
+      "quarantined": 1,
+      "remaining": 26
+    },
+    "saepe": {
+      "quarantined": 3,
+      "remaining": 13
+    }
+  },
+  "limitations": [
+    "B088 integral source artifact, not enriched B130 release",
+    "view not yet wired to app",
+    "contextual review of examples, no independent false-positive sample yet",
+    "146 senses need replacement glosses",
+    "initial physical deletion correctly rejected by FK, switched to view"
+  ],
+  "next": "B144 morphology",
+  "release_allowed": false
+}
