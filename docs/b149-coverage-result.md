@@ -1,0 +1,4 @@
+# B149 — Italy-to-Latin retrieval audit
+B149 commit `9721d058de0034b34c71bc128cf92e57d30174df`, GitHub Actions run 50116873367, reports-only artifact 17147020160. ZIP SHA-256 `37019ba83fb6acebfa5af4cd7a6eb81a5e24b3e62f3bd85132a8fb6d69db34ea`, verified.
+Actual offline Flutter B147 staging, 35 diagnostic queries: 22 expected headwords in top five by default; 5 expected headwords ranked lower; 4 retrieved in broad mode only; 4 not retrieved by either search although a target headword with Italian glosses existed. References are indicative headwords, not exhaustive senses. No missing exact target headword in this sample.
+Broad recovered fischiare (2nd), rabbrividire (3rd), congelare (4th) and seminare (21st); mestiere remained unrecovered. Ponte (6th) and vedere (11th) are different ranking problems. No glosses, source extracts, or staged database redistributed. No release implications.
