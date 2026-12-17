@@ -108,7 +108,7 @@ class DictionaryRepository {
   SearchHit hit(Map<String,Object?> r,int tier,{int distance=0,List<String> analyses=const [],bool segmented=false}) =>
     SearchHit(id:r['id'] as int,lemma:r['lemma'] as String,pos:r['pos'] as String,
       paradigm:r['paradigm'] as String? ?? '',tier:tier,distance:distance,analyses:analyses,segmented:segmented);
-  Future<List<SearchHit>> search(String input,{bool reverse=false,bool savedOnly=false,bool reverseBroad=false}) async {
+  Future<List<SearchHit>> search(String input,{bool reverse=false,bool savedOnly=false,bool reverseBroad=false,bool experimentalReverseRank=false}) async {
     final k=latinKey(input);
     if(savedOnly) {
       final ids=(await prefs.query('bookmark')).map((r)=>r['entry_id'] as int).toList();
@@ -128,7 +128,7 @@ class DictionaryRepository {
         final h=hit(r,tier,analyses:[r['matched_text'] as String]);
         if(!best.containsKey(h.id)||h.tier<best[h.id]!.tier)best[h.id]=h;
       }
-      return rankHits(best.values);
+      return experimentalReverseRank ? rankItalianExperiment(q,best.values) : rankHits(best.values);
     }
     final direct=await db.query('entry',where:'search_key=?',whereArgs:[k]);
     final form=await _visibleQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id

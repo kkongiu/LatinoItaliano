@@ -1,0 +1,263 @@
+[
+  {
+    "query": "affrettarsi",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "festino",
+      "propero"
+    ]
+  },
+  {
+    "query": "allontanarsi",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "discedo",
+      "abeo"
+    ]
+  },
+  {
+    "query": "ricordare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "memini",
+      "recordor"
+    ]
+  },
+  {
+    "query": "dimenticare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "obliviscor"
+    ]
+  },
+  {
+    "query": "cucire",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "suo"
+    ]
+  },
+  {
+    "query": "fischiare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "sibilo"
+    ]
+  },
+  {
+    "query": "calpestare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "calco",
+      "conculco"
+    ]
+  },
+  {
+    "query": "rabbrividire",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "horreo"
+    ]
+  },
+  {
+    "query": "sussurrare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "susurro"
+    ]
+  },
+  {
+    "query": "rovesciare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "everto",
+      "subverto"
+    ]
+  },
+  {
+    "query": "acconsentire",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "assentior",
+      "assentio"
+    ]
+  },
+  {
+    "query": "scavare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "fodio",
+      "effodio"
+    ]
+  },
+  {
+    "query": "seminare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "sero"
+    ]
+  },
+  {
+    "query": "trascinare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "traho",
+      "pertraho"
+    ]
+  },
+  {
+    "query": "salutare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "saluto"
+    ]
+  },
+  {
+    "query": "frequentare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "frequento"
+    ]
+  },
+  {
+    "query": "congelare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "congelo"
+    ]
+  },
+  {
+    "query": "fuggire",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "fugio"
+    ]
+  },
+  {
+    "query": "abbaiare",
+    "group": "verb",
+    "reverse": true,
+    "targets": [
+      "latro"
+    ]
+  },
+  {
+    "query": "tregua",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "indutiae"
+    ]
+  },
+  {
+    "query": "ghirlanda",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "corona"
+    ]
+  },
+  {
+    "query": "paglia",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "stramen",
+      "palea"
+    ]
+  },
+  {
+    "query": "martello",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "malleus"
+    ]
+  },
+  {
+    "query": "naufragio",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "naufragium"
+    ]
+  },
+  {
+    "query": "argine",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "agger"
+    ]
+  },
+  {
+    "query": "gomito",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "cubitus",
+      "cubitum"
+    ]
+  },
+  {
+    "query": "coltello",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "culter"
+    ]
+  },
+  {
+    "query": "altare",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "ara",
+      "altare"
+    ]
+  },
+  {
+    "query": "carcere",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "carcer"
+    ]
+  },
+  {
+    "query": "mestiere",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "ars",
+      "officium"
+    ]
+  },
+  {
+    "query": "bicchiere",
+    "group": "noun",
+    "reverse": true,
+    "targets": [
+      "poculum",
+      "calix"
+    ]
+  }
+]

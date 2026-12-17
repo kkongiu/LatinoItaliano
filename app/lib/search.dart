@@ -71,3 +71,15 @@ int? italianMatchTier(String query,String text) {
   }
   return 2;
 }
+
+/// B148 diagnostic: only break ties within each existing relevance tier.
+List<SearchHit> rankItalianExperiment(String query, Iterable<SearchHit> hits) {
+  final ranked=rankHits(hits);
+  final infinitive=RegExp(r'^[a-zàèéìòóù]{2,}(?:are|ere|ire|arsi|ersi|irsi)$');
+  if(!infinitive.hasMatch(query.trim().toLowerCase()))return ranked;
+  bool verb(SearchHit h)=>RegExp(r'^verb(?:o|um)?(?:$|[ .,(])',
+    caseSensitive:false).hasMatch(h.pos.trim());
+  final exact=ranked.where((h)=>h.tier==0&&verb(h)).toList();
+  if(exact.isEmpty)return ranked;
+  return [...exact,...ranked.where((h)=>!(h.tier==0&&verb(h)))];
+}
