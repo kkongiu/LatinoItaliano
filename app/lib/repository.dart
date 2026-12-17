@@ -8,11 +8,24 @@ class DictionaryRepository {
   final Database db;
   final Database prefs;
   DictionaryRepository(this.db,this.prefs);
+  // B146: only use the filtered view when installed; older assets remain supported.
+  // The chosen identifier is internal and never built from user input.
+  Future<bool>? _hasQuarantineView;
+  Future<bool> get hasQuarantineView => _hasQuarantineView ??= db.rawQuery(
+    "SELECT name FROM sqlite_master WHERE type='view' AND name='b143_visible_sense_text'"
+  ).then((rows)=>rows.isNotEmpty);
+  Future<List<Map<String,Object?>>> _visibleQuery(String sql,[List<Object?>? args]) async {
+    final table = RegExp(r'\bsense_text\b');
+    if(table.hasMatch(sql) && await hasQuarantineView) {
+      sql=sql.replaceAll(table,'b143_visible_sense_text');
+    }
+    return db.rawQuery(sql,args);
+  }
   Future<bool>? _expanded;
-  Future<bool> get expanded => _expanded ??= db.rawQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'").then((rows)=>rows.isNotEmpty);
+  Future<bool> get expanded => _expanded ??= _visibleQuery("SELECT name FROM sqlite_master WHERE type='view' AND name='app_morphology_lookup'").then((rows)=>rows.isNotEmpty);
   Future<Map<String,int>>? _statistics;
   Future<Map<String,String>> dictionaryInfo() async => {for(final r in await db.query('build_metadata')) r['key'] as String:r['value'].toString()};
-  static const appRelease='V4 beta · B129';
+  static const appRelease='V4 experimental · B146';
   static const dataRelease='B088 · 2026-12-13';
   String morphLabel(Map<String,Object?> row) {
     const labels={'VerbForm':'Forma','Mood':'Modo','Tense':'Tempo','Aspect':'Aspetto','Voice':'Voce','Person':'Persona','Number':'Numero','Case':'Caso','Gender':'Genere','Degree':'Grado','Fin':'finita','Inf':'infinito','Part':'participio','Ger':'gerundio','Gdv':'gerundivo','Sup':'supino','Ind':'indicativo','Sub':'congiuntivo','Imp':'imperativo','Pres':'presente','Past':'passato','Fut':'futuro','Pqp':'piuccheperfetto','Perf':'perfetto','Act':'attiva','Pass':'passiva','Sing':'singolare','Plur':'plurale','Nom':'nominativo','Gen':'genitivo','Dat':'dativo','Acc':'accusativo','Abl':'ablativo','Voc':'vocativo','Loc':'locativo','Masc':'maschile','Fem':'femminile','Neut':'neutro'};
@@ -106,7 +119,7 @@ class DictionaryRepository {
     if(k.isEmpty || k.length>64)return [];
     if(reverse) {
       final q=input.trim().toLowerCase();
-      final rows=await db.rawQuery('''SELECT e.*,t.text AS matched_text FROM entry e JOIN sense s ON s.entry_id=e.id
+      final rows=await _visibleQuery('''SELECT e.*,t.text AS matched_text FROM entry e JOIN sense s ON s.entry_id=e.id
         JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it' AND instr(lower(t.text),?)>0''',[q]);
       final best=<int,SearchHit>{};
       for(final r in rows){
@@ -118,10 +131,10 @@ class DictionaryRepository {
       return rankHits(best.values);
     }
     final direct=await db.query('entry',where:'search_key=?',whereArgs:[k]);
-    final form=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
+    final form=await _visibleQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
       WHERE f.search_key=? ORDER BY f.id''',[k]);
     final hasMorph=await expanded;
-    final extra=hasMorph?await db.rawQuery('''SELECT e.*, f.ud,f.analysis_code FROM app_morphology_lookup f JOIN entry e ON e.id=f.entry_id WHERE f.search_key=?''',[k]):<Map<String,Object?>>[];
+    final extra=hasMorph?await _visibleQuery('''SELECT e.*, f.ud,f.analysis_code FROM app_morphology_lookup f JOIN entry e ON e.id=f.entry_id WHERE f.search_key=?''',[k]):<Map<String,Object?>>[];
     final ids=<int,Map<String,Object?>>{};
     final analyses=<int,List<String>>{};
     for(final r in [...direct,...form,...extra]){ids[r['id'] as int]=r;}
@@ -134,7 +147,7 @@ class DictionaryRepository {
     // Keep source identities, all homonyms and original analyses independently accessible.
     if(hasMorph&&extra.isNotEmpty){
       final paradigmIds=extra.map((r)=>r['id'] as int).toSet().toList();
-      final links=await db.rawQuery('''SELECT e.*,l.paradigm_id FROM app_morphology_link l
+      final links=await _visibleQuery('''SELECT e.*,l.paradigm_id FROM app_morphology_link l
         JOIN entry e ON e.id=l.entry_id WHERE l.paradigm_id IN ('''+paradigmIds.map((_)=>'?').join(',')+''')
         AND EXISTS(SELECT 1 FROM sense s JOIN sense_text t ON t.sense_id=s.id
           WHERE s.entry_id=e.id AND t.lang='it' AND length(trim(t.text))>0)''',paradigmIds);
@@ -155,7 +168,7 @@ class DictionaryRepository {
     final keys=ids.keys.toList();
     for(var i=0;i<keys.length;i+=400){
       final batch=keys.skip(i).take(400).toList();
-      final rows=await db.rawQuery("""SELECT s.entry_id, MAX(CASE WHEN t.review_status='reviewed' THEN 1 ELSE 0 END) AS reviewed
+      final rows=await _visibleQuery("""SELECT s.entry_id, MAX(CASE WHEN t.review_status='reviewed' THEN 1 ELSE 0 END) AS reviewed
         FROM sense s JOIN sense_text t ON t.sense_id=s.id WHERE t.lang='it' AND length(trim(t.text))>0
         AND s.entry_id IN ("""+batch.map((_)=>'?').join(',')+""") GROUP BY s.entry_id""",batch);
       for(final r in rows){translated.add(r['entry_id'] as int);if(r['reviewed']==1)reviewed.add(r['entry_id'] as int);}
@@ -164,7 +177,7 @@ class DictionaryRepository {
       distance:reviewed.contains(x.key)?0:translated.contains(x.key)?1:2, analyses:analyses[x.key]??[])).toList();
     if(result.isEmpty){
       for(final part in encliticCandidates(k).entries){
-        final rows=await db.rawQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
+        final rows=await _visibleQuery('''SELECT e.*, f.analysis_it FROM form f JOIN entry e ON e.id=f.entry_id
           WHERE f.search_key=? UNION ALL SELECT e.*, NULL AS analysis_it FROM entry e WHERE e.search_key=?''',[part.key,part.key]);
         for(final row in rows){
           final id=row['id'] as int;
@@ -192,11 +205,11 @@ class DictionaryRepository {
     }
     return rankHits(result);
   }
-  Future<List<Map<String,Object?>>> senses(int id) => db.rawQuery('''SELECT s.id,s.sort_order,t.text,
+  Future<List<Map<String,Object?>>> senses(int id) => _visibleQuery('''SELECT s.id,s.sort_order,t.text,
       x.latin_text,x.italian_text FROM sense s JOIN sense_text t ON t.sense_id=s.id
       LEFT JOIN example_draft x ON x.sense_id=s.id
       WHERE s.entry_id=? AND t.lang='it' ORDER BY s.sort_order''',[id]);
-  Future<List<Map<String,Object?>>> suggestions(int id,String profile) => db.rawQuery('''
+  Future<List<Map<String,Object?>>> suggestions(int id,String profile) => _visibleQuery('''
       SELECT s.id,s.sort_order,t.text,g.label_it,g.explanation_it,p.priority
       FROM sense s JOIN sense_text t ON t.sense_id=s.id
       JOIN sense_topic st ON st.sense_id=s.id JOIN grammar_topic g ON g.id=st.topic_id
@@ -204,16 +217,16 @@ class DictionaryRepository {
       WHERE s.entry_id=? AND p.profile_id=? AND t.lang='it'
       ORDER BY p.priority DESC,s.sort_order''',[id,profile]);
 
-  Future<List<Map<String,Object?>>> annotations(int id) => db.rawQuery('''SELECT s.sort_order,n.note,n.decision
+  Future<List<Map<String,Object?>>> annotations(int id) => _visibleQuery('''SELECT s.sort_order,n.note,n.decision
       FROM demo_editorial_note n JOIN sense s ON s.id=n.sense_id WHERE s.entry_id=? ORDER BY s.sort_order''',[id]);
-  Future<List<Map<String,Object?>>> classicalExamples(int id) => db.rawQuery('''SELECT s.sort_order,x.author,x.work,x.locus,x.latin,x.italian,x.status
+  Future<List<Map<String,Object?>>> classicalExamples(int id) => _visibleQuery('''SELECT s.sort_order,x.author,x.work,x.locus,x.latin,x.italian,x.status
       FROM classical_example x JOIN sense s ON s.id=x.sense_id WHERE s.entry_id=? ORDER BY s.sort_order,x.author,x.locus''',[id]);
-  Future<List<Map<String,Object?>>> locutions(int id) => db.rawQuery('''SELECT s.sort_order,l.latin,l.italian,l.note
+  Future<List<Map<String,Object?>>> locutions(int id) => _visibleQuery('''SELECT s.sort_order,l.latin,l.italian,l.note
       FROM demo_locution l JOIN sense s ON s.id=l.sense_id WHERE s.entry_id=? ORDER BY s.sort_order,l.latin''',[id]);
   Future<List<Map<String,Object?>>> contextSuggestions(int id,String context) async {
     final words=RegExp(r'[A-Za-zÀ-ž]+').allMatches(context).map((m)=>latinKey(m.group(0)!)).toSet();
     if(words.isEmpty)return [];
-    final rows=await db.rawQuery('''SELECT s.id,s.sort_order,t.text,c.cue FROM demo_context_cue c
+    final rows=await _visibleQuery('''SELECT s.id,s.sort_order,t.text,c.cue FROM demo_context_cue c
       JOIN sense s ON s.id=c.sense_id JOIN sense_text t ON t.sense_id=s.id
       WHERE s.entry_id=? AND t.lang='it' ORDER BY s.sort_order''',[id]);
     final scores=<int,int>{};final hits=<int,Map<String,Object?>>{};
@@ -226,14 +239,14 @@ class DictionaryRepository {
     });return out;
   }
   Future<List<Map<String,Object?>>> allForms(int id) async {
-    final rows=await db.rawQuery('SELECT surface,analysis_it,analysis_code FROM form WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
+    final rows=await _visibleQuery('SELECT surface,analysis_it,analysis_code FROM form WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
     if(!await expanded)return rows;
-    final extra=await db.rawQuery('SELECT surface,ud,analysis_code FROM app_morphology_lookup WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
+    final extra=await _visibleQuery('SELECT surface,ud,analysis_code FROM app_morphology_lookup WHERE entry_id=? ORDER BY surface,analysis_code',[id]);
     return [...rows,...extra.map((r)=>{...r,'analysis_it':morphLabel(r)})];
   }
   Future<List<SearchHit>> candidateEntries(int id) async {
     if(!await expanded)return [];
-    final rows=await db.rawQuery('SELECT e.* FROM app_morphology_link l JOIN entry e ON e.id=l.entry_id WHERE l.paradigm_id=? ORDER BY e.id',[id]);
+    final rows=await _visibleQuery('SELECT e.* FROM app_morphology_link l JOIN entry e ON e.id=l.entry_id WHERE l.paradigm_id=? ORDER BY e.id',[id]);
     return rows.map((r)=>hit(r,0)).toList();
   }
   /// Counts refer to the installed, immutable dictionary, not a remote service.
@@ -241,7 +254,7 @@ class DictionaryRepository {
     try{return await (_statistics ??= _computeStatistics());}catch(_){_statistics=null;rethrow;}
   }
   Future<Map<String,int>> _computeStatistics() async {
-    final row=(await db.rawQuery('''
+    final row=(await _visibleQuery('''
       SELECT
         (SELECT count(DISTINCT search_key) FROM entry) AS lemmi,
         (SELECT count(*) FROM entry) AS voci,
@@ -256,10 +269,10 @@ class DictionaryRepository {
     ''')).single;
     final result=row.map((k,v)=>MapEntry(k,(v as num).toInt()));
     if(await expanded){
-      final x=(await db.rawQuery('''SELECT (SELECT count(*) FROM morphology_form) AS analisi_acquisite,(SELECT count(*) FROM app_morphology_entry) AS paradigmi,(SELECT count(*) FROM (SELECT search_key FROM morphology_form UNION SELECT search_key FROM form)) AS forme''')).single;
+      final x=(await _visibleQuery('''SELECT (SELECT count(*) FROM morphology_form) AS analisi_acquisite,(SELECT count(*) FROM app_morphology_entry) AS paradigmi,(SELECT count(*) FROM (SELECT search_key FROM morphology_form UNION SELECT search_key FROM form)) AS forme''')).single;
       result['analisi_acquisite']=(x['analisi_acquisite'] as num).toInt();result['paradigmi']=(x['paradigmi'] as num).toInt();result['analisi']=result['analisi']!+result['analisi_acquisite']!;result['forme']=(x['forme'] as num).toInt();
     }
-    final coverage=(await db.rawQuery("""
+    final coverage=(await _visibleQuery("""
       WITH coverage AS (
         SELECT s.id, max(CASE WHEN t.lang='it' AND length(trim(t.text))>0 THEN 1 ELSE 0 END) AS translated,
           max(CASE WHEN t.lang='it' AND length(trim(t.text))>0 AND t.review_status='draft' THEN 1 ELSE 0 END) AS draft
@@ -274,7 +287,7 @@ class DictionaryRepository {
     return result;
   }
   Future<List<Map<String,Object?>>> grammarTopics()=>db.query('grammar_topic',orderBy:'id');
-  Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>db.rawQuery('''
+  Future<List<Map<String,Object?>>> formDetails(int id,String surface)=>_visibleQuery('''
       SELECT f.surface,f.analysis_it,g.label_it,g.explanation_it FROM form f
       LEFT JOIN form_topic ft ON ft.form_id=f.id
       LEFT JOIN grammar_topic g ON g.id=ft.topic_id
