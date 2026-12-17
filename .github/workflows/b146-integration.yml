@@ -1,0 +1,106 @@
+name: B146 staging integration and offline verification
+on:
+  push:
+    branches: ['experiment/b146-integration']
+    paths: ['.github/workflows/b146-integration.yml','app/**','pipeline/b143_audit.py','pipeline/b144_morphology.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: b146-staging-integration
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: b087-extended-pwa-test-package
+          run-id: 49111571985
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          name: b130-benchmark-results
+          run-id: 49136876879
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce B143 and B144 on a fresh isolated database
+        run: |
+          python -m py_compile pipeline/b143_audit.py pipeline/b144_morphology.py
+          python - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('evidence.zip','w') as z:
+              for n in ('student-lab-evidence.json','benchmark-results.json'):
+                  z.write('evidence/'+n,n)
+          PY
+          python pipeline/b143_audit.py --db original/assets/assets/learning-demo.sqlite --out staging143
+          python pipeline/b144_morphology.py --db staging143/staging.sqlite --benchmark evidence.zip --out staging144
+          python - <<'PY'
+          import json
+          a=json.load(open('staging143/report.json'));b=json.load(open('staging144/report.json'))
+          assert a['quarantined']==567 and a['restoration_digest_verified']
+          assert b['added_form_rows']==96 and b['student']['after_found']==45 and b['lost_existing_candidates']==0
+          PY
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - name: Test fallback on original demonstration schema
+        working-directory: build/flutter_app
+        run: |
+          flutter pub get
+          flutter test
+      - name: Test actual Flutter repository on integral B144 staging asset
+        run: |
+          cp staging144/staging.sqlite build/flutter_app/assets/learning-demo.sqlite
+          cd build/flutter_app
+          RUN_B146=1 flutter test test/b146_integration_test.dart
+          RUN_STUDENT_LAB=1 flutter test test/student_lab_test.dart
+          RUN_BENCHMARK=1 flutter test test/reverse_benchmark_test.dart
+          dart run sqflite_common_ffi_web:setup
+          flutter build web --release --base-href /LatinoItaliano/ --no-web-resources-cdn
+      - name: Assemble local offline test site
+        run: |
+          mkdir -p build/site/LatinoItaliano build/browser-tests
+          cp -a build/flutter_app/build/web/. build/site/LatinoItaliano/
+          cp original/LICENSE original/DATA_LICENSES.md original/THIRD_PARTY_NOTICES.md original/ATTRIBUTION.md original/CC-BY-NC-SA-4.0.txt build/site/LatinoItaliano/
+          python - <<'PY'
+          from pathlib import Path
+          site=Path('build/site/LatinoItaliano')
+          (site/'index.html').write_text(Path('app/web/index.html').read_text().replace('$FLUTTER_BASE_HREF','/LatinoItaliano/'))
+          PY
+          python app/finalize_pwa.py build/site/LatinoItaliano
+          cp app/pwa-smoke.cjs build/browser-tests/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Chromium and WebKit offline restart and integration checks
+        working-directory: build/browser-tests
+        run: |
+          npm install --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+          node pwa-smoke.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b146-test-reports-only
+          path: |
+            staging143/report.json
+            staging144/report.json
+            build/flutter_app/student-lab-evidence.json
+            build/flutter_app/benchmark-results.json
+          if-no-files-found: warn
