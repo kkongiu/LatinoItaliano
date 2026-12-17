@@ -1,0 +1,85 @@
+name: B149 reverse retrieval audit (no deploy)
+on:
+  push:
+    branches: ['experiment/b149-coverage-audit']
+    paths: ['.github/workflows/b149-coverage-audit.yml','app/**','pipeline/b143_audit.py','pipeline/b144_morphology.py','pipeline/b147_pos_integration.py','pipeline/b097_b102_pos.py','pipeline/b073_evidence.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: b149-coverage-audit
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: b087-extended-pwa-test-package
+          run-id: 49111571985
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: original
+      - uses: actions/download-artifact@v4
+        with:
+          name: b130-benchmark-results
+          run-id: 49136876879
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce B143 and B144 on a fresh isolated database
+        run: |
+          python -m py_compile pipeline/b143_audit.py pipeline/b144_morphology.py
+          python - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('evidence.zip','w') as z:
+              for n in ('student-lab-evidence.json','benchmark-results.json'):
+                  z.write('evidence/'+n,n)
+          PY
+          python pipeline/b143_audit.py --db original/assets/assets/learning-demo.sqlite --out staging143
+          python pipeline/b144_morphology.py --db staging143/staging.sqlite --benchmark evidence.zip --out staging144
+          python - <<'PY'
+          import json
+          a=json.load(open('staging143/report.json'));b=json.load(open('staging144/report.json'))
+          assert a['quarantined']==567 and a['restoration_digest_verified']
+          assert b['added_form_rows']==96 and b['student']['after_found']==45 and b['lost_existing_candidates']==0
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: b120-pos-report
+          run-id: 49136876879
+          github-token: ${{ github.token }}
+          repository: kkongiu/LatinoItaliano
+          path: pos-baseline
+      - name: Recover original B130 evidence and restore grammatical classifications
+        run: |
+          python -m pip install rdflib==7.1.4
+          python -m py_compile pipeline/b147_pos_integration.py pipeline/b097_b102_pos.py pipeline/b073_evidence.py
+          python pipeline/b073_evidence.py --out build/b073
+          python pipeline/b147_pos_integration.py --db staging144/staging.sqlite --evidence build/b073 --baseline pos-baseline/pos-report.json --report build/b147-report.json --pos-report build/b147-pos-report.json
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.3'
+          cache: true
+      - run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+      - run: PLATFORMS=web bash app/bootstrap.sh
+      - name: Audit the actual offline Flutter lookup
+        run: |
+          cp staging144/staging.sqlite build/flutter_app/assets/learning-demo.sqlite
+          cd build/flutter_app
+          flutter pub get
+          RUN_B149=1 flutter test test/b149_coverage_test.dart
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b149-coverage-reports-only
+          path: build/flutter_app/b149-coverage.json
+          if-no-files-found: error
