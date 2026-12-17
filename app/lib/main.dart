@@ -43,6 +43,12 @@ Future<void> main(List<String> args) async {
         final morph=await repo.search('amabamus');
         if(!morph.any((h)=>h.analyses.any((a)=>a.startsWith('LatInfLexi'))))throw StateError('Extended morphology lookup failed');
       }
+      if(await repo.hasQuarantineView){
+        final h=(await repo.search('discipulis')).firstWhere((h)=>h.lemma=='discipulus'&&h.tier<=1);
+        if(!h.analyses.any((a)=>a.contains('dativo plurale'))||!(await repo.senses(h.id)).isNotEmpty)throw StateError('B146 morphology or gloss missing');
+        if((await repo.search('unit synonyms for matching user input',reverse:true,reverseBroad:true)).isNotEmpty)throw StateError('B146 quarantine leak');
+        if(storage.browserSmoke)debugPrint('PWA_B146_INTEGRATION_OK');
+      }
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_STATS_OK: '+stats.toString());
       if(storage.browserSmoke) debugPrint('PWA_SMOKE_OK');
     } finally {await repo.prefs.close();await repo.db.close();}
