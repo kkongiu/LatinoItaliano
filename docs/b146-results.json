@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "candidate": "B146",
+  "source_artifact": 16675387521,
+  "benchmark_artifact": 16686490399,
+  "branch": "experiment/b146-integration",
+  "workflow_commit": "f84ca171513c12122619c1f887227ce70f31b71d",
+  "workflow_run": 50021878705,
+  "workflow_status_at_check": "in_progress",
+  "reproduction": {
+    "B143_report_identical": true,
+    "B144_report_identical": true
+  },
+  "sqlite": {
+    "sha256": "cdefe3a5bb2bc3f773a49c48ebe050acb8226be76e89ae59b174ec724ab8cd4e",
+    "size_bytes": 250822656,
+    "quick_check": "ok",
+    "foreign_key_violations": 0,
+    "quarantined": 567,
+    "added_analyses": 96
+  },
+  "release_gates": {
+    "B143_B144_reproduced": true,
+    "integrity": true,
+    "Flutter_repository_integration_committed": true,
+    "offline_browser_tests_verified": false,
+    "B142_historical_ranking_integrated": false,
+    "reference_queries_completed": 6,
+    "reference_queries_target": 298,
+    "blind_translation_runs_completed": 0,
+    "blind_translation_runs_target": 42,
+    "historical_distribution_rights_verified": false,
+    "independent_editorial_validation": false,
+    "F1_target_met": false
+  },
+  "release_allowed": false,
+  "public_version": "B130",
+  "note": "No historical index shipped. Staging derives from B088, not B130 POS enrichment. CI tests requested but not yet passed."
+}
