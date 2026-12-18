@@ -1,0 +1,30 @@
+[
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "serverStopped": true,
+    "negativeFreshProfile": true,
+    "matchedSmokeStages": [
+      "PWA_SMOKE_OPEN",
+      "PWA_SMOKE_LOOKUP",
+      "PWA_SMOKE_PREFS",
+      "PWA_SMOKE_STATS_OK",
+      "PWA_SMOKE_OK"
+    ],
+    "preferenceRestored": true
+  },
+  {
+    "engine": "webkit",
+    "version": "26.5",
+    "serverStopped": true,
+    "negativeFreshProfile": true,
+    "matchedSmokeStages": [
+      "PWA_SMOKE_OPEN",
+      "PWA_SMOKE_LOOKUP",
+      "PWA_SMOKE_PREFS",
+      "PWA_SMOKE_STATS_OK",
+      "PWA_SMOKE_OK"
+    ],
+    "preferenceRestored": true
+  }
+]
