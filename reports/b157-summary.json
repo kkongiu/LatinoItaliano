@@ -1,0 +1,74 @@
+{
+  "before": 60510,
+  "after": 60532,
+  "new": 22,
+  "source_sha256": "d413b649315bafe10a6e2788897cda12dffc766b71dd2963719352e9db9bc974",
+  "db_sha256": "a395abda1e8cc0e8e28b2a466f6de108476d7c63361d982d9f90d8f7cf52e312",
+  "row_delta": {
+    "entry": [
+      22,
+      0
+    ],
+    "sense": [
+      22,
+      0
+    ],
+    "sense_text": [
+      22,
+      0
+    ]
+  },
+  "chromium": {
+    "online": 22,
+    "onlineReverse": 22,
+    "offline": 22,
+    "offlineReverse": 0
+  },
+  "browser": "145.0.7632.6",
+  "offline_reverse_tested": false,
+  "clean_profile_negative": true,
+  "webkit": [
+    {
+      "name": "small",
+      "files": 1,
+      "online": {
+        "keys": 0,
+        "errors": []
+      },
+      "error": "Error: page.goto: FetchEvent.respondWith received an error: TypeError: Load failed\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8798/index.html\", waiting until \"load\"\u001b[22m\n"
+    },
+    {
+      "name": "chunked",
+      "files": 8,
+      "online": {
+        "keys": 0,
+        "errors": []
+      },
+      "error": "Error: page.goto: FetchEvent.respondWith received an error: TypeError: Load failed\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8798/index.html\", waiting until \"load\"\u001b[22m\n"
+    },
+    {
+      "name": "whole",
+      "files": 1,
+      "online": {
+        "keys": 0,
+        "errors": []
+      },
+      "error": "Error: page.goto: FetchEvent.respondWith received an error: TypeError: Load failed\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8798/index.html\", waiting until \"load\"\u001b[22m\n"
+    }
+  ],
+  "chromium_cache_control": {
+    "name": "small",
+    "files": 1,
+    "online": {
+      "keys": 2,
+      "errors": []
+    },
+    "offline": {
+      "keys": 2,
+      "delivered": [
+        13
+      ]
+    }
+  },
+  "release": false
+}
