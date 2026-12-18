@@ -1,0 +1,38 @@
+{
+  "sqlite": {
+    "entries_before": 60510,
+    "entries_after": 60517,
+    "new_lookup_keys": 7,
+    "direct_sql": 7,
+    "reverse_exact_sql": 7,
+    "sha256": "3a3868d5c94120723d2c99bc1ecb6062e2fe852755b18798d6e1b5dcd21615eb",
+    "release": false
+  },
+  "ui": {
+    "engine": "chromium",
+    "version": "145.0.7632.6",
+    "serverStopped": true,
+    "negativeFreshProfile": true,
+    "lookup": {
+      "online": 7,
+      "onlineReverse": 5,
+      "offline": 7,
+      "reverseMissing": 2
+    },
+    "release": false
+  },
+  "cold_smoke": {
+    "engine": "chromium",
+    "version": "145.0.7632.6",
+    "serverStopped": true,
+    "negativeFreshProfile": true,
+    "matchedSmokeStages": [
+      "PWA_SMOKE_OPEN",
+      "PWA_SMOKE_LOOKUP",
+      "PWA_SMOKE_PREFS",
+      "PWA_SMOKE_STATS_OK",
+      "PWA_SMOKE_OK"
+    ],
+    "preferenceRestored": true
+  }
+}

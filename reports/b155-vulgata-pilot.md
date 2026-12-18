@@ -1,0 +1,17 @@
+# B155 · Nuove voci: micro-lotto di latino biblico
+
+Prova **locale, non pubblicabile**, distinta da B147 e da C32. B130 pubblica fissata dallo SHA-256 `681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d`; fonte LiLa esatta, revisione `1a1ee929e3bca85781582482b7c65ee86f62d568`, blob `985b670fc6bf5db43947998784088cb89487539f`, CC BY-SA 4.0, [documentazione e attribuzione](https://doi.org/10.5281/zenodo.4017229). La lista LiLa si usa come inventario, non come dizionario italiano. Nessun RDF allegato, nessun testo del curatore della digitalizzazione incorporato. Le glosse sono stesure italiane originali: i riferimenti puntuali alla Vulgata Clementina documentano dove è stato verificato l’uso, non costituiscono un corpus distribuito. `nazaræus` è la forma del passo citato, non un secondo lemma; `Maran Atha` è graficamente diviso nel passo. Mantenere questi due collegamenti in bozza fino a revisione linguistica; non inferire altri paradigmi, attribuzioni o sinonimi.
+
+B130: 60.510 righe, campione locale: 60.517. Sette chiavi assenti come lemmi, forme o alias, con controllo normalizzato delle varianti scritte nella corrispondente identità LiLa. Tutte le schede sono `draft`; nessuna marcatura `reviewed`. Lookup SQL diretto 7/7, riscontro inverso esatto sulle glosse 7/7; `quick_check` e FK verdi. Il conteggio non indica riclassificazioni o nuove forme; non conta doppioni LiLa come nuove voci. Nessun cambiamento ai dati già in B130. Il test non copre il latino generale né una collezione distribuita. Ripetere con:
+
+```sh
+python benchmarks/b155/stage_vulgata.py /path/to/verified-B130.sqlite /path/to/pinned-lemmaBank.ttl benchmarks/b155/vulgata.json /tmp/local-only-b155.sqlite
+```
+
+Per l’integrazione raccogliere revisione editoriale distinta e verificare attribuzioni e licenze del pacchetto completo; non sostituire il sito pubblico con il micro-lotto.
+
+### Prova dal punto di ingresso reale
+
+Mirror locale degli asset B130 con il solo SQLite sostituito. Chromium 145.0.7632.6 ha mostrato sette lemmi esatti, con la nuova glossa nella scheda, usando l'interfaccia di ricerca normale. La query diagnostica «esseri celesti a sei ali» non restituisce la voce in italiano→latino predefinito: trovare testo via SQL non equivale a trovare un traducente nell'app. Non segnare il gate inverso come superato. Lo smoke integrato dell'app ha riaperto il mirror in un nuovo processo con stesso profilo e server fermo; look-up base, statistiche e preferenza ripristinata; profilo vergine negativo. Non prova da solo che ogni nuova scheda sia stata aperta offline. WebKit/iPad non verificati per questo esatto database; B154 rimane aperta. Artefatti sottoposti al controllo pubblico: solo codice, report e risultati aggregati; schede e database di prova esclusi. Ulteriore riscontro della grafia di «nazarenus» al vocativo in [Marco 1,24](https://ebible.org/latVUC/MRK01.htm).
+
+La ripetizione del test UI con reset esplicito tra ricerche è completa: **7/7 nuove voci aperte online e 7/7 aperte dopo riavvio a freddo senza server**. Riscontri italiano→latino con query brevi: **5/7**; due non passano la ricerca inversa predefinita. Il controllo negativo con profilo nuovo offline non carica l'app. I due log dei test Chromium, UI e smoke, misurano cose distinte: il primo controlla le nuove schede; il secondo misura anche il ripristino delle preferenze. Non implica compatibilità WebKit né iPad.
