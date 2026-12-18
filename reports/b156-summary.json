@@ -1,0 +1,31 @@
+{
+  "stage": 156,
+  "entryRows": 60517,
+  "newLemmasVersusB155": 0,
+  "newDraftSenseHeads": 2,
+  "otherwiseUnchangedTables": 53,
+  "chromium": {
+    "version": "145.0.7632.6",
+    "baselineOnlineDirect": 7,
+    "baselineOnlineReverse": 5,
+    "onlineDirect": 7,
+    "onlineReverse": 7,
+    "offlineDirect": 7,
+    "offlineReverse": 7,
+    "coldReopen": true,
+    "negativeFreshProfile": true,
+    "preferencesRestored": true,
+    "cacheAssetCount": 49
+  },
+  "webkit": {
+    "onlineSmoke": true,
+    "cacheMatchDatabaseAfterReady": false,
+    "coldReopenPassed": false,
+    "realIPadTested": false,
+    "version": "26.0",
+    "workerControlled": true,
+    "cacheAssetCount": 0,
+    "coldError": "FetchEvent.respondWith Load failed"
+  },
+  "release": false
+}
