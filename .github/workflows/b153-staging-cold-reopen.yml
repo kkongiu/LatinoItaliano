@@ -114,8 +114,13 @@ jobs:
           set -euo pipefail
           npm install --no-audit --no-fund playwright@1.58.2
           npx playwright install --with-deps chromium webkit
-          node b153_cold_restart.cjs chromium ../site --staging | tee ../b153-chromium.json
-          node b153_cold_restart.cjs webkit ../site --staging | tee ../b153-webkit.json
+          failed=0
+          for engine in chromium webkit; do
+            node b153_cold_restart.cjs "$engine" ../site --staging \
+              2> "../b153-${engine}-diagnostics.txt" | tee "../b153-${engine}.json" || failed=1
+            cat "../b153-${engine}-diagnostics.txt"
+          done
+          test "$failed" -eq 0
           node -e "for (const n of ['chromium','webkit']) {const x=require('./../b153-'+n+'.json');if(x.engine!==n||!x.stagingIntegration||!x.preferenceRestored||!x.negativeFreshProfile||!x.serverStopped) throw Error(n);}"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -125,4 +130,5 @@ jobs:
             build/b153-provenance.json
             build/b153-chromium.json
             build/b153-webkit.json
+            build/b153-*-diagnostics.txt
           if-no-files-found: warn

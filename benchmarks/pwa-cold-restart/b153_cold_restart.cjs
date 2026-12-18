@@ -8,6 +8,24 @@ const {spawn}=require('node:child_process');
 const {once}=require('node:events');
 const {setTimeout:delay}=require('node:timers/promises');
 
+async function checkDatabaseCache(page,cacheName,asset,bytes,stage){
+  const state=await page.evaluate(async ({cacheName,asset})=>{
+    const names=await caches.keys();
+    const cache=names.includes(cacheName)?await caches.open(cacheName):null;
+    const match=cache?await cache.match(asset):undefined;
+    return {
+      names, controlled:!!navigator.serviceWorker.controller,
+      entries:cache?(await cache.keys()).length:0,
+      assetPresent:!!match, length:match?.headers.get('content-length')??null,
+      storage:navigator.storage?.estimate?await navigator.storage.estimate():null
+    };
+  },{cacheName,asset});
+  console.error(JSON.stringify({stage,expectedBytes:bytes,cacheName,...state}));
+  assert.ok(state.controlled,'no active worker: '+stage);
+  assert.ok(state.assetPresent,'no exact database entry in expected cache: '+stage);
+  assert.equal(Number(state.length),bytes,'cached database bytes do not match test asset: '+stage);
+}
+
 async function phase(page,site,integration,restarted=false){
   const messages=[];
   page.on('console',m=>{if(m.text().startsWith('PWA_'))messages.push(m.text().split(':')[0]);});
@@ -28,6 +46,8 @@ async function phase(page,site,integration,restarted=false){
   const integration=flag==='--staging';
   const root=path.resolve(rootArg),assetPath='assets/assets/learning-demo.sqlite';
   const bytes=fs.statSync(path.join(root,'LatinoItaliano',assetPath)).size;
+  const cacheName=fs.readFileSync(path.join(root,'LatinoItaliano','offline-sw.js'),'utf8').match(/^const CACHE = '(latinoitaliano-pwa-[0-9a-f]{20})';/m)?.[1];
+  assert.ok(cacheName,'generated offline cache identity missing');
   const bt=engine==='chromium'?chromium:webkit;
   const config={headless:true,viewport:{width:1250,height:950},...(engine==='chromium'&&process.env.CHROMIUM?{executablePath:process.env.CHROMIUM,args:['--no-sandbox']}:{})};
   const profile=fs.mkdtempSync(path.join(os.tmpdir(),'latin-b153-'));
@@ -47,8 +67,7 @@ async function phase(page,site,integration,restarted=false){
     const first=ctx.pages()[0]||await ctx.newPage();
     const online=await phase(first,site,integration);
     await first.waitForFunction(()=>navigator.serviceWorker.controller&&document.querySelector('#offline-status')?.dataset.ready==='true',{},{timeout:120000});
-    const cachedBytes=await first.evaluate(async u=>Number((await caches.match(u))?.headers.get('content-length')),asset);
-    assert.equal(cachedBytes,bytes,'cached database bytes do not match test asset');
+    await checkDatabaseCache(first,cacheName,asset,bytes,'online');
     const version=ctx.browser()?.version()??'not reported';
     await ctx.close();ctx=null;
     await stop();
@@ -61,7 +80,7 @@ async function phase(page,site,integration,restarted=false){
     const second=ctx.pages()[0]||await ctx.newPage();
     const offline=await phase(second,site,integration,true);
     assert.deepEqual(online,offline);
-    assert.ok(await second.evaluate(()=>!!navigator.serviceWorker.controller),'no active worker after reopen');
+    await checkDatabaseCache(second,cacheName,asset,bytes,'cold-offline');
     console.log(JSON.stringify({engine,version,serverStopped:true,negativeFreshProfile:true,databaseBytes:bytes,matchedSmokeStages:online,preferenceRestored:true,stagingIntegration:integration}));
   }finally{if(ctx)await ctx.close();if(empty)await empty.close();await stop();fs.rmSync(profile,{recursive:true,force:true});}
 })().catch(e=>{console.error(e);process.exit(1);});
