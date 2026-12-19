@@ -1,0 +1,7 @@
+# B165 — Scholastic entries online
+
+20 December 2026, Europe/Rome, 00:30 slot. Published to the [existing beta](https://latinoitaliano-beta.beigebeaver512.chatgpt.site), Sites version 3, source `63db8215cd4c62efd7d07d90a424508d7f984449`, deployment `appgdep_6b27152be6508191a32d4d6008d60bc2`. B130 GitHub Pages and main unchanged.
+
+Added the six editorial entries described in [B164](b164-scholastic-lot.md) to the existing public beta: 4,563 entries, including 35 additions over B070. All 4,557 prior entries are identical; no changes to the editorial forms, independent LatInfLexi assets or application JavaScript. The same six records are encoded in the beta source build recipe and in the published editorial JSON (SHA-256 `a3310edf79289d775ce658df09a62263f8e923426b700e11d94e69099b0464f9`). Source references appear on the cards and in the sources page. Both preview and public HTTPS checked in Chrome: 35 visible cards, quidditas, Italian transustanziazione → transubstantiatio, feudo → feodum, osanna → hosanna, amabamus → amābāmus. Sources page verified live; browser checks do not certify offline or real iPad behavior.
+
+The historical Perseus component and draft Italian glosses remain outside this beta. Next: package the authorized Latin–English historical lane independently, with explicit language, license/download and holdout checks, without publishing unreviewed Italian data or changing B130.
