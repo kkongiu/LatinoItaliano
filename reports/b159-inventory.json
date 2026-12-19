@@ -1,0 +1,90 @@
+{
+  "base_sha256": {
+    "live.sqlite": "681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d",
+    "b070.sqlite": "227537bf45f6016391866f24308a604459954781b6a28027a2224f5213f2f08c"
+  },
+  "source_git_blobs": {
+    "LICENSE": "c0338f7a5f59e3bbcbc6f144d164d4f61b32fc62",
+    "LatInfLexi-cells.csv": "22726719342ce866db6f5f2c447773eff56d65ed",
+    "LatInfLexi-forms.csv": "45f2105da5e157d14ab90f76f932d2271629a442",
+    "LatInfLexi-lexemes.csv": "0b0a019be79c60414630df6ea42bd4e0d8259acd"
+  },
+  "legacy_b070": {
+    "entry": {
+      "old": 4528,
+      "differences": [
+        0,
+        55982
+      ]
+    },
+    "sense": {
+      "old": 5998,
+      "differences": [
+        0,
+        101992
+      ]
+    },
+    "sense_text": {
+      "old": 5998,
+      "differences": [
+        0,
+        0
+      ]
+    },
+    "form": {
+      "old": 106265,
+      "differences": [
+        0,
+        0
+      ]
+    },
+    "form_review": {
+      "old": 106265,
+      "differences": [
+        0,
+        0
+      ]
+    },
+    "form_topic": {
+      "old": 106265,
+      "differences": [
+        0,
+        0
+      ]
+    },
+    "draft_identity": {
+      "old": 4528,
+      "differences": [
+        0,
+        0
+      ]
+    },
+    "editorial_sense_queue": {
+      "old": 5998,
+      "differences": [
+        0,
+        0
+      ]
+    }
+  },
+  "public_entry_partition": {
+    "original_b070": 4528,
+    "perseus_linked": 51596,
+    "latinflexi_synthetic_entries": 4386,
+    "unmatched_or_overlap": 0,
+    "latinflexi_app_keys_differ": 367
+  },
+  "standalone_morphology_exact_match": {
+    "morphology_lexeme": 4386,
+    "morphology_cell": 266,
+    "morphology_form": 765540
+  },
+  "lookup": {
+    "abaliēnō": 1,
+    "amabāmus": 1,
+    "fūerunt": 1,
+    "nonexistent": 0
+  },
+  "export_sha256": "ac707297ba9c1f8ad8fa9a0f6d317846f2762c1316daa167eb565303a3260686",
+  "export_bytes": 120291328
+}
