@@ -34,8 +34,8 @@ def digest(path):
         return file_digest(f, "sha256").hexdigest()
 
 
-def rank_key(row):
-    return sha256(f"{SEED}/{row['id']}".encode()).digest()
+def rank_key(row, seed=SEED):
+    return sha256(f"{seed}/{row['id']}".encode()).digest()
 
 
 def compact(text):
@@ -122,7 +122,7 @@ def source_context(xml, locators):
     return hit
 
 
-def choose(dbpath, xml, per_stratum):
+def choose(dbpath, xml, per_stratum, *, seed=SEED, excluded_entries=frozenset()):
     if digest(dbpath) != B130_SHA or digest(xml) != XML_SHA:
         raise ValueError("B162 takes the pinned B130 and authorized TEI snapshots")
     counts, population, signal_counts = Counter(), defaultdict(list), defaultdict(Counter)
@@ -156,7 +156,10 @@ def choose(dbpath, xml, per_stratum):
         raise ValueError(f"Unexpected population: {counts}")
     selected = {}
     for cohort, members in sorted(population.items()):
-        selected[cohort] = sorted(members, key=rank_key)[:per_stratum]
+        eligible = (r for r in members if r["locator"].split("/")[1] not in excluded_entries)
+        selected[cohort] = sorted(eligible, key=lambda r: rank_key(r, seed))[:per_stratum]
+        if len(selected[cohort]) != per_stratum:
+            raise ValueError(f"Too few eligible rows in {cohort}")
     locators = {row["locator"] for rows in selected.values() for row in rows}
     pairs = source_context(xml, locators)
     for rows in selected.values():
@@ -164,7 +167,7 @@ def choose(dbpath, xml, per_stratum):
             row.update(pairs[row["locator"]])
             row["matched_source_units"] = [u for u in row["units"]
                 if sha256(u.encode()).hexdigest() == row["source_hash"]]
-    return {"seed": SEED, "population": dict(counts), "signal_counts": {k: dict(v) for k, v in signal_counts.items()}, "rows": selected,
+    return {"seed": seed, "population": dict(counts), "signal_counts": {k: dict(v) for k, v in signal_counts.items()}, "rows": selected,
             "note": "First-pass exact unit only where the stored SHA matches. Recovery scope is the exact TEI sense, excluding nested senses. No implied semantic approval."}
 
 

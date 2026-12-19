@@ -1,0 +1,63 @@
+{
+  "seed": "B163-confirmation-v1",
+  "exclusion": {
+    "previous_report_sha256": "0be9f8cfab3481674ca840bb83c98148c9dff0b41ad9b9d46ee945a03230a293",
+    "entry_count": 35
+  },
+  "worksheet_sha256": "21d742902f6bf2fe3b5eeaa8ec067f68c3d1e4e9ef814c5013e3523f739fdbca",
+  "strata": {
+    "first_flagged": {
+      "ids": [
+        186280,
+        112319,
+        125536,
+        189525,
+        64972,
+        198063,
+        50514,
+        13274,
+        20052,
+        111318,
+        167777,
+        49745
+      ],
+      "exact_marked_source_unit": 12
+    },
+    "first_unflagged": {
+      "ids": [
+        197683,
+        219515,
+        123597,
+        8188,
+        169378,
+        19120,
+        82513,
+        180689,
+        139864,
+        205562,
+        91766,
+        175733
+      ],
+      "exact_marked_source_unit": 12
+    },
+    "recovered": {
+      "ids": [
+        224888,
+        228065,
+        224028,
+        227671,
+        224956,
+        228277,
+        224968,
+        229050,
+        223626,
+        225829,
+        228864,
+        223945
+      ],
+      "exact_marked_source_unit": 0
+    }
+  },
+  "semantic_review_complete": false,
+  "release_allowed": false
+}
