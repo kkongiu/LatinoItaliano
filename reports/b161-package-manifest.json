@@ -1,0 +1,35 @@
+{
+  "component": "LatinoItaliano Perseus / Lewis & Short",
+  "version": "B161-local",
+  "status": "pending_distribution_and_editorial_review",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Charlton T. Lewis and Charles Short, A Latin Dictionary (1879); Perseus Digital Library, Tufts University.",
+  "source_site": "https://www.perseus.tufts.edu/",
+  "public_reference_copy": "https://github.com/PerseusDL/lexica/blob/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/lat/ls/lat.ls.perseus-eng1.xml",
+  "public_reference_copy_note": "same lexical body; not the authorized-header snapshot",
+  "authorized_xml_sha256": "3a5847257eca38dcf8ac334efd7b6e7e26f537a28a2949e208774b862bd8542c",
+  "lexical_body_sha256": "0155e59ac2472fd17d852299548823897a674aa81be8371b534f9693ae7a5b05",
+  "original_import_xml_sha256": "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+  "code_revision_base": "5d0283ed262269097ab89df031dc4918ede1b617",
+  "transformation": "benchmarks/b160/package_perseus.py",
+  "entries": 51596,
+  "senses": 101992,
+  "italian_draft_glosses": 223081,
+  "quarantined_glosses": 567,
+  "senses_without_gloss": 7590,
+  "files": {
+    "ATTRIBUTION.md": {
+      "bytes": 1767,
+      "sha256": "434eb1b8964c39605b6995fbbc918302d4ac4b5c850b57bd22ba79ea438873bf"
+    },
+    "LICENSE.txt": {
+      "bytes": 20145,
+      "sha256": "8cb7fbf0c30ba8728f4d6d276238b43554f41f8b435e23141a54f58560f5844c"
+    },
+    "perseus.sqlite": {
+      "bytes": 47570944,
+      "sha256": "cc866bb1da75117f80121b123aaf36e2dfeb3ba3bc35959ac3ef80ed883bc62b"
+    }
+  }
+}
