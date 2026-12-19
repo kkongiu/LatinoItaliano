@@ -1,0 +1,95 @@
+{
+  "before": 60510,
+  "after": 60539,
+  "original_sha": "421782f2b444f2705077745e7b0455314bb0ebaee3d66acf0110f88e4b5a121c",
+  "authorized_sha": "3a5847257eca38dcf8ac334efd7b6e7e26f537a28a2949e208774b862bd8542c",
+  "shared_body_sha": "0155e59ac2472fd17d852299548823897a674aa81be8371b534f9693ae7a5b05",
+  "source_links": {
+    "entry_source": 51596,
+    "sense_source": 101992,
+    "sense_text": 223648,
+    "form": 0,
+    "example": 0,
+    "abbreviation": 0
+  },
+  "delta": {
+    "entry": [
+      29,
+      0
+    ],
+    "sense": [
+      31,
+      0
+    ],
+    "sense_text": [
+      31,
+      0
+    ],
+    "source_document": [
+      1,
+      1
+    ]
+  },
+  "release": false,
+  "sha256": "90938790cd0b1ee60fc94d5f39a680c260c9631c31b2eef392b9a9ab0c9c65aa",
+  "sense_groups": [
+    {
+      "document_id": null,
+      "lang": "it",
+      "text_role": "editorial",
+      "review_status": "draft",
+      "rows": 6029
+    },
+    {
+      "document_id": 1,
+      "lang": "it",
+      "text_role": "translation",
+      "review_status": "draft",
+      "rows": 223648
+    }
+  ],
+  "forms": [
+    {
+      "document_id": null,
+      "rows": 106265
+    }
+  ],
+  "actual_notices": {
+    "CC-BY-SA-4.0.txt": false,
+    "CC-BY-NC-SA-4.0.txt": true,
+    "ATTRIBUTION.md": true,
+    "DATA_LICENSES.md": true,
+    "THIRD_PARTY_NOTICES.md": true
+  },
+  "public_release": false,
+  "morphology_candidates": {
+    "morphology_lexeme": 4386,
+    "morphology_cell": 266,
+    "morphology_form": 765540,
+    "app_morphology_entry": 4386
+  },
+  "build_metadata": {
+    "release_status": "DEMONSTRATION_ONLY",
+    "editorial_status": "draft",
+    "source_verification": "none",
+    "editorial_version": "v3-proposed",
+    "expansion_lot": "manifest:A,B,C,D,E,F,G,H,I",
+    "demo_version": "b120-pos-enriched",
+    "external_components": "not_bundled_pending_review"
+  },
+  "form_links_against_local_morphology": {
+    "total": 106265,
+    "same_entry_and_key": 0,
+    "same_entry_key_and_unimorph": 0,
+    "source_proof": false
+  },
+  "chromium_ui": {
+    "version": "145.0.7632.6",
+    "serverStopped": true,
+    "negativeFreshProfile": true,
+    "online": 29,
+    "onlineReverse": 29,
+    "offline": 29,
+    "offlineReverse": 29
+  }
+}
