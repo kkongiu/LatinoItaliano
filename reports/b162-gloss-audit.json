@@ -1,0 +1,102 @@
+{
+  "scope": "B162 read-only; single preliminary review; no release",
+  "sample_seed": "B162-preserved-sample-v1",
+  "worksheet_sha256": "a806f8d060a5a4bd4b65402af8831a69ca05933b805c3f5348e8e0c0d50b7677",
+  "population": {
+    "first_flagged": 38145,
+    "first_unflagged": 177528,
+    "quarantined": 567,
+    "recovered": 7408
+  },
+  "screen": {
+    "first_flagged": {
+      "any": 8327,
+      "translator_instruction": 4382,
+      "eightfold_token_loop": 3943,
+      "metadata_marker": 143
+    },
+    "first_unflagged": {
+      "any": 105,
+      "metadata_marker": 74,
+      "eightfold_token_loop": 31
+    },
+    "recovered": {
+      "any": 1217,
+      "translator_instruction": 170,
+      "eightfold_token_loop": 1047,
+      "metadata_marker": 7
+    }
+  },
+  "signal_total_unique": 9649,
+  "review": {
+    "first_flagged": {
+      "count": 12,
+      "exact_source_unit_matches": 12,
+      "labels": {
+        "residue": 8,
+        "corruption": 4
+      },
+      "by_row_id": {
+        "27064": "residue",
+        "81470": "residue",
+        "59635": "residue",
+        "173223": "residue",
+        "118593": "residue",
+        "53537": "residue",
+        "130611": "corruption",
+        "157289": "corruption",
+        "139387": "corruption",
+        "89793": "residue",
+        "48568": "residue",
+        "197745": "corruption"
+      }
+    },
+    "first_unflagged": {
+      "count": 12,
+      "exact_source_unit_matches": 12,
+      "labels": {
+        "incomplete": 2,
+        "plausible": 9,
+        "corruption": 1
+      },
+      "by_row_id": {
+        "218203": "incomplete",
+        "7767": "plausible",
+        "91129": "plausible",
+        "218609": "plausible",
+        "94452": "plausible",
+        "151854": "plausible",
+        "126862": "incomplete",
+        "165316": "corruption",
+        "37824": "plausible",
+        "45341": "plausible",
+        "40107": "plausible",
+        "103755": "plausible"
+      }
+    },
+    "recovered": {
+      "count": 12,
+      "exact_source_unit_matches": 0,
+      "labels": {
+        "residue": 7,
+        "corruption": 2,
+        "incomplete": 2,
+        "plausible": 1
+      },
+      "by_row_id": {
+        "226999": "residue",
+        "227897": "residue",
+        "227573": "corruption",
+        "223870": "incomplete",
+        "227882": "residue",
+        "224422": "corruption",
+        "229616": "plausible",
+        "223572": "incomplete",
+        "222810": "residue",
+        "226780": "residue",
+        "229581": "residue",
+        "225007": "residue"
+      }
+    }
+  }
+}
