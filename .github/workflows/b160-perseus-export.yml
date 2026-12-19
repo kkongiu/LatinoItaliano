@@ -1,0 +1,35 @@
+name: B160 Perseus lane exact live snapshot (no deploy)
+on:
+  push:
+    branches: [experiment/b160-perseus-export]
+    paths:
+      - '.github/workflows/b160-perseus-export.yml'
+      - 'benchmarks/b160/export_b160.py'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch exact public baseline
+        run: |
+          mkdir -p build/b160
+          curl --fail --location --retry 2 --max-time 300 https://kkongiu.github.io/LatinoItaliano/assets/assets/learning-demo.sqlite -o build/b160/live.sqlite
+          echo '681b6646053c7d9c2bc17864736b15ccf9d9388f67f7ef839d7ef9f97084796d  build/b160/live.sqlite' | sha256sum -c -
+      - name: Extract twice and compare
+        run: |
+          python benchmarks/b160/export_b160.py build/b160/live.sqlite build/b160/a.sqlite build/b160/report.json
+          python benchmarks/b160/export_b160.py build/b160/live.sqlite build/b160/b.sqlite build/b160/report2.json
+          cmp build/b160/a.sqlite build/b160/b.sqlite
+          cmp build/b160/report.json build/b160/report2.json
+      - name: Upload numeric report only
+        uses: actions/upload-artifact@v4
+        with:
+          name: b160-report-only
+          path: build/b160/report.json
+          if-no-files-found: error
