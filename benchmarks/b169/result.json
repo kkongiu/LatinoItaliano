@@ -1,0 +1,427 @@
+{
+  "overlap": [
+    "dimenticare",
+    "nascere",
+    "spesso",
+    "temere"
+  ],
+  "summary": {
+    "new": {
+      "stable_replay": {
+        "top1": 2,
+        "top5": 7,
+        "top60": 12,
+        "absent": 0,
+        "unretrieved": 0
+      },
+      "beta": {
+        "top1": 6,
+        "top5": 11,
+        "top60": 11,
+        "absent": 0,
+        "unretrieved": 1
+      },
+      "beta_trial": {
+        "top1": 6,
+        "top5": 11,
+        "top60": 11,
+        "absent": 0,
+        "unretrieved": 1
+      }
+    },
+    "prior_overlap": {
+      "stable_replay": {
+        "top1": 1,
+        "top5": 3,
+        "top60": 4,
+        "absent": 0,
+        "unretrieved": 0
+      },
+      "beta": {
+        "top1": 3,
+        "top5": 3,
+        "top60": 4,
+        "absent": 0,
+        "unretrieved": 0
+      },
+      "beta_trial": {
+        "top1": 3,
+        "top5": 4,
+        "top60": 4,
+        "absent": 0,
+        "unretrieved": 0
+      }
+    },
+    "dev": {
+      "stable_replay": {
+        "top1": 0,
+        "top5": 3,
+        "top60": 3,
+        "absent": 0,
+        "unretrieved": 1
+      },
+      "beta": {
+        "top1": 2,
+        "top5": 3,
+        "top60": 3,
+        "absent": 0,
+        "unretrieved": 1
+      },
+      "beta_trial": {
+        "top1": 2,
+        "top5": 3,
+        "top60": 3,
+        "absent": 0,
+        "unretrieved": 1
+      }
+    }
+  },
+  "probes": {
+    "new": {
+      "mentire": {
+        "stable_replay": {
+          "rank": 6,
+          "status": "ranked",
+          "count": 30
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        }
+      },
+      "attendere": {
+        "stable_replay": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 2
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        }
+      },
+      "riparare": {
+        "stable_replay": {
+          "rank": 5,
+          "status": "ranked",
+          "count": 6
+        },
+        "beta": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 2
+        },
+        "beta_trial": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 2
+        }
+      },
+      "prestare": {
+        "stable_replay": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 11
+        },
+        "beta": {
+          "rank": 5,
+          "status": "ranked",
+          "count": 6
+        },
+        "beta_trial": {
+          "rank": 5,
+          "status": "ranked",
+          "count": 6
+        }
+      },
+      "obbedire": {
+        "stable_replay": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 5
+        },
+        "beta": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 3
+        },
+        "beta_trial": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 3
+        }
+      },
+      "speranza": {
+        "stable_replay": {
+          "rank": 4,
+          "status": "ranked",
+          "count": 5
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 2
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 2
+        }
+      },
+      "silenzio": {
+        "stable_replay": {
+          "rank": 11,
+          "status": "ranked",
+          "count": 17
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 6
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 6
+        }
+      },
+      "sete": {
+        "stable_replay": {
+          "rank": 6,
+          "status": "ranked",
+          "count": 7
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        }
+      },
+      "ferita": {
+        "stable_replay": {
+          "rank": 21,
+          "status": "ranked",
+          "count": 33
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 3
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 3
+        }
+      },
+      "nuvola": {
+        "stable_replay": {
+          "rank": 3,
+          "status": "ranked",
+          "count": 4
+        },
+        "beta": {
+          "rank": null,
+          "status": "present_not_retrieved",
+          "count": 0
+        },
+        "beta_trial": {
+          "rank": null,
+          "status": "present_not_retrieved",
+          "count": 0
+        }
+      },
+      "ritorno": {
+        "stable_replay": {
+          "rank": 18,
+          "status": "ranked",
+          "count": 55
+        },
+        "beta": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 2
+        },
+        "beta_trial": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 2
+        }
+      },
+      "nessuno": {
+        "stable_replay": {
+          "rank": 3,
+          "status": "ranked",
+          "count": 16
+        },
+        "beta": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 3
+        },
+        "beta_trial": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 3
+        }
+      }
+    },
+    "prior_overlap": {
+      "dimenticare": {
+        "stable_replay": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 4
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 1
+        }
+      },
+      "temere": {
+        "stable_replay": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 4
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 3
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 3
+        }
+      },
+      "nascere": {
+        "stable_replay": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 7
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 2
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 2
+        }
+      },
+      "spesso": {
+        "stable_replay": {
+          "rank": 18,
+          "status": "ranked",
+          "count": 21
+        },
+        "beta": {
+          "rank": 6,
+          "status": "ranked",
+          "count": 8
+        },
+        "beta_trial": {
+          "rank": 5,
+          "status": "ranked",
+          "count": 8
+        }
+      }
+    },
+    "dev": {
+      "vedere": {
+        "stable_replay": {
+          "rank": 5,
+          "status": "ranked",
+          "count": 26
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 10
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 10
+        }
+      },
+      "mestiere": {
+        "stable_replay": {
+          "rank": null,
+          "status": "present_not_retrieved",
+          "count": 0
+        },
+        "beta": {
+          "rank": null,
+          "status": "present_not_retrieved",
+          "count": 0
+        },
+        "beta_trial": {
+          "rank": null,
+          "status": "present_not_retrieved",
+          "count": 0
+        }
+      },
+      "uomo": {
+        "stable_replay": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 75
+        },
+        "beta": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 4
+        },
+        "beta_trial": {
+          "rank": 1,
+          "status": "ranked",
+          "count": 4
+        }
+      },
+      "casa": {
+        "stable_replay": {
+          "rank": 3,
+          "status": "ranked",
+          "count": 29
+        },
+        "beta": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 6
+        },
+        "beta_trial": {
+          "rank": 2,
+          "status": "ranked",
+          "count": 6
+        }
+      }
+    }
+  }
+}

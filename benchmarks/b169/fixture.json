@@ -1,0 +1,99 @@
+{
+  "holdout": {
+    "mentire": [
+      "mentior"
+    ],
+    "attendere": [
+      "exspecto",
+      "expecto"
+    ],
+    "dimenticare": [
+      "obliviscor"
+    ],
+    "riparare": [
+      "reparo",
+      "reficio",
+      "restituo",
+      "resarcio"
+    ],
+    "temere": [
+      "timeo",
+      "metuo",
+      "vereor"
+    ],
+    "nascere": [
+      "nascor",
+      "orior"
+    ],
+    "prestare": [
+      "commodare",
+      "commodo",
+      "mutuo",
+      "mutuor"
+    ],
+    "obbedire": [
+      "pareo",
+      "obedio",
+      "oboedio"
+    ],
+    "speranza": [
+      "spes"
+    ],
+    "silenzio": [
+      "silentium",
+      "taciturnitas"
+    ],
+    "sete": [
+      "sitis"
+    ],
+    "ferita": [
+      "vulnus",
+      "volnus"
+    ],
+    "nuvola": [
+      "nubes",
+      "nubis",
+      "nebula"
+    ],
+    "ritorno": [
+      "reditus",
+      "regressus"
+    ],
+    "nessuno": [
+      "nemo",
+      "nullus"
+    ],
+    "spesso": [
+      "saepe",
+      "frequenter",
+      "crebro"
+    ]
+  },
+  "dev": {
+    "vedere": [
+      "video",
+      "aspicio",
+      "specto",
+      "conspicio"
+    ],
+    "mestiere": [
+      "ars",
+      "artificium",
+      "opus",
+      "officium",
+      "professio",
+      "quaestus"
+    ],
+    "uomo": [
+      "homo",
+      "vir"
+    ],
+    "casa": [
+      "domus",
+      "aedes",
+      "tectum",
+      "casa"
+    ]
+  },
+  "note": "Liste conservative, usi comuni non esaustivi. Valutare match di chiave, non qualità semantica o completezza. Dev da regressioni già note; holdout definito prima di leggere i risultati dei due snapshot in questo ciclo; non è revisione indipendente."
+}
