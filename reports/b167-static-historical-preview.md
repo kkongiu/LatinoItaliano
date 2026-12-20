@@ -1,0 +1,9 @@
+# B167 — Standalone static historical preview
+
+20 December 2026, 06:30 Rome. Separate **Latin–English** online prototype, not an update to the Italian dictionary.
+
+Rebuilt B163 and B166 from the pinned authorized Library XML; input SQLite digest matched B166. Run `python benchmarks/b167/build.py STAGED_B166 DIST` and `python benchmarks/b167/check.py STAGED_B166/lessico-storico.sqlite DIST`. Two output trees identical. All 51,596 detailed entries (including each sense marker and text segment) and 69,322 lookup pairs match B166. No original text or generated data are committed. B130 and B165 remain unchanged.
+
+HTML and JavaScript total 5,431 bytes uncompressed, no data preload. One bounded index fetch per query and one detail fetch per opened entry. There are 512 index shards plus 111 detail shards, largest 262,121 bytes. The separate ZIP with the modified JSON data, attribution, full license, and manifest is 12,156,981 bytes, SHA-256 `1cdb7de7ec2c460c817b958d6869c925fedf440d1fab592ce96fc1250e73abd7`. All archive members match deployed-candidate static bytes; local static HTTP GET served that exact ZIP as application/zip. The managed browser saw the download link; its download event was not captured in preview, so retry on production HTTPS before declaring browser download verified.
+
+Actual Chrome preview: amō returned one entry with 14 level-three sense headings, back returned to results, sum returned three distinct IDs, nonexistent lemma gave no match. A 768 px iframe showed the same three results without main horizontal overflow. No real iPad, offline/WebKit, production publish or CI. Next: stage and verify the exact isolated subdirectory under the existing beta without changing its Italian data/ranking/morphology; confirm public navigation, downloadable bytes, attribution and core Italian regression before/after any permitted rollout. Preserve B130.
