@@ -1,0 +1,62 @@
+{
+  "positive_development": {
+    "nuvola": "nubes",
+    "mestiere": "ars",
+    "burrasca": "tempestas",
+    "terrore": "pavor"
+  },
+  "novel_query_controls": [
+    "acquazzone",
+    "porta",
+    "città",
+    "scuola",
+    "cammino",
+    "dono",
+    "paura",
+    "tempesta",
+    "maestro",
+    "artigiano",
+    "vela",
+    "compito",
+    "forte paura",
+    "burrasca estiva",
+    "terrori"
+  ],
+  "prior_regressions": [
+    "nube",
+    "nebbia",
+    "arte",
+    "vedere",
+    "uomo",
+    "casa",
+    "feudo",
+    "osanna",
+    "transustanziazione",
+    "cane",
+    "zzzqxxx"
+  ],
+  "forward": [
+    "nubes",
+    "nebula",
+    "ars",
+    "quidditas",
+    "amabamus",
+    "tempestas",
+    "pavor"
+  ],
+  "gate": "New cases selected for sense precision, not holdout. Two new aliases must improve target rank without worsening exact/prefix matches or changing other cards. Controls must include at least 12 nonempty cases. Do not release from this targeted validation alone.",
+  "must_be_nonempty": [
+    "acquazzone",
+    "porta",
+    "città",
+    "scuola",
+    "cammino",
+    "dono",
+    "paura",
+    "tempesta",
+    "maestro",
+    "artigiano",
+    "vela",
+    "compito"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "145.0.7632.6",
+  "development": {
+    "nuvola": [
+      0,
+      1
+    ],
+    "mestiere": [
+      0,
+      1
+    ],
+    "burrasca": [
+      0,
+      1
+    ],
+    "terrore": [
+      2,
+      3
+    ]
+  },
+  "nonempty_controls": 12
+}

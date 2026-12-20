@@ -1,0 +1,74 @@
+{
+  "development": {
+    "nuvola": {
+      "baseline": 0,
+      "before_rank": null,
+      "candidate": 1,
+      "rank": 1
+    },
+    "mestiere": {
+      "baseline": 0,
+      "before_rank": null,
+      "candidate": 1,
+      "rank": 1
+    },
+    "burrasca": {
+      "baseline": 0,
+      "before_rank": null,
+      "candidate": 1,
+      "rank": 1
+    },
+    "terrore": {
+      "baseline": 2,
+      "before_rank": null,
+      "candidate": 3,
+      "rank": 1
+    }
+  },
+  "controls": {
+    "acquazzone": 1,
+    "porta": 50,
+    "città": 13,
+    "scuola": 3,
+    "cammino": 3,
+    "dono": 7,
+    "paura": 6,
+    "tempesta": 2,
+    "maestro": 3,
+    "artigiano": 3,
+    "vela": 4,
+    "compito": 2,
+    "forte paura": 0,
+    "burrasca estiva": 0,
+    "terrori": 0,
+    "nube": 1,
+    "nebbia": 2,
+    "arte": 41,
+    "vedere": 10,
+    "uomo": 4,
+    "casa": 6,
+    "feudo": 1,
+    "osanna": 1,
+    "transustanziazione": 1,
+    "cane": 2,
+    "zzzqxxx": 0,
+    "": 35
+  },
+  "forward": {
+    "nubes": 2,
+    "nebula": 1,
+    "ars": 1,
+    "quidditas": 1,
+    "amabamus": 1,
+    "tempestas": 1,
+    "pavor": 1
+  },
+  "synthetic": [
+    "testexact",
+    "testprefix",
+    "nubes",
+    "testsubstring"
+  ],
+  "morph": 1,
+  "novita": 35
+}
