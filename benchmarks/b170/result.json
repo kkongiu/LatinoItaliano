@@ -1,0 +1,55 @@
+{
+  "development": {
+    "nuvola": {
+      "baseline": 0,
+      "candidate": 1,
+      "rank": 1
+    },
+    "mestiere": {
+      "baseline": 0,
+      "candidate": 1,
+      "rank": 1
+    }
+  },
+  "controls": {
+    "nuvola nera": 0,
+    "il mestiere": 0,
+    "nuvol": 0,
+    "mestier": 0,
+    "mestiere di vivere": 0,
+    "nubi temporalesche": 0,
+    "muro portante": 0,
+    "dito indice": 0,
+    "sentiero di montagna": 0,
+    "tenere a mente": 0,
+    "a sangue freddo": 0,
+    "canto notturno": 0,
+    "nube": 1,
+    "nebbia": 2,
+    "arte": 41,
+    "vedere": 10,
+    "uomo": 4,
+    "casa": 6,
+    "feudo": 1,
+    "osanna": 1,
+    "transustanziazione": 1,
+    "cane": 2,
+    "zzzqxxx": 0,
+    "": 35
+  },
+  "forward": {
+    "nubes": 2,
+    "nebula": 1,
+    "ars": 1,
+    "quidditas": 1,
+    "amabamus": 1
+  },
+  "synthetic": [
+    "testexact",
+    "testprefix",
+    "nubes",
+    "testsubstring"
+  ],
+  "morph": 1,
+  "novita": 35
+}

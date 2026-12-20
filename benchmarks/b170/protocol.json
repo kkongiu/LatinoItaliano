@@ -1,0 +1,7 @@
+{
+  "positive_development": {"nuvola":"nubes","mestiere":"ars"},
+  "novel_query_controls": ["nuvola nera","il mestiere","nuvol","mestier","mestiere di vivere","nubi temporalesche","muro portante","dito indice","sentiero di montagna","tenere a mente","a sangue freddo","canto notturno"],
+  "prior_regressions": ["nube","nebbia","arte","vedere","uomo","casa","feudo","osanna","transustanziazione","cane","zzzqxxx"],
+  "forward": ["nubes","nebula","ars","quidditas","amabamus"],
+  "gate":"Both development targets newly present in top five with explicit sense note. Non-target result ordering preserved for those queries. All novel and regression, direct, morphology and novità outputs identical. Synthetic conflict test: exact and lexical prefix retain precedence, no duplicate; invalid json/ID/sense rejected. Do not equate development gains to held-out recall. No release in this cycle."
+}
