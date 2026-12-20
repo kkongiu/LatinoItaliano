@@ -1,0 +1,444 @@
+{
+  "version": "145.0.7632.6",
+  "development": {
+    "terrore": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "formido",
+          "terror"
+        ],
+        [
+          "pavor",
+          "formido",
+          "terror"
+        ],
+        [
+          "formido",
+          "terror",
+          "pavor"
+        ]
+      ],
+      "counts": [
+        2,
+        3,
+        3
+      ]
+    },
+    "nuvola": {
+      "target_rank": [
+        null,
+        1,
+        1
+      ],
+      "first_five": [
+        [],
+        [
+          "nubes"
+        ],
+        [
+          "nubes"
+        ]
+      ],
+      "counts": [
+        0,
+        1,
+        1
+      ]
+    },
+    "burrasca": {
+      "target_rank": [
+        null,
+        1,
+        1
+      ],
+      "first_five": [
+        [],
+        [
+          "tempestas"
+        ],
+        [
+          "tempestas"
+        ]
+      ],
+      "counts": [
+        0,
+        1,
+        1
+      ]
+    },
+    "mestiere": {
+      "target_rank": [
+        null,
+        1,
+        1
+      ],
+      "first_five": [
+        [],
+        [
+          "ars"
+        ],
+        [
+          "ars"
+        ]
+      ],
+      "counts": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  "new_queries": {
+    "ira": {
+      "target_rank": [
+        17,
+        17,
+        1
+      ],
+      "first_five": [
+        [
+          "admiratio",
+          "admiror",
+          "afflatus",
+          "appeto",
+          "aspiratio"
+        ],
+        [
+          "admiratio",
+          "admiror",
+          "afflatus",
+          "appeto",
+          "aspiratio"
+        ],
+        [
+          "ira",
+          "admiratio",
+          "admiror",
+          "afflatus",
+          "appeto"
+        ]
+      ],
+      "counts": [
+        35,
+        35,
+        35
+      ]
+    },
+    "gioia": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "gaudium",
+          "laetitia"
+        ],
+        [
+          "gaudium",
+          "laetitia"
+        ],
+        [
+          "gaudium",
+          "laetitia"
+        ]
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    "dolore": {
+      "target_rank": [
+        1,
+        1,
+        2
+      ],
+      "first_five": [
+        [
+          "dolor",
+          "doleo",
+          "luctus"
+        ],
+        [
+          "dolor",
+          "doleo",
+          "luctus"
+        ],
+        [
+          "luctus",
+          "dolor",
+          "doleo"
+        ]
+      ],
+      "counts": [
+        3,
+        3,
+        3
+      ]
+    },
+    "timore": {
+      "target_rank": [
+        2,
+        2,
+        1
+      ],
+      "first_five": [
+        [
+          "metuo",
+          "metus",
+          "ne",
+          "timor"
+        ],
+        [
+          "metuo",
+          "metus",
+          "ne",
+          "timor"
+        ],
+        [
+          "metus",
+          "timor",
+          "metuo",
+          "ne"
+        ]
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "strada": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "iter",
+          "via"
+        ],
+        [
+          "iter",
+          "via"
+        ],
+        [
+          "iter",
+          "via"
+        ]
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    "consiglio": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "consilium",
+          "consistorium",
+          "senatus",
+          "concilium"
+        ],
+        [
+          "consilium",
+          "consistorium",
+          "senatus",
+          "concilium"
+        ],
+        [
+          "consilium",
+          "consistorium",
+          "senatus",
+          "concilium"
+        ]
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "soldato": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "miles",
+          "eques",
+          "ferentarius",
+          "pedes"
+        ],
+        [
+          "miles",
+          "eques",
+          "ferentarius",
+          "pedes"
+        ],
+        [
+          "miles",
+          "eques",
+          "ferentarius",
+          "pedes"
+        ]
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "fiume": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "amnis",
+          "fluvius",
+          "flumen",
+          "ripa"
+        ],
+        [
+          "amnis",
+          "fluvius",
+          "flumen",
+          "ripa"
+        ],
+        [
+          "amnis",
+          "fluvius",
+          "flumen",
+          "ripa"
+        ]
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "difficile": {
+      "target_rank": [
+        3,
+        3,
+        3
+      ],
+      "first_five": [
+        [
+          "arduus",
+          "asper",
+          "difficilis"
+        ],
+        [
+          "arduus",
+          "asper",
+          "difficilis"
+        ],
+        [
+          "arduus",
+          "asper",
+          "difficilis"
+        ]
+      ],
+      "counts": [
+        3,
+        3,
+        3
+      ]
+    },
+    "amico": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "amicus"
+        ],
+        [
+          "amicus"
+        ],
+        [
+          "amicus"
+        ]
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fuoco": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "ignis"
+        ],
+        [
+          "ignis"
+        ],
+        [
+          "ignis"
+        ]
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    "rapido": {
+      "target_rank": [
+        1,
+        1,
+        1
+      ],
+      "first_five": [
+        [
+          "celer",
+          "rapidus"
+        ],
+        [
+          "celer",
+          "rapidus"
+        ],
+        [
+          "celer",
+          "rapidus"
+        ]
+      ],
+      "counts": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "full_sets_equal_for_new_queries": true
+}

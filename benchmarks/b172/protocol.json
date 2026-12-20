@@ -1,0 +1,26 @@
+{
+  "rule": "weight 5 only for a whole normalized word in a comma-delimited gloss consisting solely of two to four bare words; complete gloss scores 6, phrase prefix 4, explicit reference 3, substring 2; no source or vocabulary changes",
+  "development": {
+    "terrore": ["terror","formido","pavor"],
+    "nuvola": ["nubes"],
+    "burrasca": ["tempestas"],
+    "mestiere": ["ars"]
+  },
+  "new_queries": {
+    "ira": ["ira","iracundia"],
+    "gioia": ["gaudium","laetitia"],
+    "dolore": ["dolor"],
+    "timore": ["timor","metus"],
+    "strada": ["via","iter"],
+    "consiglio": ["consilium"],
+    "soldato": ["miles"],
+    "fiume": ["flumen","fluvius","amnis"],
+    "difficile": ["difficilis"],
+    "amico": ["amicus"],
+    "fuoco": ["ignis"],
+    "rapido": ["celer","velox","rapidus"]
+  },
+  "negative": ["ferivocità","ultratempestella","tre allegre paure"],
+  "forward": ["quidditas","transubstantiatio","osanna","pavor","terror","formido","flumen"],
+  "gate": "No release on a targeted fix alone. Across genuinely new queries require improvement in top-1 or top-5 with no regression in either metric per query, no additions/removals in full hit sets, no regressions in direct/morph/new cards, exact full-gloss remains superior. Review different senses of gloss words and log uncovered punctuation rather than broadening the rule."
+}
